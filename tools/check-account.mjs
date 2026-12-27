@@ -38,10 +38,11 @@ const scriptPath=path.resolve(root,'site/lembretes',script.getAttribute('src'));
 assert.ok(scriptPath.startsWith(path.join(root,'site/lembretes/assets/')));
 dom.window.eval(fs.readFileSync(scriptPath,'utf8'));
 try {
- for(let i=0;i<100&&!dom.window.document.body.textContent.includes('Os campos estão desativados');i++)await new Promise(r=>setTimeout(r,50));
- assert.match(dom.window.document.body.textContent,/Os campos estão desativados/);
+ for(let i=0;i<100&&!dom.window.document.body.textContent.includes('Prévia do formulário');i++)await new Promise(r=>setTimeout(r,50));
+ assert.match(dom.window.document.body.textContent,/Prévia do formulário/);
  assert.equal(dom.window.document.querySelectorAll('#root form').length,1);
- assert.ok([...dom.window.document.querySelectorAll('#root input')].every(input=>input.matches(':disabled')));
+ assert.ok([...dom.window.document.querySelectorAll('#root input')].every(input=>!input.matches(':disabled')));
+ assert.ok(dom.window.document.querySelector('#root button[type="submit"]').disabled);
  assert.equal(dom.window.document.querySelectorAll('h1').length,1);
  assert.equal(dom.window.location.hash,'');
  assert.ok(calls.length>0&&calls.every(call=>call.url==='/api/config'&&call.options.cache==='no-store'&&call.options.credentials==='same-origin'));
@@ -49,6 +50,13 @@ try {
  assert.ok(dom.window.document.querySelector('#root input[type="email"]'));
  assert.ok(dom.window.document.querySelector('#root input[type="password"]'));
  assert.equal(dom.window.document.querySelectorAll('script[src*="challenges.cloudflare.com"]').length,0);
+ const email=dom.window.document.querySelector('#root input[type="email"]'),password=dom.window.document.querySelector('#root input[type="password"]');
+ email.value='bundle-fixture@example.test';password.value='Synthetic password 123!';
+ email.dispatchEvent(new dom.window.Event('input',{bubbles:true}));password.dispatchEvent(new dom.window.Event('input',{bubbles:true}));
+ assert.equal(email.value,'bundle-fixture@example.test');
+ const submit=new dom.window.Event('submit',{bubbles:true,cancelable:true});email.form.dispatchEvent(submit);await new Promise(r=>setTimeout(r,20));
+ assert.equal(submit.defaultPrevented,true);assert.ok(calls.every(call=>call.url==='/api/config'&&call.options.method==='GET'));
+ assert.ok(!JSON.stringify(calls).includes('bundle-fixture@example.test'));
 } finally {dom.window.close();}
 const server=spawn(process.execPath,['tools/serve.mjs'],{cwd:root,env:{...process.env,PORT:'0'},stdio:['ignore','pipe','pipe']});
 try {

@@ -40,7 +40,7 @@ export function Account({availability='ready'}:{availability?:'ready'|'checking'
         if (turn !== sequence.current || controller.signal.aborted) return;
         setUser(null);
         setSessionUnavailable(!(e instanceof ApiError && e.status===401));
-        setError(e instanceof ApiError && e.status === 401 ? '' : 'Não foi possível verificar sua sessão. Tente entrar novamente.');
+        setError(e instanceof ApiError && e.status === 401 ? '' : 'Não foi possível verificar sua sessão. Recarregue a página para tentar novamente.');
       } finally { if (turn === sequence.current && !controller.signal.aborted) setChecking(false); }
     }
     void check();
@@ -100,7 +100,8 @@ export function Account({availability='ready'}:{availability?:'ready'|'checking'
       <div className="account-intro"><h1>Lembretes</h1><p>Escolha receber notificações das palestras e de outras atividades.</p></div>
       <section className="access" aria-labelledby="form-title">
         <div className="card">
-          {availability!=='ready'&&<p role="status" className="availability-notice">{availability==='checking'?'Verificando a disponibilidade do serviço…':'Cadastro e login indisponíveis neste ambiente. Os campos estão desativados; não é possível verificar uma sessão aqui.'}</p>}
+          {availability==='checking'&&<p role="status" className="availability-notice">Verificando a disponibilidade do serviço…</p>}
+          {!enabled&&!isChecking&&<p id="account-preview-notice" role="status" className="availability-notice">Prévia do formulário: você pode preencher os campos com dados fictícios. Não use seu email ou sua senha reais. O envio está indisponível enquanto a API não estiver conectada; nenhum cadastro ou login será realizado.</p>}
           {notice&&<p role="status">{notice}</p>}
           {isChecking ? <><h2 id="form-title">Um instante</h2><p role="status">Verificando sua sessão…</p></> : pendingEmail ? <>
             <h2 id="form-title" ref={title} tabIndex={-1}>Confira seu email</h2>
@@ -117,17 +118,17 @@ export function Account({availability='ready'}:{availability?:'ready'|'checking'
             {error && <p className="error" role="alert">{error}</p>}
             <button className="primary" disabled={busy} onClick={logout}>{busy ? 'Saindo…' : 'Sair da conta'}</button>
           </> : <>
-            <h2 id="form-title" ref={title} tabIndex={-1}>{mode === 'register' ? 'Crie sua conta' : mode === 'resend' ? 'Reenviar confirmação' : 'Boas-vindas'}</h2>
-            <p className="lead">{mode === 'register' ? 'Preencha os campos para começar.' : mode === 'resend' ? 'Informe o email usado no cadastro.' : 'Entre para acessar seu espaço.'}</p>
-            <form onSubmit={submit} aria-busy={busy}>
-              <fieldset disabled={busy || !enabled}>
-                {mode === 'register' && <label>Nome<input name="name" type="text" autoComplete="name" minLength={2} maxLength={100} required /></label>}
-                <label>Email<input name="email" type="email" autoComplete="email" maxLength={254} required /></label>
-                {mode !== 'resend' && <label>Senha<input name="password" type="password" autoComplete={mode === 'register' ? 'new-password' : 'current-password'} minLength={12} maxLength={128} aria-describedby={mode === 'register' ? 'password-hint' : undefined} required /></label>}
+            <h2 id="form-title" ref={title} tabIndex={-1}>{!enabled ? (mode === 'register' ? 'Cadastro (prévia)' : mode === 'resend' ? 'Reenvio de confirmação (prévia)' : 'Login (prévia)') : mode === 'register' ? 'Crie sua conta' : mode === 'resend' ? 'Reenviar confirmação' : 'Boas-vindas'}</h2>
+            <p className="lead">{!enabled ? 'Teste apenas o preenchimento. Nenhum dado será enviado.' : mode === 'register' ? 'Preencha os campos para começar.' : mode === 'resend' ? 'Informe o email usado no cadastro.' : 'Entre para acessar seu espaço.'}</p>
+            <form onSubmit={submit} aria-busy={busy} aria-describedby={!enabled?'account-preview-notice':undefined}>
+              <fieldset disabled={busy}>
+                {mode === 'register' && <label>Nome<input name="name" type="text" autoComplete={enabled?'name':'off'} minLength={2} maxLength={100} required /></label>}
+                <label>Email<input name="email" type="email" autoComplete={enabled?'email':'off'} placeholder={!enabled?'pessoa@example.test':undefined} maxLength={254} required /></label>
+                {mode !== 'resend' && <label>Senha<input name="password" type="password" autoComplete={!enabled?'off':mode === 'register' ? 'new-password' : 'current-password'} minLength={12} maxLength={128} aria-describedby={mode === 'register' ? 'password-hint' : undefined} required /></label>}
                 {mode === 'register' && <p className="hint" id="password-hint">Use de 12 a 128 caracteres. Uma frase longa ajuda.</p>}
                 {error && <p className="error" role="alert">{error}</p>}
                 {enabled && mode !== 'login' && <Turnstile key={`${mode}-${challengeEpoch}`} action={mode === 'register' ? 'register' : 'resend'} onToken={setChallenge} />}
-                <button className="primary" type="submit" disabled={mode !== 'login' && !challenge}>{busy ? 'Aguarde…' : mode === 'register' ? 'Criar conta' : mode === 'resend' ? 'Enviar confirmação' : 'Entrar'}</button>
+                <button className="primary" type="submit" disabled={!enabled || (mode !== 'login' && !challenge)}>{busy ? 'Aguarde…' : mode === 'register' ? 'Criar conta' : mode === 'resend' ? 'Enviar confirmação' : 'Entrar'}</button>
               </fieldset>
             </form>
             <p className="switch">{mode === 'login' ? 'Primeiro acesso?' : 'Já tem uma conta?'} <button disabled={busy} type="button" onClick={() => { setMode(mode === 'login' ? 'register' : 'login'); setError(''); }}>{mode === 'login' ? 'Criar conta' : 'Entrar'}</button></p>

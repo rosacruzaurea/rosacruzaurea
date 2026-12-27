@@ -12,13 +12,17 @@ Há republicações de gravações anteriores e seis datas de realização desco
 
 PR #8 mergeado em `7a94b652bb18d76d4f3f995d12a24b56b5846f44`, mesma árvore do candidato `a891a4e`. Biblioteca publicada e conferida nos novos endereços. Artefatos da etapa de renomeação: principal `d23dd5c`, staging inicial `84769ff`; 138 arquivos HTTP/hash verificados. Lembretes posteriormente publicado no staging em `c0d2269`, a partir do código `cc92b29`, Pages 52063584566 aprovado e 83 arquivos HTTP/hash conferidos; API ausente (404), conforme comportamento de indisponibilidade testado.
 
+## Correção de preenchimento da prévia
+
+Sem API, os campos agora permitem digitação de dados fictícios; somente o envio permanece bloqueado, tanto no botão quanto no handler. Avisos e títulos identificam a prévia, sem prometer login/cadastro. Autocomplete desligado nessa condição. 45 testes passaram, incluindo digitação, troca de modo, Enter e submissão programática sem POST; bundle/DOM/HTTP, menu/rodapé e biblioteca preservados. Não houve alteração no BFF ou publicação da API. Revisão visual segue pendente de navegador disponível.
+
 ## Incremento: formulário, sessão e exclusão
 
-Cadastro/login visíveis e desativados quando a API estiver indisponível. Durante a consulta de sessão não há formulário; uma sessão confirmada mostra “Já logado como …”, preferências e Excluir conta. Confirmação de exclusão exige senha e aceite explícito, sem token/identidade em localStorage. BFF atualizado em seu PR, sem deploy ou remoção dos gates de produção. 40 testes do frontend passaram, além de tipos/build, DOM do bundle, HTTP local e regressões de menu/rodapé em login, conta autenticada e confirmação. BFF `4033e76`, CI 52092844602 aprovada: 47 unitários e 42 integrações, incluindo cascatas, revogação e isolamento. Sem teste com contas reais.
+Cadastro/login visíveis como prévia editável quando a API estiver indisponível; envio bloqueado no botão e no handler, com aviso para não usar dados reais. Durante a consulta de sessão não há formulário; uma sessão confirmada mostra “Já logado como …”, preferências e Excluir conta. Confirmação de exclusão exige senha e aceite explícito, sem token/identidade em localStorage. BFF atualizado em seu PR, sem deploy ou remoção dos gates de produção. 40 testes do frontend passaram, além de tipos/build, DOM do bundle, HTTP local e regressões de menu/rodapé em login, conta autenticada e confirmação. BFF `4033e76`, CI 52092844602 aprovada: 47 unitários e 42 integrações, incluindo cascatas, revogação e isolamento. Sem teste com contas reais.
 
 ## Simulação adicional sem banco
 
-UI específica para contrato `authMode:demo`, email fictício `@example.test` e cookie emitido pela API. Sem senha, identidade real ou autorização privada. 44 testes do frontend e bundle aprovados; BFF com 55 unitários e jornada HTTP/workerd sem banco. Simulador backend separado e local, não publicado online. No staging sem API os campos continuam desativados. Ver [fronteira e limites](FRONTEND-BFF.md).
+UI específica para contrato `authMode:demo`, email fictício `@example.test` e cookie emitido pela API. Sem senha, identidade real ou autorização privada. 44 testes do frontend e bundle aprovados; BFF com 55 unitários e jornada HTTP/workerd sem banco. Simulador backend separado e local, não publicado online. No staging sem API os campos aceitam preenchimento fictício, mas o envio continua desativado. Ver [fronteira e limites](FRONTEND-BFF.md).
 
 ## Ajuste de estrutura: Lembretes
 

@@ -1,11 +1,15 @@
-import {afterEach,it,expect,vi} from 'vitest';import {render,screen,waitFor} from '@testing-library/react';import userEvent from '@testing-library/user-event';
+import {afterEach,it,expect,vi} from 'vitest';import {render,screen,waitFor,fireEvent} from '@testing-library/react';import userEvent from '@testing-library/user-event';
 import {App} from '../../src/App';import {DeleteAccount} from '../../src/DeleteAccount';
 vi.mock('../../src/NotificationSettings',()=>({NotificationSettings:()=>null}));
 afterEach(()=>{vi.unstubAllGlobals();window.history.replaceState(null,'','/');localStorage.clear();});
-it('shows disabled login/register without a backend and never sends credentials',async()=>{
- const fetch=vi.fn().mockResolvedValue(new Response('Missing',{status:404}));vi.stubGlobal('fetch',fetch);const user=userEvent.setup();render(<App/>);
- await screen.findByText(/Os campos estão desativados/);expect(screen.getByLabelText('Email')).toBeDisabled();expect(screen.getByLabelText('Senha')).toBeDisabled();
- await user.click(screen.getByRole('button',{name:'Criar conta'}));expect(screen.getByLabelText('Nome')).toBeDisabled();expect(fetch.mock.calls.every(c=>c[0]==='/api/config')).toBe(true);
+it.each([404,503])('allows preview typing but never sends credentials without API (%s)',async status=>{
+ const fetch=vi.fn().mockResolvedValue(new Response('Missing',{status}));vi.stubGlobal('fetch',fetch);const user=userEvent.setup();render(<App/>);
+ await screen.findByText(/Prévia do formulário/);const email=screen.getByLabelText('Email'),password=screen.getByLabelText('Senha');expect(email).toBeEnabled();expect(password).toBeEnabled();expect(email).toHaveAttribute('autocomplete','off');
+ await user.type(email,'pessoa@example.test');await user.type(password,'Synthetic password 123!');expect(email).toHaveValue('pessoa@example.test');expect(password).toHaveValue('Synthetic password 123!');expect(screen.getByRole('button',{name:'Entrar'})).toBeDisabled();
+ await user.keyboard('{Enter}');fireEvent.submit(email.closest('form')!);
+ await user.click(screen.getByRole('button',{name:'Criar conta'}));const name=screen.getByLabelText('Nome');await user.type(name,'Pessoa Fictícia');expect(name).toHaveValue('Pessoa Fictícia');expect(screen.getByRole('button',{name:'Criar conta'})).toBeDisabled();fireEvent.submit(name.closest('form')!);
+ await user.click(screen.getByRole('button',{name:'Entrar'}));await user.click(screen.getByRole('button',{name:'Reenviar confirmação de email'}));expect(screen.getByLabelText('Email')).toBeEnabled();expect(screen.getByRole('button',{name:'Enviar confirmação'})).toBeDisabled();fireEvent.submit(screen.getByLabelText('Email').closest('form')!);
+ expect(fetch.mock.calls.every(c=>c[0]==='/api/config')).toBe(true);expect(JSON.stringify(fetch.mock.calls)).not.toContain('pessoa@example.test');expect(localStorage.length).toBe(0);expect(screen.queryByText(/Já logado como/)).toBeNull();
 });
 it('uses server-confirmed identity, not localStorage, and hides login inputs',async()=>{
  localStorage.setItem('user',JSON.stringify({email:'forged@example.test'}));vi.stubGlobal('fetch',vi.fn(async url=>url==='/api/config'?Response.json({apiVersion:1,authEnabled:true}):Response.json({user:{id:'fixture',name:'Pessoa',email:'verified@example.test'}})));
@@ -29,6 +33,6 @@ it('does not flash login fields while the server is checking the existing sessio
 
 it.each([401,503])('handles session check status %s without trusting stored identity',async status=>{
  const fetch=vi.fn(async url=>url==='/api/config'?Response.json({apiVersion:1,authEnabled:true}):Response.json({message:'Synthetic session response'},{status}));vi.stubGlobal('fetch',fetch);
- render(<App/>);const email=await screen.findByLabelText('Email');if(status===401)expect(email).toBeEnabled();else expect(email).toBeDisabled();
+ render(<App/>);const email=await screen.findByLabelText('Email');expect(email).toBeEnabled();if(status===503)expect(screen.getByRole('button',{name:'Entrar'})).toBeDisabled();else expect(screen.getByRole('button',{name:'Entrar'})).toBeEnabled();
  expect(screen.queryByText(/Já logado como/)).toBeNull();expect(screen.queryByRole('button',{name:'Excluir conta'})).toBeNull();
 });
