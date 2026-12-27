@@ -1,0 +1,18 @@
+[
+  {
+    "label": "pilot",
+    "src": "https://www.youtube-nocookie.com/embed/MEUDBcVjK-k?playsinline=1&rel=0&start=0&autoplay=0",
+    "mode": "local page with real YouTube",
+    "played": false,
+    "error": "frame.waitForFunction: Timeout 15000ms exceeded.",
+    "playerText": "Sign in to confirm you’re not a bot\nThis helps protect our community\nSign in\nLearn more"
+  },
+  {
+    "label": "service",
+    "src": "https://www.youtube-nocookie.com/embed/9Ica_WS7MDg?playsinline=1&rel=0&start=0&autoplay=0",
+    "mode": "local page with real YouTube",
+    "played": false,
+    "error": "frame.waitForFunction: Timeout 15000ms exceeded.",
+    "playerText": "Sign in to confirm you’re not a bot\nThis helps protect our community\nSign in\nLearn more"
+  }
+]

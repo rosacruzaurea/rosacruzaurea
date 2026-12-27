@@ -11,7 +11,7 @@ Site institucional em HTML/CSS/JS puros, sem dependências de runtime. HTML pron
 - Não remover conteúdo editorial por conveniência. Manter URLs locais consistentes, texto sem execução, navegação progressiva e acessibilidade.
 - Nunca colocar chave, cadastro, conteúdo restrito, `.env`, log privado ou dump no repositório. Dados neste projeto são conteúdo público.
 - Não inventar sucesso de inscrição. Canal oficial externo até existir integração aprovada e testada.
-- Não carregar analytics, mapas, vídeos, fontes ou scripts remotos automaticamente.
+- Não carregar analytics, mapas, fontes ou scripts remotos automaticamente. Exceção solicitada para vídeos: players oficiais do YouTube autorizados, sem autoplay inicial; allowlist de frames restrita a www.youtube-nocookie.com. Catálogos longos carregam apenas a seleção.
 - Não adicionar workflow, fazer merge ou publicar sem autorização específica de André. Ler instruções e automações reais do repositório remoto antes de enviar.
 - Resultado de teste local não é homologação, deploy nem confirmação de funcionamento das integrações externas.
 - O gerador não apaga arquivos. Ao retirar rotas, revisar arquivos antigos e obter a autorização aplicável à remoção.

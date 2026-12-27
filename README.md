@@ -1,12 +1,17 @@
 # Rosacruz Áurea · site estático
 
+[Estado atual: PR #8, biblioteca de 2026 em revisão](docs/ESTADO-ATUAL.md).
+[Biblioteca de 2026: inventário, temas, SEO e pendências de transcrição](docs/BIBLIOTECA-2026.md).
+[Histórico do piloto e revisão de privacidade](docs/BIBLIOTECA-PILOTO.md).
+[Plano v3 e histórico das decisões](docs/BIBLIOTECA-PLANO.md).
+
 [Ingresso: destino e limites do cadastro](docs/INGRESSO.md).
 
 ## Revisão visual e SEO · 23/12/2026
 
-[Estado, fontes editáveis, verificações e limites](docs/REVISAO-VISUAL.md). 182 páginas de revisão, incluindo a [Biblioteca de Serviços e Conferências](docs/BIBLIOTECA-SERVICOS.md) por URL direta, sem link no menu.
+[Estado, fontes editáveis, verificações e limites](docs/REVISAO-VISUAL.md). Relatório histórico da composição visual. A versão atual tem 244 páginas ativas, incluindo a [Biblioteca de Serviços e Conferências](docs/BIBLIOTECA-SERVICOS.md) por URL direta, sem link no menu.
 
-Versão de revisão do site institucional em **HTML, CSS e JavaScript puros**. Sem WordPress, framework, banco, instalação de pacotes ou serviço de terceiros carregado automaticamente.
+Versão de revisão do site institucional em **HTML, CSS e JavaScript puros**. Sem WordPress, framework, banco ou dependências de runtime para o site. Os players oficiais do YouTube são a integração externa autorizada; o carregamento pode conectar o navegador ao provedor.
 
 ## Abrir a versão
 
@@ -22,16 +27,16 @@ Abra `http://127.0.0.1:4173/`. O servidor escuta exclusivamente em loopback. Enc
 
 ## Conteúdo desta versão
 
-- Home com três destaques, apresentação da Escola, programação de dezembro de 2026 e últimas palestras.
-- Sobre, Carta Aberta, palestras ao vivo, introdução ao minicurso e privacidade da versão de revisão.
-- Biblioteca com **17 artigos completos**, imagens locais, links aos vídeos originais e busca por texto/tema.
+- Home com três destaques, apresentação da Escola, programação e últimas palestras.
+- Sobre, Carta Aberta, palestras ao vivo e privacidade; Ingresso leva ao cadastro oficial externo da versão de revisão.
+- Biblioteca com **17 artigos completos e 63 vídeos publicados em 2026**, todos com página própria e player. Uma transcrição revisada permite busca temporal; 62 ainda estão pendentes.
 - Diretório com **24 unidades**, seções de endereço, contato e horários e filtros por cidade/estado.
-- Páginas de categoria e estado, preservando esses caminhos do site original. Ao todo, **182 páginas de conteúdo e 25 encaminhamentos HTML**.
+- Páginas de categoria e estado, preservando esses caminhos do site original. Ao todo, **244 páginas ativas e 25 encaminhamentos HTML**.
 - Menu móvel, carrossel manual, navegação por teclado, busca sem distinção de acentos e estados vazios.
 
-A coleta inicial foi feita em **19/10/2026**; as imagens de abertura foram recuperadas da auditoria de 18/10/2026. A lista de origem e hashes está em [docs/source-manifest.json](docs/source-manifest.json), e as rotas em [docs/routes.json](docs/routes.json).
+O inventário anual de vídeos foi conferido em **27/12/2026** e está em [content/library-coverage.json](content/library-coverage.json). A coleta inicial do restante do site foi feita em **19/10/2026**; as imagens de abertura foram recuperadas da auditoria de 18/10/2026. A lista de origem e hashes está em [docs/source-manifest.json](docs/source-manifest.json), e as rotas em [docs/routes.json](docs/routes.json).
 
-Prévias históricas de outubro: [desktop](docs/previews/desktop.png), [celular](docs/previews/mobile.png), [biblioteca no celular](docs/previews/library-mobile.png), [biblioteca completa](docs/previews/library-desktop.png) e [endereços](docs/previews/addresses-desktop.png). [Descrição preparada para o PR e galeria](docs/PULL_REQUEST.md); o PR ainda não está aberto no GitHub.
+Prévias históricas de outubro: [desktop](docs/previews/desktop.png), [celular](docs/previews/mobile.png), [biblioteca no celular](docs/previews/library-mobile.png), [biblioteca completa](docs/previews/library-desktop.png) e [endereços](docs/previews/addresses-desktop.png). [Descrição inicial de PR e galeria](docs/PULL_REQUEST.md), preservada como histórico; consultar o estado atual acima para a revisão vigente.
 
 ## Editar e verificar
 
@@ -44,6 +49,10 @@ Prévias históricas de outubro: [desktop](docs/previews/desktop.png), [celular]
 node tools/build.mjs
 node tools/check.mjs
 node tools/check-seo.mjs
+node tools/check-library.mjs
+node tools/check-library-2026.mjs
+node tools/check-youtube.mjs
+node tools/check-ingresso.mjs
 ```
 
 O gerador usa somente bibliotecas nativas do Node e não consulta serviços externos. Ele atualiza o HTML versionado. Nenhum comando instala pacote, publica ou faz push. Ao excluir uma rota do conteúdo, também revisar o arquivo HTML antigo: o gerador intencionalmente não apaga arquivos.

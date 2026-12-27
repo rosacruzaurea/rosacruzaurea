@@ -1,0 +1,24 @@
+[
+  {
+    "url": "https://rosacruzaurea.github.io/static-site/biblioteca-de-palestras/pioneirismo-espiritual-meudbcvjk-k/index.html",
+    "status": 200,
+    "sha256": "bfc6e66cc8a6ef26156e98cfb7c52bbbe6d7c928e441646af86321d65f220219",
+    "matchesCandidate": true
+  },
+  {
+    "url": "https://rosacruzaurea.github.io/static-site/assets/library-index.json",
+    "status": 200,
+    "sha256": "7f4735d97324ff008db74449b7cb7d4e60723863688265347dfdd6550df63195",
+    "matchesCandidate": true
+  },
+  {
+    "url": "https://rosacruzaurea.github.io/static-site/biblioteca-de-palestras/index.html",
+    "status": 200,
+    "sha256": "5d86edc535fbae56494bec86095ba4573c2fb6a193433a79f76b8a24dc594fbb",
+    "matchesCandidate": true
+  },
+  {
+    "url": "https://rosacruzaurea.github.io/static-site/assets/transcripts/MEUDBcVjK-k.vtt",
+    "status": 404
+  }
+]
