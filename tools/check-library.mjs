@@ -11,8 +11,8 @@ test('63 lectures, existing 17 texts and both original recordings preserved',()=
 test('title case/accent normalization',()=>assert.equal(search(records,{q:'PIONEIRISMO',scope:'title'}).results[0].record.id,v.id));
 test('spoken phrase and timestamps',()=>{const r=search(records,{q:'"bússola"',scope:'content'}).results.find(x=>x.record.id===v.id);assert(r?.moments.length);assert(r.moments.some(m=>m.startMs>3600000));});
 test('body, not only excerpt',()=>{const r=records.find(r=>r.format==='text');const word=r.body.split(' ').find(w=>w.length>8&&!r.description.includes(w)&&!r.title.includes(w));assert(word);assert(search(records,{q:word,scope:'content'}).results.some(x=>x.record.id===r.id));});
-test('speaker search and filter',()=>{assert.equal(search(records,{q:'carlos cesar',scope:'speaker'}).results.length,1);assert.equal(search(records,{speaker:'Carlos César'}).results.length,1);assert.equal(search(records,{speaker:'unknown'}).results.length,79);});
-test('format/tag/review coverage',()=>{assert.equal(search(records,{format:'video'}).results.length,63);assert.equal(search(records,{tag:'Pioneirismo espiritual'}).results.length,1);assert.equal(search(records,{coverage:'transcript'}).results.length,1);});
+test('speaker search and filter',()=>{const expected=records.filter(r=>r.speakers.includes('Carlos César')).length;assert(expected>1);assert.equal(search(records,{q:'carlos cesar',scope:'speaker'}).results.length,expected);assert.equal(search(records,{speaker:'Carlos César'}).results.length,expected);assert.equal(search(records,{speaker:'unknown'}).results.length,records.filter(r=>!r.speakers.length).length);});
+test('format/tag/review coverage',()=>{assert.equal(search(records,{format:'video'}).results.length,63);assert.equal(search(records,{tag:'Pioneirismo espiritual'}).results.length,1);assert.equal(search(records,{coverage:'transcript'}).results.length,63);});
 test('realization dates distinct from publication',()=>{assert.equal(search(records,{from:'2026-12-15',to:'2026-12-15'}).results.length,1);assert.equal(search(records,{dateType:'publication',from:'2026-12-15',to:'2026-12-15'}).results.length,1);assert(search(records,{from:'2027-01-01',to:'2026-01-01'}).error);});
 test('sort/reset/empty/query limits',()=>{assert.notEqual(search(records,{sort:'oldest'}).results[0].record.id,v.id);assert.equal(search(records,{q:'zzzzxxxxxxxx'}).results.length,0);assert.equal(search(records,{}).results.length,80);assert(parseQuery('a '.repeat(500)).length<=20);});
 test('unsafe search is data, no regex execution',()=>assert.equal(search(records,{q:'<script>alert(1)</script>'}).results.length,0));
@@ -21,7 +21,7 @@ test('unreviewed text and unsafe source rejected',()=>{assert.throws(()=>verifyV
 test('all artifacts originate from sanitized source',()=>{const index=JSON.parse(fs.readFileSync(new URL('../site/assets/library-index.json',import.meta.url))).records.find(r=>r.id===v.id);assert.deepEqual(index.segments,v.transcript.segments);assert.equal(v.transcript.segments.length,664);for(const s of v.transcript.segments){assert(s.endMs>s.startMs);assert(!/\[música\]/.test(s.text));}const html=fs.readFileSync(new URL('../site'+v.path+'index.html',import.meta.url),'utf8');assert.equal((html.match(/data-start=/g)||[]).length,664);assert(html.includes('https://www.youtube-nocookie.com/embed/'+v.id));assert(!/<video|<audio/.test(html));assert(html.includes('noindex,nofollow'));assert(html.includes('Revisão editorial')||html.includes('revisão editorial'));});
 test('no transcript export or download control',()=>{
  const html=fs.readFileSync(new URL('../site'+v.path+'index.html',import.meta.url),'utf8');
- assert(!/\sdownload(?:[\s=>])|Baixar transcri|href="[^"]+\.(?:srt|vtt)(?:[?#"])/i.test(html));
+ assert(!/<(?:a|area)\b[^>]*\sdownload(?:[\s=>])|Baixar transcri|href="[^"]+\.(?:srt|vtt)(?:[?#"])/i.test(html));
  const dir=new URL('../site/assets/transcripts/',import.meta.url);
  assert(!fs.existsSync(dir)||fs.readdirSync(dir).length===0,'no legacy transcript export in deploy output');
  assert(html.includes('Ler transcrição revisada'));
@@ -53,7 +53,16 @@ test('every lecture has its own page, player, dates and truthful transcript stat
  const html=fs.readFileSync(new URL('../site'+video.path+'index.html',import.meta.url),'utf8');
  assert(html.includes('youtube-nocookie.com/embed/'+video.id));assert(!html.includes('datetime=\"null\"'));
  if(video.transcript.status==='pending-source'){assert.equal(video.transcript.segments.length,0);assert(html.includes('Transcrição em preparação'));}
- assert(!/\sdownload(?:[\s=>])|href=\"[^\"]+\.(?:srt|vtt)(?:[?#\"])/i.test(html));
+ assert(!/<(?:a|area)\b[^>]*\sdownload(?:[\s=>])|href=\"[^\"]+\.(?:srt|vtt)(?:[?#\"])/i.test(html));
+ }
+});
+test('all 63 transcript projections match HTML/index with bounded times',()=>{
+ const indexed=JSON.parse(fs.readFileSync('site/assets/library-index.json')).records;
+ for(const video of videos){
+  const t=video.transcript;assert.equal(t.status,'reviewed');assert.equal(t.editorialStatus,'pending-presidium');assert(t.reviewScope);assert(t.segments.length);
+  assert.deepEqual(indexed.find(r=>r.id===video.id).segments,t.segments);
+  const html=fs.readFileSync('site'+video.path+'index.html','utf8');assert.equal((html.match(/data-start=/g)||[]).length,t.segments.length);
+  for(const seg of t.segments){assert(seg.endMs<=video.durationSeconds*1000);assert(html.includes('id="fala-'+seg.startMs+'"'));}
  }
 });
 console.log(checks,'library test groups passed');

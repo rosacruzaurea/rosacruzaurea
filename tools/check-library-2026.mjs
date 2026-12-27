@@ -15,7 +15,7 @@ for(const v of videos){
  if(!v.lectureDate){unknownDates++;assert(html.includes('Data de realização não informada'));}
  for(const id of v.relatedVideoIds)assert(videos.some(x=>x.id===id));
 }
-assert.equal(reviewed,1);assert.equal(unknownDates,8);assert(fs.readFileSync('site/robots.txt','utf8').includes('Disallow: /'));
+assert.equal(reviewed,63);assert.equal(unknownDates,6);assert(fs.readFileSync('site/robots.txt','utf8').includes('Disallow: /'));
 const start=performance.now(),prepared=prepare(recordsFor(data)),preparedMs=performance.now()-start,times=[];
 for(const q of ['gnosis','bússola','consciência','vida','"busca da verdade"','palavra consciente','zzzzxxxx']){const t=performance.now();search(prepared,{q});times.push(performance.now()-t);}
-console.log(JSON.stringify({videos:videos.length,records:index.records.length,reviewed,pending:videos.length-reviewed,unknownDates,videoObjects:videos.length,llmsLinks:videos.length,indexBytes:fs.statSync('site/assets/library-index.json').size,prepareMs:+preparedMs.toFixed(2),maxSearchMs:+Math.max(...times).toFixed(2),privacy:'Only previously reviewed transcript; no raw caption text in new pages',preview:'noindex; no indexing guarantee'},null,2));
+console.log(JSON.stringify({videos:videos.length,records:index.records.length,reviewed,pending:videos.length-reviewed,unknownDates,videoObjects:videos.length,llmsLinks:videos.length,indexBytes:fs.statSync('site/assets/library-index.json').size,prepareMs:+preparedMs.toFixed(2),maxSearchMs:+Math.max(...times).toFixed(2),privacy:'63 privacy-reviewed projections; editorial approval pending; no dedicated transcript exports',preview:'noindex; no indexing guarantee'},null,2));

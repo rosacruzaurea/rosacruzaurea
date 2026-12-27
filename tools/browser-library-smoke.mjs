@@ -24,8 +24,8 @@ await run('reviewed transcript, timestamp and return',true,async p=>{
  const link=p.locator('.lib-seek').nth(60),seconds=await link.getAttribute('data-seek');await link.click();assert.equal(new URL(await p.locator('#player iframe').getAttribute('src')).searchParams.get('start'),seconds);
  await p.getByRole('link',{name:'← Voltar à biblioteca',exact:true}).click({noWaitAfter:true});await p.waitForURL(catalog,{waitUntil:'domcontentloaded'});await p.locator('#library-search').waitFor({state:'visible'});assert.equal(await p.locator('.lib-card').count(),80);
 });
-await run('new video metadata and pending-caption notice',true,async p=>{
- await p.goto(base+edited.path.slice(1),{waitUntil:'domcontentloaded'});assert.equal(await p.locator('#player iframe').count(),1);assert((await p.locator('#player iframe').getAttribute('src')).includes(edited.id));assert(await p.getByRole('heading',{name:'Transcrição em preparação'}).isVisible());assert.equal(await p.locator('[download],a[href$=".srt"],a[href$=".vtt"]').count(),0);assert(!/Mais informações:/.test(await p.locator('.lib-prose').innerText()));await p.screenshot({path:path.join(dir,`smoke-${live?'public':'local'}-video-${width}.png`)});
+await run('new video metadata and reviewed transcript',true,async p=>{
+ await p.goto(base+edited.path.slice(1),{waitUntil:'domcontentloaded'});assert.equal(await p.locator('#player iframe').count(),1);assert((await p.locator('#player iframe').getAttribute('src')).includes(edited.id));assert.equal(await p.locator('#transcricao li').count(),edited.transcript.segments.length);assert(await p.locator('#transcricao summary').isVisible());assert.equal(await p.locator('[download],a[href$=".srt"],a[href$=".vtt"]').count(),0);assert(!/Mais informações:/.test(await p.locator('.lib-prose').innerText()));await p.screenshot({path:path.join(dir,`smoke-${live?'public':'local'}-video-${width}.png`)});
 });
 await run('complete static catalog without JavaScript',false,async p=>{await p.goto(catalog,{waitUntil:'domcontentloaded'});assert.equal(await p.locator('.lib-card:visible').count(),80);assert(!await p.locator('#library-search').isVisible());});
 }finally{await b.close();save();}
