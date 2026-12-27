@@ -4,4 +4,4 @@ InterfaceReact migrada doBFF; sem backend, banco ou dados privados neste diretó
 
 `npm ci --include=dev --ignore-scripts`; `npm run check`.
 
-Testes usam dados sintéticos. O frontend não habilita formulários antes de confirmar o contrato daAPI. Não remover esse comportamento para demonstrar um cadastro fictício. Produção doBFF tem gates independentes.
+Testes usam dados sintéticos. O frontend mostra formulários desativados sem API; só habilita envio após confirmar o contrato e a situação de sessão. Não remover esse comportamento para demonstrar um cadastro fictício. Produção doBFF tem gates independentes.

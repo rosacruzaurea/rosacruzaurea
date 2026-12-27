@@ -38,14 +38,16 @@ const scriptPath=path.resolve(root,'site/lembretes',script.getAttribute('src'));
 assert.ok(scriptPath.startsWith(path.join(root,'site/lembretes/assets/')));
 dom.window.eval(fs.readFileSync(scriptPath,'utf8'));
 try {
- for(let i=0;i<100&&!dom.window.document.body.textContent.includes('Esta tela não solicita');i++)await new Promise(r=>setTimeout(r,50));
- assert.match(dom.window.document.body.textContent,/Esta tela não solicita dados de cadastro/);
- assert.equal(dom.window.document.querySelectorAll('input,form').length,0);
+ for(let i=0;i<100&&!dom.window.document.body.textContent.includes('Os campos estão desativados');i++)await new Promise(r=>setTimeout(r,50));
+ assert.match(dom.window.document.body.textContent,/Os campos estão desativados/);
+ assert.equal(dom.window.document.querySelectorAll('#root form').length,1);
+ assert.ok([...dom.window.document.querySelectorAll('#root input')].every(input=>input.matches(':disabled')));
  assert.equal(dom.window.document.querySelectorAll('h1').length,1);
  assert.equal(dom.window.location.hash,'');
  assert.ok(calls.length>0&&calls.every(call=>call.url==='/api/config'&&call.options.cache==='no-store'&&call.options.credentials==='same-origin'));
  assert.ok(!JSON.stringify(calls).includes('synthetic-only'));
- assert.equal(dom.window.document.querySelector('#root a').href,'https://rosacruzaurea.github.io/rosacruzaurea-staging/palestras-ao-vivo/');
+ assert.ok(dom.window.document.querySelector('#root input[type="email"]'));
+ assert.ok(dom.window.document.querySelector('#root input[type="password"]'));
  assert.equal(dom.window.document.querySelectorAll('script[src*="challenges.cloudflare.com"]').length,0);
 } finally {dom.window.close();}
 const server=spawn(process.execPath,['tools/serve.mjs'],{cwd:root,env:{...process.env,PORT:'0'},stdio:['ignore','pipe','pipe']});

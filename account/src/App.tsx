@@ -1,3 +1,4 @@
+import {DeleteAccount} from './DeleteAccount';
 import {BackendBoundary} from './BackendBoundary';
 import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { api, ApiError } from './api';
@@ -7,13 +8,17 @@ import { Turnstile } from './Turnstile';
 import { NotificationSettings } from './NotificationSettings';
 import { detachCurrentDevice } from './push-device';
 
-export function Account() {
+export function Account({availability='ready'}:{availability?:'ready'|'checking'|'unavailable'}={}) {
   const [mode, setMode] = useState<'login' | 'register' | 'resend'>('login');
   const [pendingEmail, setPendingEmail] = useState<string | null>(null);
   const [challenge, setChallenge] = useState('');
   const [challengeEpoch, setChallengeEpoch] = useState(0);
   const [user, setUser] = useState<PublicUser | null>(null);
-  const [checking, setChecking] = useState(true);
+  const [checking, setChecking] = useState(availability!=='unavailable');
+  const [sessionUnavailable,setSessionUnavailable]=useState(false);
+  const [notice,setNotice]=useState('');
+  const enabled=availability==='ready'&&!sessionUnavailable;
+  const isChecking=availability==='checking'||(availability==='ready'&&checking);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
   const sequence = useRef(0);
@@ -21,6 +26,7 @@ export function Account() {
   const title = useRef<HTMLHeadingElement>(null);
 
   useEffect(() => {
+    if(availability!=='ready'){setChecking(availability==='checking');setUser(null);return;}
     const controller = new AbortController();
     async function check() {
       if (inFlight.current) return;
@@ -28,10 +34,11 @@ export function Account() {
       // Keep the authenticated view mounted when a browser permission prompt restores focus.
       try {
         const data = await api('/api/me', undefined, controller.signal);
-        if (turn === sequence.current) { setUser(data.user ?? null); setError(''); }
+        if (turn === sequence.current) { setUser(data.user ?? null); setError(''); setSessionUnavailable(false); }
       } catch (e) {
         if (turn !== sequence.current || controller.signal.aborted) return;
         setUser(null);
+        setSessionUnavailable(!(e instanceof ApiError && e.status===401));
         setError(e instanceof ApiError && e.status === 401 ? '' : 'Não foi possível verificar sua sessão. Tente entrar novamente.');
       } finally { if (turn === sequence.current && !controller.signal.aborted) setChecking(false); }
     }
@@ -39,11 +46,11 @@ export function Account() {
     window.addEventListener('focus', check);
     window.addEventListener('pageshow', check);
     return () => { controller.abort(); sequence.current++; window.removeEventListener('focus', check); window.removeEventListener('pageshow', check); };
-  }, []);
+  }, [availability]);
 
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    if (inFlight.current) return;
+    if (inFlight.current || !enabled || checking) return;
     if (mode !== 'login' && !challenge) { setError('Conclua a verificação de segurança.'); return; }
     inFlight.current = true;
     ++sequence.current;
@@ -67,7 +74,7 @@ export function Account() {
   }
 
   async function resend() {
-    if (inFlight.current || !pendingEmail || !challenge) return;
+    if (!enabled || inFlight.current || !pendingEmail || !challenge) return;
     inFlight.current = true; setBusy(true); setError('');
     try { await api('/api/auth/send-verification-email', { email: pendingEmail, turnstileToken: challenge }); }
     catch (e) { setError(e instanceof Error ? e.message : 'Não foi possível reenviar.'); }
@@ -92,7 +99,9 @@ export function Account() {
       <div className="account-intro"><h1>Lembretes</h1><p>Escolha receber notificações das palestras e de outras atividades.</p></div>
       <section className="access" aria-labelledby="form-title">
         <div className="card">
-          {checking ? <><h2 id="form-title">Um instante</h2><p role="status">Verificando sua sessão…</p></> : pendingEmail ? <>
+          {availability!=='ready'&&<p role="status" className="availability-notice">{availability==='checking'?'Verificando a disponibilidade do serviço…':'Cadastro e login indisponíveis neste ambiente. Os campos estão desativados; não é possível verificar uma sessão aqui.'}</p>}
+          {notice&&<p role="status">{notice}</p>}
+          {isChecking ? <><h2 id="form-title">Um instante</h2><p role="status">Verificando sua sessão…</p></> : pendingEmail ? <>
             <h2 id="form-title" ref={title} tabIndex={-1}>Confira seu email</h2>
             <p role="status">Se o endereço precisar de confirmação, você receberá um link válido por uma hora. Confira também a pasta de spam.</p>
             <p>Depois de confirmar, volte para entrar com sua senha.</p>
@@ -101,10 +110,8 @@ export function Account() {
             <button className="primary" disabled={busy || !challenge} onClick={resend}>{busy ? 'Aguarde…' : 'Reenviar email'}</button>
             <p className="switch"><button disabled={busy} onClick={() => { setPendingEmail(null); setMode('login'); setError(''); }}>Voltar para entrar</button></p>
           </> : user ? <>
-            <h2 id="form-title" ref={title} tabIndex={-1}>Olá, {user.name}.</h2>
-            <p className="lead">Você está na sua área de acesso.</p>
-            <div className="account"><span>EMAIL DA CONTA</span><p>{user.email}</p></div>
-            <p>Este é o primeiro passo do aplicativo. Os conteúdos da comunidade serão adicionados nas próximas etapas.</p>
+            <h2 id="form-title" ref={title} tabIndex={-1}>Já logado como {user.email}</h2>
+            <DeleteAccount onDeleted={()=>{sequence.current++;setUser(null);setPendingEmail(null);setMode('login');setError('');setNotice('Conta excluída. Suas sessões e preferências de lembretes foram removidas.');}} />
             <NotificationSettings key={user.id} />
             {error && <p className="error" role="alert">{error}</p>}
             <button className="primary" disabled={busy} onClick={logout}>{busy ? 'Saindo…' : 'Sair da conta'}</button>
@@ -112,13 +119,13 @@ export function Account() {
             <h2 id="form-title" ref={title} tabIndex={-1}>{mode === 'register' ? 'Crie sua conta' : mode === 'resend' ? 'Reenviar confirmação' : 'Boas-vindas'}</h2>
             <p className="lead">{mode === 'register' ? 'Preencha os campos para começar.' : mode === 'resend' ? 'Informe o email usado no cadastro.' : 'Entre para acessar seu espaço.'}</p>
             <form onSubmit={submit} aria-busy={busy}>
-              <fieldset disabled={busy}>
+              <fieldset disabled={busy || !enabled}>
                 {mode === 'register' && <label>Nome<input name="name" type="text" autoComplete="name" minLength={2} maxLength={100} required /></label>}
                 <label>Email<input name="email" type="email" autoComplete="email" maxLength={254} required /></label>
                 {mode !== 'resend' && <label>Senha<input name="password" type="password" autoComplete={mode === 'register' ? 'new-password' : 'current-password'} minLength={12} maxLength={128} aria-describedby={mode === 'register' ? 'password-hint' : undefined} required /></label>}
                 {mode === 'register' && <p className="hint" id="password-hint">Use de 12 a 128 caracteres. Uma frase longa ajuda.</p>}
                 {error && <p className="error" role="alert">{error}</p>}
-                {mode !== 'login' && <Turnstile key={`${mode}-${challengeEpoch}`} action={mode === 'register' ? 'register' : 'resend'} onToken={setChallenge} />}
+                {enabled && mode !== 'login' && <Turnstile key={`${mode}-${challengeEpoch}`} action={mode === 'register' ? 'register' : 'resend'} onToken={setChallenge} />}
                 <button className="primary" type="submit" disabled={mode !== 'login' && !challenge}>{busy ? 'Aguarde…' : mode === 'register' ? 'Criar conta' : mode === 'resend' ? 'Enviar confirmação' : 'Entrar'}</button>
               </fieldset>
             </form>
@@ -134,5 +141,5 @@ export function Account() {
 
 export function App() {
   const [initialToken]=useState(()=>{const value=new URLSearchParams(window.location.hash.slice(1)).get('token')||'';if(window.location.hash)window.history.replaceState(null,'',window.location.pathname+window.location.search);return value;});
-  return <BackendBoundary>{new URLSearchParams(window.location.search).has('confirmar-email') ? <ConfirmEmail initialToken={initialToken} /> : <Account />}</BackendBoundary>;
+  return <BackendBoundary fallback={state=><Account availability={state}/>} >{new URLSearchParams(window.location.search).has('confirmar-email') ? <ConfirmEmail initialToken={initialToken} /> : <Account />}</BackendBoundary>;
 }

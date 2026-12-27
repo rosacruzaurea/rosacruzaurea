@@ -12,6 +12,10 @@ Há republicações de gravações anteriores e seis datas de realização desco
 
 PR #8 mergeado em `7a94b652bb18d76d4f3f995d12a24b56b5846f44`, mesma árvore do candidato `a891a4e`. Biblioteca publicada e conferida nos novos endereços. Artefatos da etapa de renomeação: principal `d23dd5c`, staging inicial `84769ff`; 138 arquivos HTTP/hash verificados. Lembretes posteriormente publicado no staging em `c0d2269`, a partir do código `cc92b29`, Pages 52063584566 aprovado e 83 arquivos HTTP/hash conferidos; API ausente (404), conforme comportamento de indisponibilidade testado.
 
+## Incremento: formulário, sessão e exclusão
+
+Cadastro/login visíveis e desativados quando a API estiver indisponível. Durante a consulta de sessão não há formulário; uma sessão confirmada mostra “Já logado como …”, preferências e Excluir conta. Confirmação de exclusão exige senha e aceite explícito, sem token/identidade em localStorage. BFF atualizado em seu PR, sem deploy ou remoção dos gates de produção. 40 testes do frontend passaram, além de tipos/build, DOM do bundle, HTTP local e regressões de menu/rodapé em login, conta autenticada e confirmação. BFF `4033e76`, CI 52092844602 aprovada: 47 unitários e 42 integrações, incluindo cascatas, revogação e isolamento. Sem teste com contas reais.
+
 ## Ajuste de estrutura: Lembretes
 
 Lembretes agora usa os mesmos fragmentos e assets de menu/rodapé da agenda, fora da raiz React. Um único `main`, CSS restrito à conta e ausência de rodapé/marca duplicados. Estrutura presente sem JavaScript e preservada nos estados de erro da API, login e confirmação. 33 testes da conta, regressões do bundle/DOM/HTTP, 245 páginas e testes da biblioteca passaram. Nova revisão visual continua indisponível por falta de navegador/CDP; não foi alterada a sandbox. Aplicação `fab3e71`, artefato staging `4c4f80e`, Pages 52091595740 aprovado: 18 páginas, destinos locais do menu/rodapé e recursos comparados por HTTP/hash. PR #9 atualizado, sem merge.
@@ -25,7 +29,7 @@ Lembretes agora usa os mesmos fragmentos e assets de menu/rodapé da agenda, for
 
 A agenda agora possui chamada para `/lembretes/`. O frontend usa apenas `/api/` na mesma origem HTTPS, com contrato de configuração e recusa explícita de cadastro quando indisponível. GitHub Pages não executa essa API. Separação, testes e limites em [FRONTEND-BFF](FRONTEND-BFF.md).
 
-## Verificação desta etapa
+## Verificação da separação inicial (histórico)
 
 33 testes da interface, tipos, bundle, execução DOM do bundle real e respostas HTTP do servidor local passaram. Gerador verifica hash das fontes do bundle. 245 páginas, 9161 referências locais, 116 URLs no sitemap, 18 grupos de testes da biblioteca e 63 VideoObjects/links LLM validados. Conta excluída do sitemap. Bibliotecas de terceiros distribuídas com seus avisos de licença.
 

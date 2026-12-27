@@ -7,6 +7,8 @@ export const credentials = z.object({
 
 export const registration = credentials.extend({ name: z.string().trim().min(2).max(100) });
 
+export const deleteAccount = z.object({ password: credentials.shape.password, confirm: z.literal(true) }).strict();
+
 export const emptyBody = z.object({}).strict();
 export const verificationRequest = credentials.pick({ email: true });
 export const verificationToken = z.object({ token: z.string().min(1).max(2048) }).strict();

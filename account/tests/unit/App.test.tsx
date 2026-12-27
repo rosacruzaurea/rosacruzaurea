@@ -35,7 +35,7 @@ describe('account interface', () => {
     await user.type(screen.getByLabelText('Email'), 'fixture@example.test');
     await user.type(screen.getByLabelText('Senha'), 'Uma frase apenas para testes!');
     await user.click(screen.getByRole('button', { name: /^Entrar$/ }));
-    expect(await screen.findByRole('heading', { name: 'Olá, Pessoa Teste.' })).toBeVisible();
+    expect(await screen.findByRole('heading', { name: 'Já logado como fixture@example.test' })).toBeVisible();
     expect(await screen.findByRole('heading', { name: 'Calendário nacional 2027' })).toBeVisible();
     await user.click(screen.getByRole('button', { name: 'Sair da conta' }));
     expect(await screen.findByRole('heading', { name: 'Boas-vindas' })).toBeVisible();

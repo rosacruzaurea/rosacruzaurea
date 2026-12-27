@@ -12,7 +12,7 @@ A interface de conta foi migrada do candidato privado `rosacruzaurea-bff@2078acf
 
 A separação de repositórios não exige origens web distintas. O frontend usa somente `/api/` na **mesma origem HTTPS**. A futura hospedagem deverá rotear essa área para o BFF; GitHub Pages sozinho não executa a API. Não há CORS aberto, endpoint configurável pelo visitante ou token em localStorage. Não colocar secrets em variáveisVITE.
 
-`GET /api/config` deve responder JSON com `apiVersion:1` e `authEnabled:true`. Sem esse contrato, a tela não monta cadastro/login nem Turnstile, e informa indisponibilidade. HTTP200 de fallbackHTML não é API funcional. Este sinal não é autorização do usuário nem prova de disponibilidade do banco: todas as operações continuam validadas no servidor.
+`GET /api/config` deve responder JSON com `apiVersion:1` e `authEnabled:true`. Sem esse contrato, a tela mostra cadastro/login com campos e envios desativados, informa indisponibilidade e não monta Turnstile. Enquanto consulta disponibilidade e sessão, mantém o estado de carregamento, sem assumir usuário anônimo. HTTP200 de fallbackHTML não é API funcional. Este sinal não é autorização do usuário nem prova de disponibilidade do banco: todas as operações continuam validadas no servidor.
 
 Autenticação reutiliza o fluxo anterior: confirmação de email, login por senha, cookiesHttpOnly/SameSite/Secure emHTTPS, Originexato, limites e validação de dados. A confirmação usa `/lembretes/?confirmar-email#token=...`, limpa o fragmento do histórico imediatamente e exige clique. Preferências e ativação por dispositivo permanecem desligadas por padrão. Conta não comprova filiação.
 
@@ -47,4 +47,10 @@ Chrome/CDP indisponível na nova rodada: testesDOM não comprovam layout, dispos
 
 A página reutiliza `render()` e os mesmos fragmentos, CSS e JavaScript de menu/rodapé das páginas institucionais. A raiz React fica dentro de um único `main`, sem marca/rodapé alternativos ou layout de aplicação em tela inteira. O shell existe no HTML, inclusive sem JavaScript e quando a API está indisponível. Os estilos da conta estão limitados a `.rc-account`; não podem modificar o cabeçalho/rodapé.
 
-Regressões: `node tools/check-account.mjs` compara os fragmentos com a agenda, confere menu/Escape, CSS isolado e falha fechada; `node tools/check-account-shell.mjs` verifica login/confirmação com API sintética. São provas DOM/HTTP, não revisão visual nem homologação do backend.
+Regressões: `node tools/check-account.mjs` compara os fragmentos com a agenda, confere menu/Escape, CSS isolado e falha fechada; `node tools/check-account-shell.mjs` verifica login, conta autenticada e confirmação com API sintética. São provas DOM/HTTP, não revisão visual nem homologação do backend.
+
+## Sessão reconhecida e exclusão
+
+A sessão é validada por `/api/me`, com cookie HttpOnly/SameSite e Secure em HTTPS; não há token ou identidade persistidos em localStorage. Com sessão válida, cadastro/login desaparecem e a tela informa “Já logado como …”, mantendo as preferências e a opção Excluir conta. Uma resposta indisponível não vira login válido nem autoriza envio.
+
+Excluir conta abre confirmação com senha atual e aceite explícito. O BFF só aceita POST da mesma origem, sessão verificada e payload sem seletor de alvo; a biblioteca valida a senha. A interface aguarda sucesso real, limpa a senha após tentativa e mantém a conta em erro. Revogação/cascatas e isolamento são testados no PR do BFF. Staging estático não executa exclusão nem cadastro real.

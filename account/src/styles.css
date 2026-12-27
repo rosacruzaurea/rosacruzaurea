@@ -42,3 +42,7 @@
 .rc-account .selected-reminder{background:#f3f3f3;padding:18px;margin-bottom:24px}
 .rc-account .event-category{display:inline-block;margin-left:10px;padding:3px 8px;border:1px solid currentColor;border-radius:3px;font-size:13px}
 @media(max-width:600px){.rc-account{padding:32px 0 40px}.rc-account .card{padding:20px}.rc-account h2{font-size:24px}}
+.rc-account .availability-notice{padding:16px;background:#f3f3f3;border-left:3px solid #777}
+.rc-account .text-link{border:0;background:none;color:#304e44;text-decoration:underline;padding:8px 0}
+.rc-account .delete-account{margin:16px 0 28px}
+.rc-account .delete-account .secondary{margin-top:12px}

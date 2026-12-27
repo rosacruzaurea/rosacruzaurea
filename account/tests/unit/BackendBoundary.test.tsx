@@ -7,5 +7,5 @@ it('opens the existing interface only after the API contract is confirmed',async
 it('removes the confirmation fragment even when the API is unavailable',async()=>{
  const {App}=await import('../../src/App');window.history.replaceState(null,'','/lembretes/?confirmar-email#token=synthetic-only');
  const fetch=vi.fn().mockResolvedValue(new Response('Unavailable',{status:503}));vi.stubGlobal('fetch',fetch);render(<App/>);
- expect(window.location.hash).toBe('');await screen.findByText(/não solicita dados de cadastro/);expect(screen.queryByLabelText('Email')).toBeNull();expect(JSON.stringify(fetch.mock.calls)).not.toContain('synthetic-only');window.history.replaceState(null,'','/');
+ expect(window.location.hash).toBe('');await screen.findByText(/Os campos estão desativados/);expect(screen.getByLabelText('Email')).toBeDisabled();expect(JSON.stringify(fetch.mock.calls)).not.toContain('synthetic-only');window.history.replaceState(null,'','/');
 });
