@@ -1,6 +1,13 @@
 {
   "schemaVersion": 1,
   "pilot": true,
+  "scope": {
+    "year": 2026,
+    "included": 63,
+    "excluded": 13,
+    "checkedAt": "2026-12-27",
+    "transcriptReview": "Only reviewed text is public; pending captions have no segments."
+  },
   "videos": [
     {
       "id": "MEUDBcVjK-k",
@@ -10,20 +17,21 @@
       "summary": "O pioneirismo espiritual começa quando cada pessoa assume a transformação da própria consciência e encontra, no Corpo Vivo da Escola, um campo de trabalho compartilhado. Essa prática pode abrir espaço para um despertar coletivo em ondas: uma humanidade que transforma a experiência em autoconhecimento e vive sua relação com o Espírito de modo mais consciente.",
       "lectureDate": "2026-12-15",
       "dateSource": "YouTube: Transmitido ao vivo em 15 de dez. de 2026",
-      "publishedAt": null,
-      "durationSeconds": null,
+      "publishedAt": "2026-12-15",
+      "durationSeconds": 5366,
       "speakers": [
         "Carlos César"
       ],
       "speakerStatus": "Carlos César identificado na apresentação. Grafia do nome do palestrante principal ainda a confirmar.",
       "sourceTags": [],
-      "sourceTagsStatus": "não disponíveis na fonte pública consultada",
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
       "tags": [
-        "Pioneirismo espiritual",
-        "Autoconhecimento",
-        "Consciência"
+        "pioneirismo espiritual",
+        "autoconhecimento",
+        "consciência",
+        "corpo vivo"
       ],
-      "tagsStatus": "curadoria proposta para revisão",
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
       "thumbnail": "assets/pioneirismo-espiritual-meudbcvjk-k.jpg",
       "transcript": {
         "status": "reviewed",
@@ -3358,14 +3366,2975 @@
       },
       "source": "https://www.youtube.com/watch?v=MEUDBcVjK-k",
       "channelUrl": "https://www.youtube.com/@rosacruzaurea",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-27",
       "playback": {
-        "mode": "external-link",
-        "status": "awaiting-authorized-media-copy"
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
       },
       "article": {
         "status": "not-written",
         "body": ""
+      },
+      "publicationDateSource": "YouTube: Transmitido ao vivo em 15 de dez. de 2026",
+      "categories": [
+        "caminho espiritual"
+      ],
+      "relatedVideoIds": [],
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=MEUDBcVjK-k",
+        "retrievedAt": "2026-12-27T03:15:15.918393+00:00",
+        "savedHtmlSha256": "e691d013f0053c945eafb4e95523e880563df243ec1d32ea8f628d0f6bf16cd3"
+      }
+    },
+    {
+      "id": "tOYxLZr-d9M",
+      "path": "/biblioteca-de-palestras/a-transicao-aquariana-adaptacao-ou-uma-nova-realidade-toyxlzr-d9m/",
+      "title": "A transição aquariana: adaptação ou uma nova realidade?",
+      "description": "A atmosfera aquariana nos leva a rever a ideia de que a instabilidade é apenas uma passagem rumo à antiga segurança. Entre adaptação exterior e transformação interior, a autoiniciação aponta para uma consciência capaz de viver no fluxo, reconhecer suas próprias forças e manter viva a ligação com o Espírito em meio à mudança.",
+      "summary": "A atmosfera aquariana nos leva a rever a ideia de que a instabilidade é apenas uma passagem rumo à antiga segurança. Entre adaptação exterior e transformação interior, a autoiniciação aponta para uma consciênci",
+      "lectureDate": "2026-12-08",
+      "dateSource": "YouTube: Transmitido ao vivo em 8 de dez. de 2026",
+      "publishedAt": "2026-12-08",
+      "publicationDateSource": "YouTube: Transmitido ao vivo em 8 de dez. de 2026",
+      "durationSeconds": 4448,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "era de aquário",
+        "autoiniciação",
+        "transformação da consciência"
+      ],
+      "categories": [
+        "caminho espiritual"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-toyxlzr-d9m.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=tOYxLZr-d9M",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=tOYxLZr-d9M",
+        "retrievedAt": "2026-12-27T03:15:17.584561+00:00",
+        "savedHtmlSha256": "9af7e041a03344d46b61ebb728ceb71dc9769e819dd37ee58c89d22feb89b23c"
+      }
+    },
+    {
+      "id": "j-dIwbuLsYw",
+      "path": "/biblioteca-de-palestras/a-crise-contemporanea-e-o-papel-da-rosacruz-aurea-j-diwbulsyw/",
+      "title": "A crise contemporânea e o papel da Rosacruz Áurea",
+      "description": "A crise dos valores humanos e os limites da consciência egocêntrica na sociedade contemporânea. A Rosacruz Áurea como Escola Espiritual que oferece uma orientação para a transformação fundamental da consciência. A construção de uma ponte entre a busca espiritual individual, a vida cotidiana e o serviço à humanidade.",
+      "summary": "A crise dos valores humanos e os limites da consciência egocêntrica na sociedade contemporânea. A Rosacruz Áurea como Escola Espiritual que oferece uma orientação para a transformação fundamental da consciência",
+      "lectureDate": "2026-11-24",
+      "dateSource": "YouTube: Transmitido ao vivo em 24 de nov. de 2026",
+      "publishedAt": "2026-11-24",
+      "publicationDateSource": "YouTube: Transmitido ao vivo em 24 de nov. de 2026",
+      "durationSeconds": 4914,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "rosacruz áurea",
+        "crise contemporânea",
+        "transformação da consciência"
+      ],
+      "categories": [
+        "caminho espiritual"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-j-diwbulsyw.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=j-dIwbuLsYw",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=j-dIwbuLsYw",
+        "retrievedAt": "2026-12-27T03:15:19.026808+00:00",
+        "savedHtmlSha256": "a56f157b5801715632db46a0a54c1dc0a8df206ef3e932bc1997ac4b399ff865"
+      }
+    },
+    {
+      "id": "bTLrvONAnjo",
+      "path": "/biblioteca-de-palestras/a-era-de-aquario-e-a-inevitabilidade-da-autoiniciacao-btlrvonanjo/",
+      "title": "A Era de Aquário e a inevitabilidade da autoiniciação",
+      "description": "A Era de Aquário e as transformações da consciência humana.\nA responsabilidade individual pelo próprio desenvolvimento espiritual.\nA autoiniciação como necessidade interior no caminho de transformação.",
+      "summary": "A Era de Aquário e as transformações da consciência humana. A responsabilidade individual pelo próprio desenvolvimento espiritual. A autoiniciação como necessidade interior no caminho de transformação.",
+      "lectureDate": "2026-11-17",
+      "dateSource": "YouTube: Transmitido ao vivo em 17 de nov. de 2026",
+      "publishedAt": "2026-11-17",
+      "publicationDateSource": "YouTube: Transmitido ao vivo em 17 de nov. de 2026",
+      "durationSeconds": 4247,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "era de aquário",
+        "autoiniciação",
+        "transformação da consciência"
+      ],
+      "categories": [
+        "caminho espiritual"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-btlrvonanjo.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=bTLrvONAnjo",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=bTLrvONAnjo",
+        "retrievedAt": "2026-12-27T03:15:20.554096+00:00",
+        "savedHtmlSha256": "8c124f206a68feb4cf6d7a0fdb3687b189a7333e4a6d44e9fbce75e8cfd63102"
+      }
+    },
+    {
+      "id": "GeYeJDV5ffU",
+      "path": "/biblioteca-de-palestras/o-processo-iniciatico-moderno-e-a-individuacao-humana-geyejdv5ffu/",
+      "title": "O processo iniciático moderno e a individuação humana",
+      "description": "O desenvolvimento da consciência individual e da autonomia humana.\nA individualização como etapa da evolução da consciência.\nO caminho iniciático como superação dos limites da personalidade.",
+      "summary": "O desenvolvimento da consciência individual e da autonomia humana. A individualização como etapa da evolução da consciência. O caminho iniciático como superação dos limites da personalidade.",
+      "lectureDate": "2026-11-10",
+      "dateSource": "YouTube: Transmitido ao vivo em 10 de nov. de 2026",
+      "publishedAt": "2026-11-10",
+      "publicationDateSource": "YouTube: Transmitido ao vivo em 10 de nov. de 2026",
+      "durationSeconds": 5179,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "iniciação",
+        "individuação",
+        "consciência"
+      ],
+      "categories": [
+        "caminho espiritual"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-geyejdv5ffu.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=GeYeJDV5ffU",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=GeYeJDV5ffU",
+        "retrievedAt": "2026-12-27T03:15:21.971836+00:00",
+        "savedHtmlSha256": "ceb52fd4ed68ae275511df1efc7f7d3150c3951fc31ea8861a1ad2170db7b3c9"
+      }
+    },
+    {
+      "id": "tQcsfTqASAU",
+      "path": "/biblioteca-de-palestras/as-manifestacoes-da-gnosis-no-mundo-tqcsftqasau/",
+      "title": "As Manifestações da Gnosis no Mundo",
+      "description": "O que uma antiga tradição do Oriente e um movimento espiritual medieval poderiam ter em comum? Seria apenas uma coincidência de símbolos, ou o vestígio de uma mesma busca atravessando lugares e épocas? Onde, no frenesi da vida cotidiana, você procuraria seus sinais, supondo que o chamado da Gnosis não tivesse desaparecido com o passado?",
+      "summary": "O que uma antiga tradição do Oriente e um movimento espiritual medieval poderiam ter em comum? Seria apenas uma coincidência de símbolos, ou o vestígio de uma mesma busca atravessando lugares e épocas? Onde, no",
+      "lectureDate": "2026-10-20",
+      "dateSource": "YouTube: Transmitido ao vivo em 20 de out. de 2026",
+      "publishedAt": "2026-10-20",
+      "publicationDateSource": "YouTube: Transmitido ao vivo em 20 de out. de 2026",
+      "durationSeconds": 5028,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "gnosis",
+        "sabedoria universal",
+        "tradições espirituais"
+      ],
+      "categories": [
+        "gnosis e sabedoria universal"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-tqcsftqasau.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=tQcsfTqASAU",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=tQcsfTqASAU",
+        "retrievedAt": "2026-12-27T03:15:23.552628+00:00",
+        "savedHtmlSha256": "a63bc993c7f384a0c022aaad19a59cc0f0c8c70ab1fa07ec688551c9db0b3ae4"
+      }
+    },
+    {
+      "id": "BM9D7Fj8_uM",
+      "path": "/biblioteca-de-palestras/a-transformacao-da-consciencia-pela-gnosis-bm9d7fj8-um/",
+      "title": "A Transformação da Consciência pela Gnosis",
+      "description": "Quantas das suas escolhas nascem de uma consciência realmente livre,  e quantas repetem desejos, medos e expectativas que você nunca chegou a questionar? O que poderia surgir se, por um instante, o ruído interior diminuísse? E se a transformação que você procura começasse não ao mudar o mundo, mas ao mudar o centro de onde o percebe?",
+      "summary": "Quantas das suas escolhas nascem de uma consciência realmente livre, e quantas repetem desejos, medos e expectativas que você nunca chegou a questionar? O que poderia surgir se, por um instante, o ruído interio",
+      "lectureDate": "2026-10-13",
+      "dateSource": "YouTube: Transmitido ao vivo em 13 de out. de 2026",
+      "publishedAt": "2026-10-13",
+      "publicationDateSource": "YouTube: Transmitido ao vivo em 13 de out. de 2026",
+      "durationSeconds": 2990,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "gnosis",
+        "transformação da consciência",
+        "autoconhecimento"
+      ],
+      "categories": [
+        "gnosis e sabedoria universal"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-bm9d7fj8-um.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=BM9D7Fj8_uM",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=BM9D7Fj8_uM",
+        "retrievedAt": "2026-12-27T03:15:25.099832+00:00",
+        "savedHtmlSha256": "92aa15f66822ba45c15c56c029a476a6c9f244fc22f2095229bac2e6dae70a4d"
+      }
+    },
+    {
+      "id": "lWO3lZCkEmA",
+      "path": "/biblioteca-de-palestras/gnosis-a-forca-da-sabedoria-universal-lwo3lzckema/",
+      "title": "Gnosis: A Força da Sabedoria Universal",
+      "description": "E se a sabedoria que você procura não pertencesse a um tempo, a uma cultura ou a uma doutrina? Que fio invisível poderia aproximar ensinamentos separados por séculos e continentes? E se a Gnosis não fosse apenas algo a compreender, mas uma força capaz de despertar em você uma pergunta que já não pode ser ignorada?",
+      "summary": "E se a sabedoria que você procura não pertencesse a um tempo, a uma cultura ou a uma doutrina? Que fio invisível poderia aproximar ensinamentos separados por séculos e continentes? E se a Gnosis não fosse apena",
+      "lectureDate": "2026-10-06",
+      "dateSource": "YouTube: Transmitido ao vivo em 6 de out. de 2026",
+      "publishedAt": "2026-10-06",
+      "publicationDateSource": "YouTube: Transmitido ao vivo em 6 de out. de 2026",
+      "durationSeconds": 4772,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "gnosis",
+        "sabedoria universal",
+        "busca da verdade"
+      ],
+      "categories": [
+        "gnosis e sabedoria universal"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-lwo3lzckema.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=lWO3lZCkEmA",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=lWO3lZCkEmA",
+        "retrievedAt": "2026-12-27T03:15:26.666755+00:00",
+        "savedHtmlSha256": "650d7e8b4cfbc65e5a71b0aab2a493045cd5028ae60953d39d19dea364c0a084"
+      }
+    },
+    {
+      "id": "fbn0c1A4lIU",
+      "path": "/biblioteca-de-palestras/a-transfiguracao-a-transmutacao-da-vida-fbn0c1a4liu/",
+      "title": "A transfiguração: a transmutação da vida",
+      "description": "O que realmente se transforma quando a vida deixa de ser conduzida apenas por interesses pessoais e passa a responder a uma inteligência mais profunda, e como isso se expressa concretamente no modo de pensar, sentir e agir no mundo?",
+      "summary": "O que realmente se transforma quando a vida deixa de ser conduzida apenas por interesses pessoais e passa a responder a uma inteligência mais profunda, e como isso se expressa concretamente no modo de pensar, s",
+      "lectureDate": "2026-09-22",
+      "dateSource": "YouTube: Transmitido ao vivo em 22 de set. de 2026",
+      "publishedAt": "2026-09-22",
+      "publicationDateSource": "YouTube: Transmitido ao vivo em 22 de set. de 2026",
+      "durationSeconds": 3910,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "transfiguração",
+        "transmutação",
+        "transformação interior"
+      ],
+      "categories": [
+        "alma e transfiguração"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-fbn0c1a4liu.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=fbn0c1A4lIU",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=fbn0c1A4lIU",
+        "retrievedAt": "2026-12-27T03:15:28.279778+00:00",
+        "savedHtmlSha256": "4dc663830ad4b0380e9ce1f0ef58c98c668117627b5cfd6e8b637ecbfb4a516a"
+      }
+    },
+    {
+      "id": "7al7tBH69Lg",
+      "path": "/biblioteca-de-palestras/a-iluminacao-a-consciencia-superior-7al7tbh69lg/",
+      "title": "A iluminação: a consciência superior",
+      "description": "O que aconteceria se a consciência pudesse se tornar mais clara, mais estável e menos condicionada pelas reações automáticas do cotidiano, e como reconhecer, na prática, se esse deslocamento interior já começou a ocorrer?",
+      "summary": "O que aconteceria se a consciência pudesse se tornar mais clara, mais estável e menos condicionada pelas reações automáticas do cotidiano, e como reconhecer, na prática, se esse deslocamento interior já começou",
+      "lectureDate": "2026-09-15",
+      "dateSource": "YouTube: Transmitido ao vivo em 15 de set. de 2026",
+      "publishedAt": "2026-09-15",
+      "publicationDateSource": "YouTube: Transmitido ao vivo em 15 de set. de 2026",
+      "durationSeconds": 5439,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "iluminação",
+        "consciência superior",
+        "autoconhecimento"
+      ],
+      "categories": [
+        "consciência e autoconhecimento"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-7al7tbh69lg.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=7al7tBH69Lg",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=7al7tBH69Lg",
+        "retrievedAt": "2026-12-27T03:15:29.767294+00:00",
+        "savedHtmlSha256": "e7660788b3cddc07039f076d6bc6853b50ae9a149e30668b761b35861a086e34"
+      }
+    },
+    {
+      "id": "Vo4yGTsoxck",
+      "path": "/biblioteca-de-palestras/o-nascimento-da-alma-o-despertar-de-uma-nova-consciencia-vo4ygtsoxck/",
+      "title": "O nascimento da alma: o despertar de uma nova consciência",
+      "description": "O que está por trás daquela inquietação silenciosa que surge mesmo quando tudo parece estar em ordem por fora, e por que ela insiste em reaparecer como se apontasse para algo mais essencial que ainda não conseguimos nomear?",
+      "summary": "O que está por trás daquela inquietação silenciosa que surge mesmo quando tudo parece estar em ordem por fora, e por que ela insiste em reaparecer como se apontasse para algo mais essencial que ainda não conseg",
+      "lectureDate": "2026-09-08",
+      "dateSource": "YouTube: Transmitido ao vivo em 8 de set. de 2026",
+      "publishedAt": "2026-09-08",
+      "publicationDateSource": "YouTube: Transmitido ao vivo em 8 de set. de 2026",
+      "durationSeconds": 5284,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "nascimento da alma",
+        "despertar espiritual",
+        "consciência"
+      ],
+      "categories": [
+        "alma e transfiguração"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-vo4ygtsoxck.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=Vo4yGTsoxck",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=Vo4yGTsoxck",
+        "retrievedAt": "2026-12-27T03:15:31.293674+00:00",
+        "savedHtmlSha256": "83219ac74066ff6898d0e160de96f1e42210424cf1abca1ba6a108aaeda94180"
+      }
+    },
+    {
+      "id": "wx5Ihzj-Xk8",
+      "path": "/biblioteca-de-palestras/reencarnacao-a-roda-da-vida-da-morte-e-do-renascimento-wx5ihzj-xk8/",
+      "title": "Reencarnação - A roda da Vida, da Morte  e do Renascimento",
+      "description": "Se a roda de Samsara nos traz de volta ciclo após ciclo carregando karma e sangue, será que nosso destino é apenas fugir do sofrimento, ou existe uma forma de transformar a roda em espiral, mergulhando de novo na matéria não como prisioneiros, mas como aqueles que já tocaram a liberdade e decidem voltar para auxiliar quem ainda gira?",
+      "summary": "Se a roda de Samsara nos traz de volta ciclo após ciclo carregando karma e sangue, será que nosso destino é apenas fugir do sofrimento, ou existe uma forma de transformar a roda em espiral, mergulhando de novo ",
+      "lectureDate": "2026-08-25",
+      "dateSource": "YouTube: Transmitido ao vivo em 25 de ago. de 2026",
+      "publishedAt": "2026-08-25",
+      "publicationDateSource": "YouTube: Transmitido ao vivo em 25 de ago. de 2026",
+      "durationSeconds": 4844,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "reencarnação",
+        "carma",
+        "samsara"
+      ],
+      "categories": [
+        "vida, morte e renascimento"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-wx5ihzj-xk8.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=wx5Ihzj-Xk8",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=wx5Ihzj-Xk8",
+        "retrievedAt": "2026-12-27T03:15:32.802461+00:00",
+        "savedHtmlSha256": "3863b01ce2935b64e3fff4bf40c6816027a280c647e5851748ce60a828db8641"
+      }
+    },
+    {
+      "id": "gbcDh8vcNCo",
+      "path": "/biblioteca-de-palestras/morte-o-que-nos-aguarda-do-outro-lado-do-veu-gbcdh8vcnco/",
+      "title": "Morte - O que nos aguarda do outro lado do véu",
+      "description": "Se todos nos perguntamos se existe vida após a morte e como é o mundo do outro lado do véu, o que acontece de fato quando o fio que nos liga ao corpo se rompe, e como a personalidade construída se desfaz para que apenas o essencial permaneça gravado no interior do ser eterno para uma nova jornada?",
+      "summary": "Se todos nos perguntamos se existe vida após a morte e como é o mundo do outro lado do véu, o que acontece de fato quando o fio que nos liga ao corpo se rompe, e como a personalidade construída se desfaz para q",
+      "lectureDate": "2026-08-18",
+      "dateSource": "YouTube: Transmitido ao vivo em 18 de ago. de 2026",
+      "publishedAt": "2026-08-18",
+      "publicationDateSource": "YouTube: Transmitido ao vivo em 18 de ago. de 2026",
+      "durationSeconds": 5507,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "morte",
+        "vida após a morte",
+        "personalidade"
+      ],
+      "categories": [
+        "vida, morte e renascimento"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-gbcdh8vcnco.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=gbcDh8vcNCo",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=gbcDh8vcNCo",
+        "retrievedAt": "2026-12-27T03:15:34.387065+00:00",
+        "savedHtmlSha256": "f39abda06854d0b7c4cac69978d8583b3a83d1e25739a804c8fdd7ddaef62efe"
+      }
+    },
+    {
+      "id": "UptRYEEGszA",
+      "path": "/biblioteca-de-palestras/vida-o-misterio-do-karma-e-do-destino-uptryeegsza/",
+      "title": "Vida - O Mistério do Karma e do Destino",
+      "description": "Se o corpo herdado pelos pais e a alma trazida de outras eras carregam missões que frequentemente se contradizem, deixando o ser humano dilacerado entre a terra e a memória, será que o sofrimento da existência é apenas um castigo sem sentido, ou esconde-se nele um fogo secreto capaz de fundir o irreconciliável em uma nova forma de ser que transcende ambos?",
+      "summary": "Se o corpo herdado pelos pais e a alma trazida de outras eras carregam missões que frequentemente se contradizem, deixando o ser humano dilacerado entre a terra e a memória, será que o sofrimento da existência ",
+      "lectureDate": "2026-08-11",
+      "dateSource": "YouTube: Transmitido ao vivo em 11 de ago. de 2026",
+      "publishedAt": "2026-08-11",
+      "publicationDateSource": "YouTube: Transmitido ao vivo em 11 de ago. de 2026",
+      "durationSeconds": 3890,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "carma",
+        "destino",
+        "vida"
+      ],
+      "categories": [
+        "vida, morte e renascimento"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-uptryeegsza.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=UptRYEEGszA",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=UptRYEEGszA",
+        "retrievedAt": "2026-12-27T03:15:35.881597+00:00",
+        "savedHtmlSha256": "55cab14ce8bf3704859ea77714751c5ac25822dcc14b5c8f0b249fa2bbd03aae"
+      }
+    },
+    {
+      "id": "spSLxCRdtfc",
+      "path": "/biblioteca-de-palestras/o-horizonte-da-consciencia-e-a-ponte-entre-as-geracoes-spslxcrdtfc/",
+      "title": "O Horizonte da Consciência e a Ponte entre as Gerações",
+      "description": "Os conflitos entre gerações, os limites da compreensão e a possibilidade de continuidade pela presença, pela empatia e pela maturidade espiritual.",
+      "summary": "Os conflitos entre gerações, os limites da compreensão e a possibilidade de continuidade pela presença, pela empatia e pela maturidade espiritual.",
+      "lectureDate": "2026-06-23",
+      "dateSource": "YouTube: Transmitido ao vivo em 23 de jun. de 2026",
+      "publishedAt": "2026-06-23",
+      "publicationDateSource": "YouTube: Transmitido ao vivo em 23 de jun. de 2026",
+      "durationSeconds": 4532,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "gerações",
+        "consciência",
+        "maturidade espiritual"
+      ],
+      "categories": [
+        "vida cotidiana e relações"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-spslxcrdtfc.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=spSLxCRdtfc",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=spSLxCRdtfc",
+        "retrievedAt": "2026-12-27T03:15:37.410485+00:00",
+        "savedHtmlSha256": "c040c187ea35b944cd167e2f799f6b35ffc2bfb5b3c55e9cc59576f46e747dd0"
+      }
+    },
+    {
+      "id": "BouIWcNYGHA",
+      "path": "/biblioteca-de-palestras/geracoes-em-travessia-dor-maturidade-e-continuidade-bouiwcnygha/",
+      "title": "Gerações em Travessia: dor, maturidade e continuidade",
+      "description": "As gerações não diferem apenas por idade, mas pelas experiências históricas e interiores que carregam. Uma reflexão sobre a dor da passagem entre gerações, o amadurecimento humano e o desafio de tornar-se elo de continuidade da vida, da sociedade e do trabalho espiritual.",
+      "summary": "As gerações não diferem apenas por idade, mas pelas experiências históricas e interiores que carregam. Uma reflexão sobre a dor da passagem entre gerações, o amadurecimento humano e o desafio de tornar-se elo d",
+      "lectureDate": "2026-06-16",
+      "dateSource": "YouTube: Transmitido ao vivo em 16 de jun. de 2026",
+      "publishedAt": "2026-06-16",
+      "publicationDateSource": "YouTube: Transmitido ao vivo em 16 de jun. de 2026",
+      "durationSeconds": 3618,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "gerações",
+        "amadurecimento",
+        "continuidade"
+      ],
+      "categories": [
+        "vida cotidiana e relações"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-bouiwcnygha.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=BouIWcNYGHA",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=BouIWcNYGHA",
+        "retrievedAt": "2026-12-27T03:15:38.886505+00:00",
+        "savedHtmlSha256": "c14f425f3126a717c6766b2a91315c73295d33c778531c8499fbcd17545e8c5d"
+      }
+    },
+    {
+      "id": "f3iUsnkzRzM",
+      "path": "/biblioteca-de-palestras/a-arvore-da-vida-e-as-sete-geracoes-f3iusnkzrzm/",
+      "title": "A Árvore da Vida e as Sete Gerações",
+      "description": "Em um mundo de mudanças rápidas e diferenças cada vez mais intensas entre gerações, esta palestra convida a refletir sobre a passagem do tempo, as tarefas próprias de cada fase da vida e a imagem da Árvore da Vida como símbolo de continuidade, amadurecimento e renovação humana.",
+      "summary": "Em um mundo de mudanças rápidas e diferenças cada vez mais intensas entre gerações, esta palestra convida a refletir sobre a passagem do tempo, as tarefas próprias de cada fase da vida e a imagem da Árvore da V",
+      "lectureDate": "2026-06-09",
+      "dateSource": "YouTube: Transmitido ao vivo em 9 de jun. de 2026",
+      "publishedAt": "2026-06-09",
+      "publicationDateSource": "YouTube: Transmitido ao vivo em 9 de jun. de 2026",
+      "durationSeconds": 4987,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "árvore da vida",
+        "gerações",
+        "amadurecimento"
+      ],
+      "categories": [
+        "vida cotidiana e relações"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-f3iusnkzrzm.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=f3iUsnkzRzM",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=f3iUsnkzRzM",
+        "retrievedAt": "2026-12-27T03:15:40.354413+00:00",
+        "savedHtmlSha256": "9d964c908f13cd7a6f2a815a119cf31ca9208cbeb1ff7320695acc086407557e"
+      }
+    },
+    {
+      "id": "C-kORhZVF8o",
+      "path": "/biblioteca-de-palestras/ou-voce-muda-ou-tudo-se-repete-alem-do-circulo-vicioso-do-ego-c-korhzvf8o/",
+      "title": "Ou você muda ou Tudo se repete - Além do Círculo Vicioso do Ego",
+      "description": "Se aquilo que se repete em minha vida nasce de mim mesmo, estou disposto a transformar o que sou ou continuarei, ainda que inconscientemente, recriando os mesmos caminhos?\nSe estiver sem som, por favor acesse este link e veja com som: https://www.youtube.com/watch?v=TC4QVD4jxhE",
+      "summary": "Se aquilo que se repete em minha vida nasce de mim mesmo, estou disposto a transformar o que sou ou continuarei, ainda que inconscientemente, recriando os mesmos caminhos? Se estiver sem som, por favor acesse e",
+      "lectureDate": "2026-05-19",
+      "dateSource": "YouTube: Transmitido ao vivo em 19 de mai. de 2026",
+      "publishedAt": "2026-05-19",
+      "publicationDateSource": "YouTube: Transmitido ao vivo em 19 de mai. de 2026",
+      "durationSeconds": 3940,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "ego",
+        "transformação interior",
+        "autoconhecimento"
+      ],
+      "categories": [
+        "consciência e autoconhecimento"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-c-korhzvf8o.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=C-kORhZVF8o",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [
+        "TC4QVD4jxhE"
+      ],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=C-kORhZVF8o",
+        "retrievedAt": "2026-12-27T03:15:46.237769+00:00",
+        "savedHtmlSha256": "9343500354ee63215319da78d9b9a44d0fa3c088b487116727ace721f66795e3"
+      }
+    },
+    {
+      "id": "bplRcKAXsMg",
+      "path": "/biblioteca-de-palestras/em-busca-do-sentido-da-vida-uma-visao-espiritual-sobre-a-existencia-humana-bplrckaxsmg/",
+      "title": "Em Busca do Sentido da Vida - Uma Visão Espiritual sobre a Existência Humana",
+      "description": "Se tudo o que construo, conquisto e experimento no mundo se dissolve com o tempo, onde realmente está o sentido da vida: nas realizações externas que passam ou naquilo que, em silêncio, busca despertar e se manifestar em minha própria essência?",
+      "summary": "Se tudo o que construo, conquisto e experimento no mundo se dissolve com o tempo, onde realmente está o sentido da vida: nas realizações externas que passam ou naquilo que, em silêncio, busca despertar e se man",
+      "lectureDate": "2026-05-12",
+      "dateSource": "YouTube: Transmitido ao vivo em 12 de mai. de 2026",
+      "publishedAt": "2026-05-12",
+      "publicationDateSource": "YouTube: Transmitido ao vivo em 12 de mai. de 2026",
+      "durationSeconds": 3699,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "sentido da vida",
+        "existência humana",
+        "busca espiritual"
+      ],
+      "categories": [
+        "consciência e autoconhecimento"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-bplrckaxsmg.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=bplRcKAXsMg",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=bplRcKAXsMg",
+        "retrievedAt": "2026-12-27T03:15:47.886550+00:00",
+        "savedHtmlSha256": "5ac3a4be884200a0e5440c6d3958a2cfaccc49631fcb03e236101a5cd4070cc6"
+      }
+    },
+    {
+      "id": "e9V8bgkh_ls",
+      "path": "/biblioteca-de-palestras/quem-sou-de-onde-venho-para-onde-vou-respostas-essenciais-para-perguntas-funda-e9v8bgkh-ls/",
+      "title": "Quem sou? De onde venho? Para onde vou? - Respostas Essenciais para Perguntas Fundamentais",
+      "description": "Você percebe que a vida humana é atravessada por três perguntas fundamentais: quem sou, de onde venho e para onde vou?",
+      "summary": "Você percebe que a vida humana é atravessada por três perguntas fundamentais: quem sou, de onde venho e para onde vou?",
+      "lectureDate": "2026-05-05",
+      "dateSource": "YouTube: Transmitido ao vivo em 5 de mai. de 2026",
+      "publishedAt": "2026-05-05",
+      "publicationDateSource": "YouTube: Transmitido ao vivo em 5 de mai. de 2026",
+      "durationSeconds": 4354,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "autoconhecimento",
+        "origem humana",
+        "sentido da vida"
+      ],
+      "categories": [
+        "consciência e autoconhecimento"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-e9v8bgkh-ls.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=e9V8bgkh_ls",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=e9V8bgkh_ls",
+        "retrievedAt": "2026-12-27T03:15:49.340021+00:00",
+        "savedHtmlSha256": "f8120931b279ea52e7ec51e1dbdafa015af5f9411663210871b31e7a75612c1d"
+      }
+    },
+    {
+      "id": "vijNCiO6RpY",
+      "path": "/biblioteca-de-palestras/medo-vijncio6rpy/",
+      "title": "Medo",
+      "description": "O medo é a mais antiga das forças que nos governam. Mas por trás de toda reação instintiva existe um impulso ainda mais profundo: o da consciência que se recusa a permanecer prisioneira.",
+      "summary": "O medo é a mais antiga das forças que nos governam. Mas por trás de toda reação instintiva existe um impulso ainda mais profundo: o da consciência que se recusa a permanecer prisioneira.",
+      "lectureDate": "2026-04-28",
+      "dateSource": "YouTube: Transmitido ao vivo em 28 de abr. de 2026",
+      "publishedAt": "2026-04-28",
+      "publicationDateSource": "YouTube: Transmitido ao vivo em 28 de abr. de 2026",
+      "durationSeconds": 4388,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "medo",
+        "reações instintivas",
+        "consciência"
+      ],
+      "categories": [
+        "vida cotidiana e relações"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-vijncio6rpy.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=vijNCiO6RpY",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=vijNCiO6RpY",
+        "retrievedAt": "2026-12-27T03:15:50.899930+00:00",
+        "savedHtmlSha256": "4e6072520db7028256a51730dd1c1f8f9748503ef3d9d8b65bf7a7d599e4264c"
+      }
+    },
+    {
+      "id": "eSKcgkJLnec",
+      "path": "/biblioteca-de-palestras/preocupacao-eskcgkjlnec/",
+      "title": "Preocupação",
+      "description": "A preocupação aprisiona a mente em ciclos que se repetem sem fim. Mas existe um pensamento de outra qualidade, que nasce do silêncio interior, não do medo, capaz de romper esse ciclo e revelar um novo horizonte.",
+      "summary": "A preocupação aprisiona a mente em ciclos que se repetem sem fim. Mas existe um pensamento de outra qualidade, que nasce do silêncio interior, não do medo, capaz de romper esse ciclo e revelar um novo horizonte",
+      "lectureDate": "2026-04-14",
+      "dateSource": "YouTube: Transmitido ao vivo em 14 de abr. de 2026",
+      "publishedAt": "2026-04-14",
+      "publicationDateSource": "YouTube: Transmitido ao vivo em 14 de abr. de 2026",
+      "durationSeconds": 4543,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "preocupação",
+        "pensamento",
+        "silêncio interior"
+      ],
+      "categories": [
+        "vida cotidiana e relações"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-eskcgkjlnec.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=eSKcgkJLnec",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=eSKcgkJLnec",
+        "retrievedAt": "2026-12-27T03:15:52.418623+00:00",
+        "savedHtmlSha256": "d9579fd1ae9fff031c3091e715419bc803775e1b4466275f83b68c9c4125e123"
+      }
+    },
+    {
+      "id": "JBRtB2pplqg",
+      "path": "/biblioteca-de-palestras/ansiedade-jbrtb2pplqg/",
+      "title": "Ansiedade",
+      "description": "A ansiedade revela uma consciência que pressente algo maior, mas não sabe como alcançá-lo. Quando esse impulso encontra direção, o que paralisava pode tornar-se a própria força que impulsiona a transformação interior.",
+      "summary": "A ansiedade revela uma consciência que pressente algo maior, mas não sabe como alcançá-lo. Quando esse impulso encontra direção, o que paralisava pode tornar-se a própria força que impulsiona a transformação in",
+      "lectureDate": "2026-04-07",
+      "dateSource": "YouTube: Transmitido ao vivo em 7 de abr. de 2026",
+      "publishedAt": "2026-04-07",
+      "publicationDateSource": "YouTube: Transmitido ao vivo em 7 de abr. de 2026",
+      "durationSeconds": 4861,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "ansiedade",
+        "emoções",
+        "transformação interior"
+      ],
+      "categories": [
+        "vida cotidiana e relações"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-jbrtb2pplqg.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=JBRtB2pplqg",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=JBRtB2pplqg",
+        "retrievedAt": "2026-12-27T03:15:58.565452+00:00",
+        "savedHtmlSha256": "ff4b257026265de23f18943fa1b24af2b4a18ecb616dfd2733a248b300954ecd"
+      }
+    },
+    {
+      "id": "HZ9Cbwd0VJQ",
+      "path": "/biblioteca-de-palestras/a-veste-de-luz-da-alma-o-campo-sutil-da-vida-humana-hz9cbwd0vjq/",
+      "title": "A Veste de Luz da Alma - O Campo Sutil da Vida Humana",
+      "description": "No mais interior do ser humano que busca a verdade, desperta algo que não pertence ao tempo nem ao espaço, que não é conquistado por esforço, nem construído por disciplina, mas é reconhecido. Este campo espiritual individual é a dimensão mais silenciosa e mais real do que somos. E sua ativação transforma tudo, sem alterar nada na superfície.",
+      "summary": "No mais interior do ser humano que busca a verdade, desperta algo que não pertence ao tempo nem ao espaço, que não é conquistado por esforço, nem construído por disciplina, mas é reconhecido. Este campo espirit",
+      "lectureDate": "2026-03-24",
+      "dateSource": "YouTube: Transmitido ao vivo em 24 de mar. de 2026",
+      "publishedAt": "2026-03-24",
+      "publicationDateSource": "YouTube: Transmitido ao vivo em 24 de mar. de 2026",
+      "durationSeconds": 3936,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "veste de luz",
+        "alma",
+        "campo espiritual"
+      ],
+      "categories": [
+        "campos espirituais e ser humano"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-hz9cbwd0vjq.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=HZ9Cbwd0VJQ",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=HZ9Cbwd0VJQ",
+        "retrievedAt": "2026-12-27T03:15:59.990341+00:00",
+        "savedHtmlSha256": "8acd35a4e8b9803908931d3daf7a6498411ed602e05f9100f01ec619718092eb"
+      }
+    },
+    {
+      "id": "wIiLBickg0A",
+      "path": "/biblioteca-de-palestras/o-corpo-vivo-o-campo-de-forca-da-escola-espiritual-wiilbickg0a/",
+      "title": "O Corpo Vivo - O Campo de Força da Escola Espiritual",
+      "description": "Entre o absoluto sem forma e o ser humano em busca, existem estruturas vivas que servem de ponte. Não são instituições religiosas no sentido convencional, mas campos de força espiritual, organismos que vivem, acolhem e transformam. Reconhecer sua existência é entender que nenhuma jornada interior acontece verdadeiramente em isolamento.",
+      "summary": "Entre o absoluto sem forma e o ser humano em busca, existem estruturas vivas que servem de ponte. Não são instituições religiosas no sentido convencional, mas campos de força espiritual, organismos que vivem, a",
+      "lectureDate": "2026-03-17",
+      "dateSource": "YouTube: Transmitido ao vivo em 17 de mar. de 2026",
+      "publishedAt": "2026-03-17",
+      "publicationDateSource": "YouTube: Transmitido ao vivo em 17 de mar. de 2026",
+      "durationSeconds": 4610,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "corpo vivo",
+        "escola espiritual",
+        "campo de força"
+      ],
+      "categories": [
+        "campos espirituais e ser humano"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-wiilbickg0a.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=wIiLBickg0A",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=wIiLBickg0A",
+        "retrievedAt": "2026-12-27T03:16:01.731576+00:00",
+        "savedHtmlSha256": "0ae692918c9aab5f616c47e0f9d1dc5db45053c01e7f13f48cd863109802dc72"
+      }
+    },
+    {
+      "id": "ho5PL6oy2IY",
+      "path": "/biblioteca-de-palestras/o-cristo-cosmico-o-campo-de-luz-da-fraternidade-universal-ho5pl6oy2iy/",
+      "title": "O Cristo Cósmico - O Campo de Luz da Fraternidade Universal",
+      "description": "Antes de toda forma, antes de toda busca, existe um campo de vida que sustenta e permeia a existência inteira. Não é uma ideia, nem uma crença, mas uma realidade atuanre. Reconhecê-la é o primeiro passo para compreender por que a espiritualidade não começa no ser humano, mas atravessa o ser humano a caminho de si mesma.\nA Rosacruz Áurea é uma Escola iniciática contemporânea, dedicada à transformação da consciência e da vida do ser humano atual.",
+      "summary": "Antes de toda forma, antes de toda busca, existe um campo de vida que sustenta e permeia a existência inteira. Não é uma ideia, nem uma crença, mas uma realidade atuanre. Reconhecê-la é o primeiro passo para co",
+      "lectureDate": "2026-03-10",
+      "dateSource": "YouTube: Transmitido ao vivo em 10 de mar. de 2026",
+      "publishedAt": "2026-03-10",
+      "publicationDateSource": "YouTube: Transmitido ao vivo em 10 de mar. de 2026",
+      "durationSeconds": 4710,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "cristo cósmico",
+        "fraternidade universal",
+        "campo de luz"
+      ],
+      "categories": [
+        "campos espirituais e ser humano"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-ho5pl6oy2iy.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=ho5PL6oy2IY",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=ho5PL6oy2IY",
+        "retrievedAt": "2026-12-27T03:16:03.466640+00:00",
+        "savedHtmlSha256": "ff9cd0108cfaf07674329d7309c5e2ace368fe6d796e290845ab011742c7c722"
+      }
+    },
+    {
+      "id": "McVFmwsGyKs",
+      "path": "/biblioteca-de-palestras/guerra-e-violencia-nos-dias-atuais-qual-e-o-sentido-do-verdadeiro-fazer-mcvfmwsgyks/",
+      "title": "Guerra e violência nos dias atuais: qual é o sentido do verdadeiro fazer",
+      "description": "Guerra e violência revelam a ruptura do equilíbrio entre sentir, pensar e agir, expressando um fazer desconectado da consciência. No mundo contemporâneo, esse desequilíbrio assume formas silenciosas e estruturais. A verdadeira coragem nasce da transformação interior, quando a centelha do espírito desperta e restaura esse equilíbrio. O verdadeiro fazer emerge então como ação consciente, capaz de romper ciclos de destruição e gerar integração, paz e responsabilidade diante da vida.\nAo vivo! Participe!",
+      "summary": "Guerra e violência revelam a ruptura do equilíbrio entre sentir, pensar e agir, expressando um fazer desconectado da consciência. No mundo contemporâneo, esse desequilíbrio assume formas silenciosas e estrutura",
+      "lectureDate": "2026-02-24",
+      "dateSource": "YouTube: Transmitido ao vivo em 24 de fev. de 2026",
+      "publishedAt": "2026-02-24",
+      "publicationDateSource": "YouTube: Transmitido ao vivo em 24 de fev. de 2026",
+      "durationSeconds": 4218,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "guerra e violência",
+        "ação consciente",
+        "responsabilidade"
+      ],
+      "categories": [
+        "vida cotidiana e relações"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-mcvfmwsgyks.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=McVFmwsGyKs",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=McVFmwsGyKs",
+        "retrievedAt": "2026-12-27T03:16:05.011145+00:00",
+        "savedHtmlSha256": "7c4ddbb18c5fd5dc2e7250e556bd4b3e21e7e671fe1e911ce1299af11cd3ee6b"
+      }
+    },
+    {
+      "id": "7rhHDEwmnJw",
+      "path": "/biblioteca-de-palestras/manipulacao-ou-sabedoria-qual-e-o-verdadeiro-desafio-do-ensinar-7rhhdewmnjw/",
+      "title": "Manipulação ou sabedoria: qual é o verdadeiro desafio do ensinar?",
+      "description": "Você sabia que ensinar pode libertar ou aprisionar? Quando perde seu eixo interior, o ensino transforma-se em simples acumulação de informações, enfraquecendo o discernimento e a autonomia. Uma educação libertadora nasce quando o processo se abre ao novo, ao transcendente e ao não elaborado, favorecendo o reconhecimento do mundo interior. Assim, cada ser humano é chamado a escolher, a cada encontro, gerar uma nova realidade baseada em consciência, maturidade da alma e responsabilidade diante da vida.\n\nAo vivo! Participe!",
+      "summary": "Você sabia que ensinar pode libertar ou aprisionar? Quando perde seu eixo interior, o ensino transforma-se em simples acumulação de informações, enfraquecendo o discernimento e a autonomia. Uma educação liberta",
+      "lectureDate": "2026-02-10",
+      "dateSource": "YouTube: Transmitido ao vivo em 10 de fev. de 2026",
+      "publishedAt": "2026-02-10",
+      "publicationDateSource": "YouTube: Transmitido ao vivo em 10 de fev. de 2026",
+      "durationSeconds": 5030,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "educação",
+        "discernimento",
+        "sabedoria"
+      ],
+      "categories": [
+        "vida cotidiana e relações"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-7rhhdewmnjw.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=7rhHDEwmnJw",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=7rhHDEwmnJw",
+        "retrievedAt": "2026-12-27T03:16:06.476445+00:00",
+        "savedHtmlSha256": "306913f888c62c96a97715119c37e6b537cab07e8834009f51f1e37ac3d8628d"
+      }
+    },
+    {
+      "id": "mwph5OCM_Z4",
+      "path": "/biblioteca-de-palestras/o-poder-da-palavra-como-o-falar-consciente-transforma-a-vida-mwph5ocm-z4/",
+      "title": "O Poder da Palavra: Como o falar consciente transforma a vida",
+      "description": "De onde nascem as nossas palavras e o que elas realmente revelam sobre nós? Quando o falar expressa verdade e quando se aproxima da mentira, mesmo sem intenção consciente? É possível perceber se a palavra brota de reações automáticas ou de uma consciência transformada e conectada à essência humana, à centelha divina, fazendo do falar um caminho de autoconhecimento?\nAo vivo! Participe!",
+      "summary": "De onde nascem as nossas palavras e o que elas realmente revelam sobre nós? Quando o falar expressa verdade e quando se aproxima da mentira, mesmo sem intenção consciente? É possível perceber se a palavra brota",
+      "lectureDate": "2026-02-03",
+      "dateSource": "YouTube: Transmitido ao vivo em 3 de fev. de 2026",
+      "publishedAt": "2026-02-03",
+      "publicationDateSource": "YouTube: Transmitido ao vivo em 3 de fev. de 2026",
+      "durationSeconds": 5325,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "palavra consciente",
+        "autoconhecimento",
+        "centelha divina"
+      ],
+      "categories": [
+        "vida cotidiana e relações"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-mwph5ocm-z4.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=mwph5OCM_Z4",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=mwph5OCM_Z4",
+        "retrievedAt": "2026-12-27T03:16:08.134592+00:00",
+        "savedHtmlSha256": "e3a6d1ebda46a9ace78942ef555d031cec81a0ce2de8ebed54c8774b2f5470c5"
+      }
+    },
+    {
+      "id": "hMZHnd3TjGg",
+      "path": "/biblioteca-de-palestras/gnosis-a-forca-da-sabedoria-universal-hmzhnd3tjgg/",
+      "title": "Gnosis - A Força da Sabedoria Universal",
+      "description": "Assista a palestra completa pelo link abaixo \n\nhttps://www.youtube.com/watch?v=lWO3lZCkEmA\n\nA Rosacruz Áurea é uma Escola iniciática contemporânea, dedicada à transformação da consciência e da vida do ser humano atual.",
+      "summary": "Gnosis - A Força da Sabedoria Universal. Gravação da Rosacruz Áurea. Temas: gnosis, sabedoria universal, busca da verdade.",
+      "lectureDate": "2026-10-06",
+      "dateSource": "Descrição do canal vincula a versão completa lWO3lZCkEmA, cuja data ao vivo foi conferida no YouTube",
+      "publishedAt": "2026-12-23",
+      "publicationDateSource": "YouTube: 23 de dez. de 2026",
+      "durationSeconds": 2118,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "gnosis",
+        "sabedoria universal",
+        "busca da verdade"
+      ],
+      "categories": [
+        "gnosis e sabedoria universal"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-hmzhnd3tjgg.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=hMZHnd3TjGg",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [
+        "lWO3lZCkEmA"
+      ],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=hMZHnd3TjGg",
+        "retrievedAt": "2026-12-27T03:16:11.066614+00:00",
+        "savedHtmlSha256": "e761b96b4bb76571953faca68148bbf300f787bb7afd88ac9e45e0d3cd953423"
+      }
+    },
+    {
+      "id": "9P9k9LC9In4",
+      "path": "/biblioteca-de-palestras/a-transformacao-da-consciencia-pela-gnosis-9p9k9lc9in4/",
+      "title": "A Transformação da Consciência pela Gnosis",
+      "description": "Assista a palestra completa pelo link abaixo\n\nhttps://www.youtube.com/watch?v=BM9D7Fj8_uM\n\nA Rosacruz Áurea é uma Escola iniciática contemporânea, dedicada à transformação da consciência e da vida do ser humano atual.",
+      "summary": "A Transformação da Consciência pela Gnosis. Gravação da Rosacruz Áurea. Temas: gnosis, transformação da consciência, autoconhecimento.",
+      "lectureDate": "2026-10-13",
+      "dateSource": "Descrição do canal vincula a versão completa BM9D7Fj8_uM, cuja data ao vivo foi conferida no YouTube",
+      "publishedAt": "2026-12-16",
+      "publicationDateSource": "YouTube: 16 de dez. de 2026",
+      "durationSeconds": 653,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "gnosis",
+        "transformação da consciência",
+        "autoconhecimento"
+      ],
+      "categories": [
+        "gnosis e sabedoria universal"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-9p9k9lc9in4.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=9P9k9LC9In4",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [
+        "BM9D7Fj8_uM"
+      ],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=9P9k9LC9In4",
+        "retrievedAt": "2026-12-27T03:16:12.598577+00:00",
+        "savedHtmlSha256": "92f495c4308f6921283356c7a06bdd3df8d3879a99b4ec97e703482ecdd9b048"
+      }
+    },
+    {
+      "id": "y1yfny5k1ic",
+      "path": "/biblioteca-de-palestras/novos-blocos-velhas-consciencias-y1yfny5k1ic/",
+      "title": "Novos Blocos, Velhas Consciências",
+      "description": "Palestra publicada ao vivo no TikTok dia 30/11/2026.\n\nA Rosacruz Áurea é uma Escola iniciática contemporânea, dedicada à transformação da consciência e da vida do ser humano atual.",
+      "summary": "Novos Blocos, Velhas Consciências. Gravação da Rosacruz Áurea. Temas: consciência, sociedade.",
+      "lectureDate": "2026-11-30",
+      "dateSource": "Data da transmissão original no TikTok informada na descrição do canal",
+      "publishedAt": "2026-12-11",
+      "publicationDateSource": "YouTube: 11 de dez. de 2026",
+      "durationSeconds": 3128,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "consciência",
+        "sociedade"
+      ],
+      "categories": [
+        "consciência e autoconhecimento"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-y1yfny5k1ic.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=y1yfny5k1ic",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=y1yfny5k1ic",
+        "retrievedAt": "2026-12-27T03:16:14.344810+00:00",
+        "savedHtmlSha256": "8c884e933b161f591514e64e69628b06bcfc475eeb039d44ad8c14a0590e57bc"
+      }
+    },
+    {
+      "id": "PYMQBrQS3aQ",
+      "path": "/biblioteca-de-palestras/a-transfiguracao-a-transmutacao-da-vida-pymqbrqs3aq/",
+      "title": "A transfiguração - A transmutação da vida",
+      "description": "Assista a palestra completa pelo link abaixo\n\nhttps://www.youtube.com/watch?v=fbn0c1A4lIU\n\nA Rosacruz Áurea é uma Escola iniciática contemporânea, dedicada à transformação da consciência e da vida do ser humano atual.",
+      "summary": "A transfiguração - A transmutação da vida. Gravação da Rosacruz Áurea. Temas: transfiguração, transmutação, transformação interior.",
+      "lectureDate": "2026-09-22",
+      "dateSource": "Descrição do canal vincula a versão completa fbn0c1A4lIU, cuja data ao vivo foi conferida no YouTube",
+      "publishedAt": "2026-12-09",
+      "publicationDateSource": "YouTube: 9 de dez. de 2026",
+      "durationSeconds": 1129,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "transfiguração",
+        "transmutação",
+        "transformação interior"
+      ],
+      "categories": [
+        "alma e transfiguração"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-pymqbrqs3aq.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=PYMQBrQS3aQ",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [
+        "fbn0c1A4lIU"
+      ],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=PYMQBrQS3aQ",
+        "retrievedAt": "2026-12-27T03:16:15.858180+00:00",
+        "savedHtmlSha256": "0c7762e34c2f819cab2a1d4c1b85951d5fbf8c49074bf2ca4103b5f56debde7e"
+      }
+    },
+    {
+      "id": "dzx7q2n02OU",
+      "path": "/biblioteca-de-palestras/a-iluminacao-a-consciencia-superior-dzx7q2n02ou/",
+      "title": "A iluminação -  A consciência superior",
+      "description": "Assista a palestra completa pelo link abaixo \n\nhttps://www.youtube.com/watch?v=7al7tBH69Lg\n\nA Rosacruz Áurea é uma Escola iniciática contemporânea, dedicada à transformação da consciência e da vida do ser humano atual.",
+      "summary": "A iluminação -  A consciência superior. Gravação da Rosacruz Áurea. Temas: iluminação, consciência superior, autoconhecimento.",
+      "lectureDate": "2026-09-15",
+      "dateSource": "Descrição do canal vincula a versão completa 7al7tBH69Lg, cuja data ao vivo foi conferida no YouTube",
+      "publishedAt": "2026-12-02",
+      "publicationDateSource": "YouTube: 2 de dez. de 2026",
+      "durationSeconds": 2373,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "iluminação",
+        "consciência superior",
+        "autoconhecimento"
+      ],
+      "categories": [
+        "consciência e autoconhecimento"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-dzx7q2n02ou.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=dzx7q2n02OU",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [
+        "7al7tBH69Lg"
+      ],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=dzx7q2n02OU",
+        "retrievedAt": "2026-12-27T03:16:17.283050+00:00",
+        "savedHtmlSha256": "cef2280907338b0a168b67d7fb6f64be765b7b4975f33c9b833b783394825b90"
+      }
+    },
+    {
+      "id": "9uGBaYcLmYA",
+      "path": "/biblioteca-de-palestras/o-nascimento-da-alma-o-despertar-de-uma-nova-consciencia-9ugbayclmya/",
+      "title": "O nascimento da alma o despertar de uma nova consciência",
+      "description": "Assista a palestra completa pelo link abaixo \n\nhttps://www.youtube.com/watch?v=Vo4yGTsoxck\n\nA Rosacruz Áurea é uma Escola iniciática contemporânea, dedicada à transformação da consciência e da vida do ser humano atual.",
+      "summary": "O nascimento da alma o despertar de uma nova consciência. Gravação da Rosacruz Áurea. Temas: nascimento da alma, despertar espiritual, consciência.",
+      "lectureDate": "2026-09-08",
+      "dateSource": "Descrição do canal vincula a versão completa Vo4yGTsoxck, cuja data ao vivo foi conferida no YouTube",
+      "publishedAt": "2026-11-25",
+      "publicationDateSource": "YouTube: 25 de nov. de 2026",
+      "durationSeconds": 1408,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "nascimento da alma",
+        "despertar espiritual",
+        "consciência"
+      ],
+      "categories": [
+        "alma e transfiguração"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-9ugbayclmya.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=9uGBaYcLmYA",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [
+        "Vo4yGTsoxck"
+      ],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=9uGBaYcLmYA",
+        "retrievedAt": "2026-12-27T03:16:18.703685+00:00",
+        "savedHtmlSha256": "14f01de18b10e1a9a1293b934ea1af94e4c185890c21011b4d768c2efa1f612c"
+      }
+    },
+    {
+      "id": "v7mIKEaBPQk",
+      "path": "/biblioteca-de-palestras/podemos-escapar-de-um-destino-que-nos-mesmos-alimentamos-v7mikeabpqk/",
+      "title": "Podemos escapar de um destino que nós mesmos alimentamos?",
+      "description": "Palestra publicada ao vivo no Tik Tok dia 26/10/2026\n\nA Rosacruz Áurea é uma Escola iniciática contemporânea, dedicada à transformação da consciência e da vida do ser humano atual.",
+      "summary": "Podemos escapar de um destino que nós mesmos alimentamos?. Gravação da Rosacruz Áurea. Temas: carma, destino, vida.",
+      "lectureDate": "2026-10-26",
+      "dateSource": "Data da transmissão original no TikTok informada na descrição do canal",
+      "publishedAt": "2026-11-19",
+      "publicationDateSource": "YouTube: 19 de nov. de 2026",
+      "durationSeconds": 3552,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "carma",
+        "destino",
+        "vida"
+      ],
+      "categories": [
+        "vida, morte e renascimento"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-v7mikeabpqk.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=v7mIKEaBPQk",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=v7mIKEaBPQk",
+        "retrievedAt": "2026-12-27T03:16:20.224197+00:00",
+        "savedHtmlSha256": "39d4002bc4d3d25104a5cd1fe79230fda7dd64193594a5cdc2deb949f77869ab"
+      }
+    },
+    {
+      "id": "n24GG3LkUXI",
+      "path": "/biblioteca-de-palestras/reencarnacao-a-roda-da-vida-da-morte-e-do-renascimento-n24gg3lkuxi/",
+      "title": "Reencarnação   A roda da Vida, da Morte  e do Renascimento",
+      "description": "Assista a palestra completa pelo link abaixo\n\nhttps://www.youtube.com/watch?v=wx5Ihzj-Xk8\n\nA Rosacruz Áurea é uma Escola iniciática contemporânea, dedicada à transformação da consciência e da vida do ser humano atual.",
+      "summary": "Reencarnação   A roda da Vida, da Morte  e do Renascimento. Gravação da Rosacruz Áurea. Temas: reencarnação, carma, samsara.",
+      "lectureDate": "2026-08-25",
+      "dateSource": "Descrição do canal vincula a versão completa wx5Ihzj-Xk8, cuja data ao vivo foi conferida no YouTube",
+      "publishedAt": "2026-11-18",
+      "publicationDateSource": "YouTube: 18 de nov. de 2026",
+      "durationSeconds": 1219,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "reencarnação",
+        "carma",
+        "samsara"
+      ],
+      "categories": [
+        "vida, morte e renascimento"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-n24gg3lkuxi.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=n24GG3LkUXI",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [
+        "wx5Ihzj-Xk8"
+      ],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=n24GG3LkUXI",
+        "retrievedAt": "2026-12-27T03:16:21.719255+00:00",
+        "savedHtmlSha256": "0fdca384296cc2935734029a309b6e76e0c15a152407ecb7de69e79d2201063e"
+      }
+    },
+    {
+      "id": "OP5v8Jrxyok",
+      "path": "/biblioteca-de-palestras/morte-o-que-nos-aguarda-do-outro-lado-do-veu-op5v8jrxyok/",
+      "title": "Morte -  O que nos aguarda do outro lado do véu",
+      "description": "Assista a palestra completa pelo link abaixo\n\nhttps://www.youtube.com/watch?v=gbcDh8vcNCo\n\nA Rosacruz Áurea é uma Escola iniciática contemporânea, dedicada à transformação da consciência e da vida do ser humano atual.",
+      "summary": "Morte -  O que nos aguarda do outro lado do véu. Gravação da Rosacruz Áurea. Temas: morte, vida após a morte, personalidade.",
+      "lectureDate": "2026-08-18",
+      "dateSource": "Descrição do canal vincula a versão completa gbcDh8vcNCo, cuja data ao vivo foi conferida no YouTube",
+      "publishedAt": "2026-11-11",
+      "publicationDateSource": "YouTube: 11 de nov. de 2026",
+      "durationSeconds": 3126,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "morte",
+        "vida após a morte",
+        "personalidade"
+      ],
+      "categories": [
+        "vida, morte e renascimento"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-op5v8jrxyok.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=OP5v8Jrxyok",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [
+        "gbcDh8vcNCo"
+      ],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=OP5v8Jrxyok",
+        "retrievedAt": "2026-12-27T03:16:23.366320+00:00",
+        "savedHtmlSha256": "cb26c60e4a24b8adf9e00ab3c2ab6b5f1185bbad1333b6fed3b950dc455c20b6"
+      }
+    },
+    {
+      "id": "I84i1q4F7S8",
+      "path": "/biblioteca-de-palestras/vida-o-misterio-do-karma-e-do-destino-i84i1q4f7s8/",
+      "title": "Vida - O Mistério do Karma e do Destino",
+      "description": "Assista a palestra completa pelo link abaixo.\nhttps://www.youtube.com/watch?v=UptRYEEGszA\n\nA Rosacruz Áurea é uma Escola iniciática contemporânea, dedicada à transformação da consciência e da vida do ser humano atual.",
+      "summary": "Vida - O Mistério do Karma e do Destino. Gravação da Rosacruz Áurea. Temas: carma, destino, vida.",
+      "lectureDate": "2026-08-11",
+      "dateSource": "Descrição do canal vincula a versão completa UptRYEEGszA, cuja data ao vivo foi conferida no YouTube",
+      "publishedAt": "2026-11-05",
+      "publicationDateSource": "YouTube: 5 de nov. de 2026",
+      "durationSeconds": 1198,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "carma",
+        "destino",
+        "vida"
+      ],
+      "categories": [
+        "vida, morte e renascimento"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-i84i1q4f7s8.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=I84i1q4F7S8",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [
+        "UptRYEEGszA"
+      ],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=I84i1q4F7S8",
+        "retrievedAt": "2026-12-27T03:16:24.909421+00:00",
+        "savedHtmlSha256": "e977bdcef739a526525faa47603b5e3cd57cd24c7406391e64cdf9e58ce13852"
+      }
+    },
+    {
+      "id": "NO6DG2sjmEg",
+      "path": "/biblioteca-de-palestras/sete-corpos-uma-essencia-no6dg2sjmeg/",
+      "title": "Sete Corpos, uma Essência",
+      "description": "Live exibida originalmente no TikTok em 28/09/2026.\n\nA Rosacruz Áurea é uma Escola iniciática contemporânea, dedicada à transformação da consciência e da vida do ser humano atual.",
+      "summary": "Sete Corpos, uma Essência. Gravação da Rosacruz Áurea. Temas: sete corpos, essência espiritual.",
+      "lectureDate": "2026-09-28",
+      "dateSource": "Data da transmissão original no TikTok informada na descrição do canal",
+      "publishedAt": "2026-10-05",
+      "publicationDateSource": "YouTube: 5 de out. de 2026",
+      "durationSeconds": 3890,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "sete corpos",
+        "essência espiritual"
+      ],
+      "categories": [
+        "campos espirituais e ser humano"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-no6dg2sjmeg.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=NO6DG2sjmEg",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=NO6DG2sjmEg",
+        "retrievedAt": "2026-12-27T03:16:28.018858+00:00",
+        "savedHtmlSha256": "c53b3e406d276d5ae3a40cf016c61ab2bc4f5265f0e8db146d079b85b0729601"
+      }
+    },
+    {
+      "id": "FYlmKk-xnis",
+      "path": "/biblioteca-de-palestras/o-plano-astral-entre-os-mundos-visivel-e-invisivel-fylmkk-xnis/",
+      "title": "O Plano Astral - Entre os mundos visível e invisível",
+      "description": "Vídeo exibido originalmente ao vivo no Tik Tok no dia 31/08/2026\n\nA Rosacruz Áurea é uma Escola iniciática contemporânea, dedicada à transformação da consciência e da vida do ser humano atual.",
+      "summary": "O Plano Astral - Entre os mundos visível e invisível. Gravação da Rosacruz Áurea. Temas: plano astral, mundo invisível.",
+      "lectureDate": "2026-08-31",
+      "dateSource": "Data da transmissão original no TikTok informada na descrição do canal",
+      "publishedAt": "2026-09-16",
+      "publicationDateSource": "YouTube: 16 de set. de 2026",
+      "durationSeconds": 4573,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "plano astral",
+        "mundo invisível"
+      ],
+      "categories": [
+        "campos espirituais e ser humano"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-fylmkk-xnis.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=FYlmKk-xnis",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=FYlmKk-xnis",
+        "retrievedAt": "2026-12-27T03:16:29.466287+00:00",
+        "savedHtmlSha256": "4bd276259a13f6dc173125b62ca36921b6423f764bea06dfeecb37c21e3b70b1"
+      }
+    },
+    {
+      "id": "p5eu5lGeJUU",
+      "path": "/biblioteca-de-palestras/o-horizonte-da-consciencia-e-a-ponte-entre-as-geracoes-p5eu5lgejuu/",
+      "title": "O Horizonte da Consciência e a Ponte entre as Gerações",
+      "description": "A Rosacruz Áurea é uma Escola iniciática contemporânea, dedicada à transformação da consciência e da vida do ser humano atual.",
+      "summary": "O Horizonte da Consciência e a Ponte entre as Gerações. Gravação da Rosacruz Áurea. Temas: gerações, consciência, maturidade espiritual.",
+      "lectureDate": null,
+      "dateSource": "Data de realização não informada na fonte consultada",
+      "publishedAt": "2026-09-16",
+      "publicationDateSource": "YouTube: 16 de set. de 2026",
+      "durationSeconds": 1584,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "gerações",
+        "consciência",
+        "maturidade espiritual"
+      ],
+      "categories": [
+        "vida cotidiana e relações"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-p5eu5lgejuu.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=p5eu5lGeJUU",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=p5eu5lGeJUU",
+        "retrievedAt": "2026-12-27T03:16:30.949266+00:00",
+        "savedHtmlSha256": "dfbed65a0e54bb0a9f69bf9235e3342781c6ca966460e96a541b3004e8638f7e"
+      }
+    },
+    {
+      "id": "YB53sq4GrDM",
+      "path": "/biblioteca-de-palestras/geracoes-em-travessia-dor-maturidade-e-continuidade-yb53sq4grdm/",
+      "title": "Gerações em Travessia  dor, maturidade e continuidade",
+      "description": "A Rosacruz Áurea é uma Escola iniciática contemporânea, dedicada à transformação da consciência e da vida do ser humano atual.",
+      "summary": "Gerações em Travessia  dor, maturidade e continuidade. Gravação da Rosacruz Áurea. Temas: gerações, amadurecimento, continuidade.",
+      "lectureDate": null,
+      "dateSource": "Data de realização não informada na fonte consultada",
+      "publishedAt": "2026-09-09",
+      "publicationDateSource": "YouTube: 9 de set. de 2026",
+      "durationSeconds": 1119,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "gerações",
+        "amadurecimento",
+        "continuidade"
+      ],
+      "categories": [
+        "vida cotidiana e relações"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-yb53sq4grdm.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=YB53sq4GrDM",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=YB53sq4GrDM",
+        "retrievedAt": "2026-12-27T03:16:32.392619+00:00",
+        "savedHtmlSha256": "cc8def4bfa698fb2f38f3ae284debef320b4f997024dbbf78deb4d9e81f5684a"
+      }
+    },
+    {
+      "id": "jepJ7n0dQvA",
+      "path": "/biblioteca-de-palestras/a-arvore-da-vida-e-as-sete-geracoes-jepj7n0dqva/",
+      "title": "A Árvore da Vida e as Sete Gerações",
+      "description": "A Rosacruz Áurea é uma Escola iniciática contemporânea, dedicada à transformação da consciência e da vida do ser humano atual.",
+      "summary": "A Árvore da Vida e as Sete Gerações. Gravação da Rosacruz Áurea. Temas: árvore da vida, gerações, amadurecimento.",
+      "lectureDate": null,
+      "dateSource": "Data de realização não informada na fonte consultada",
+      "publishedAt": "2026-09-08",
+      "publicationDateSource": "YouTube: 8 de set. de 2026",
+      "durationSeconds": 2842,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "árvore da vida",
+        "gerações",
+        "amadurecimento"
+      ],
+      "categories": [
+        "vida cotidiana e relações"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-jepj7n0dqva.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=jepJ7n0dQvA",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=jepJ7n0dQvA",
+        "retrievedAt": "2026-12-27T03:16:33.997542+00:00",
+        "savedHtmlSha256": "f7c1cff822247e3a0feba63c8ade40a765388ed80378f8a750309d310bcbe3fe"
+      }
+    },
+    {
+      "id": "MXs5v7mflVQ",
+      "path": "/biblioteca-de-palestras/o-colapso-da-identidade-moderna-mxs5v7mflvq/",
+      "title": "O Colapso da Identidade Moderna",
+      "description": "Palestra exibida ao vivo no Tik Tok dia 29/06/2026\n\n\nA Rosacruz Áurea é uma Escola iniciática contemporânea, dedicada à transformação da consciência e da vida do ser humano atual.",
+      "summary": "O Colapso da Identidade Moderna. Gravação da Rosacruz Áurea. Temas: identidade, crise contemporânea.",
+      "lectureDate": "2026-06-29",
+      "dateSource": "Data da transmissão original no TikTok informada na descrição do canal",
+      "publishedAt": "2026-07-30",
+      "publicationDateSource": "YouTube: 30 de jul. de 2026",
+      "durationSeconds": 3628,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "identidade",
+        "crise contemporânea"
+      ],
+      "categories": [
+        "consciência e autoconhecimento"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-mxs5v7mflvq.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=MXs5v7mflVQ",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=MXs5v7mflVQ",
+        "retrievedAt": "2026-12-27T03:16:40.098634+00:00",
+        "savedHtmlSha256": "a2d94c4d18a4696380c44fdf398f7e4a6259057514a5b1f11696514be8aa276b"
+      }
+    },
+    {
+      "id": "85ncoMXc54s",
+      "path": "/biblioteca-de-palestras/ou-voce-muda-ou-tudo-se-repete-alem-do-circulo-vicioso-do-ego-85ncomxc54s/",
+      "title": "Ou você muda ou Tudo se repete - Além do Círculo Vicioso do Ego",
+      "description": "A Rosacruz Áurea é uma Escola iniciática contemporânea, dedicada à transformação da consciência e da vida do ser humano atual.",
+      "summary": "Ou você muda ou Tudo se repete - Além do Círculo Vicioso do Ego. Gravação da Rosacruz Áurea. Temas: ego, transformação interior, autoconhecimento.",
+      "lectureDate": null,
+      "dateSource": "Data de realização não informada na fonte consultada",
+      "publishedAt": "2026-06-17",
+      "publicationDateSource": "YouTube: 17 de jun. de 2026",
+      "durationSeconds": 2036,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "ego",
+        "transformação interior",
+        "autoconhecimento"
+      ],
+      "categories": [
+        "consciência e autoconhecimento"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-85ncomxc54s.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=85ncoMXc54s",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=85ncoMXc54s",
+        "retrievedAt": "2026-12-27T03:16:41.581164+00:00",
+        "savedHtmlSha256": "85b043fa8ea5e2bc8e881a1cd3f3df30d798384f4517abd1da15a76cfac9c939"
+      }
+    },
+    {
+      "id": "0WFC3TCrPiE",
+      "path": "/biblioteca-de-palestras/em-busca-do-sentido-da-vida-uma-visao-espiritual-sobre-a-existencia-humana-0wfc3tcrpie/",
+      "title": "Em Busca do Sentido da Vida - Uma Visão Espiritual sobre a Existência Humana",
+      "description": "Assista a palestra completa pelo link abaixo \n\nhttps://www.youtube.com/watch?v=bplRcKAXsMg\n\nA Rosacruz Áurea é uma Escola iniciática contemporânea, dedicada à transformação da consciência e da vida do ser humano atual.",
+      "summary": "Em Busca do Sentido da Vida - Uma Visão Espiritual sobre a Existência Humana. Gravação da Rosacruz Áurea. Temas: sentido da vida, existência humana, busca espiritual.",
+      "lectureDate": "2026-05-12",
+      "dateSource": "Descrição do canal vincula a versão completa bplRcKAXsMg, cuja data ao vivo foi conferida no YouTube",
+      "publishedAt": "2026-06-10",
+      "publicationDateSource": "YouTube: 10 de jun. de 2026",
+      "durationSeconds": 1121,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "sentido da vida",
+        "existência humana",
+        "busca espiritual"
+      ],
+      "categories": [
+        "consciência e autoconhecimento"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-0wfc3tcrpie.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=0WFC3TCrPiE",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [
+        "bplRcKAXsMg"
+      ],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=0WFC3TCrPiE",
+        "retrievedAt": "2026-12-27T03:16:43.053895+00:00",
+        "savedHtmlSha256": "a09539a69bf6c6454c54dd446cf58a180d976448eb08c8c33487798093604216"
+      }
+    },
+    {
+      "id": "M0llF3Jo4b4",
+      "path": "/biblioteca-de-palestras/quem-sou-de-onde-venho-para-onde-vou-respostas-essenciais-para-perguntas-funda-m0llf3jo4b4/",
+      "title": "Quem sou? De onde venho? Para onde vou? - Respostas Essenciais para Perguntas Fundamentais",
+      "description": "Assista a palestra completa pelo link abaixo!\n\nhttps://www.youtube.com/watch?v=e9V8bgkh_ls\n\nA Rosacruz Áurea é uma Escola iniciática contemporânea, dedicada à transformação da consciência e da vida do ser humano atual.",
+      "summary": "Quem sou? De onde venho? Para onde vou? - Respostas Essenciais para Perguntas Fundamentais. Gravação da Rosacruz Áurea. Temas: autoconhecimento, origem humana, sentido da vida.",
+      "lectureDate": "2026-05-05",
+      "dateSource": "Descrição do canal vincula a versão completa e9V8bgkh_ls, cuja data ao vivo foi conferida no YouTube",
+      "publishedAt": "2026-06-03",
+      "publicationDateSource": "YouTube: 3 de jun. de 2026",
+      "durationSeconds": 1903,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "autoconhecimento",
+        "origem humana",
+        "sentido da vida"
+      ],
+      "categories": [
+        "consciência e autoconhecimento"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-m0llf3jo4b4.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=M0llF3Jo4b4",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [
+        "e9V8bgkh_ls"
+      ],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=M0llF3Jo4b4",
+        "retrievedAt": "2026-12-27T03:16:44.450469+00:00",
+        "savedHtmlSha256": "d23f344b5dbec684dc59b9821d6a2a21fd037393f8c964c58abf78bbd69c5d7a"
+      }
+    },
+    {
+      "id": "TC4QVD4jxhE",
+      "path": "/biblioteca-de-palestras/ou-voce-muda-ou-tudo-se-repete-alem-do-circulo-vicioso-do-ego-repostado-tc4qvd4jxhe/",
+      "title": "Ou você muda ou Tudo se repete   Além do Círculo Vicioso do Ego  (Repostado)",
+      "description": "Se aquilo que se repete em minha vida nasce de mim mesmo, estou disposto a transformar o que sou ou continuarei, ainda que inconscientemente, recriando os mesmos caminhos?\n\nA Rosacruz Áurea é uma Escola iniciática contemporânea, dedicada à transformação da consciência e da vida do ser humano atual.",
+      "summary": "Se aquilo que se repete em minha vida nasce de mim mesmo, estou disposto a transformar o que sou ou continuarei, ainda que inconscientemente, recriando os mesmos caminhos? A Rosacruz Áurea é uma Escola iniciáti",
+      "lectureDate": null,
+      "dateSource": "Data de realização não informada na fonte consultada",
+      "publishedAt": "2026-05-26",
+      "publicationDateSource": "YouTube: 26 de mai. de 2026",
+      "durationSeconds": 3941,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "ego",
+        "transformação interior",
+        "autoconhecimento"
+      ],
+      "categories": [
+        "consciência e autoconhecimento"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-tc4qvd4jxhe.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=TC4QVD4jxhE",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=TC4QVD4jxhE",
+        "retrievedAt": "2026-12-27T03:16:46.025377+00:00",
+        "savedHtmlSha256": "db73caf99b319abcad8d7fee9643b1cf292dfcffa62e370f0cf77d0a5d112876"
+      }
+    },
+    {
+      "id": "Nc6_tkxdaVo",
+      "path": "/biblioteca-de-palestras/medo-superando-o-limite-das-reacoes-instintivas-nc6-tkxdavo/",
+      "title": "Medo: Superando o Limite das Reações Instintivas",
+      "description": "Assista a palestra completa pelo link abaixo\n\nA Rosacruz Áurea é uma Escola iniciática contemporânea, dedicada à transformação da consciência e da vida do ser humano atual.",
+      "summary": "Medo: Superando o Limite das Reações Instintivas. Gravação da Rosacruz Áurea. Temas: medo, reações instintivas, consciência.",
+      "lectureDate": null,
+      "dateSource": "Data de realização não informada na fonte consultada",
+      "publishedAt": "2026-05-20",
+      "publicationDateSource": "YouTube: 20 de mai. de 2026",
+      "durationSeconds": 1379,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "medo",
+        "reações instintivas",
+        "consciência"
+      ],
+      "categories": [
+        "vida cotidiana e relações"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-nc6-tkxdavo.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=Nc6_tkxdaVo",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=Nc6_tkxdaVo",
+        "retrievedAt": "2026-12-27T03:16:47.494731+00:00",
+        "savedHtmlSha256": "2d2682c61091c243b68c3440d621a56f09e7bdef88c1ef2bdde8f76631685028"
+      }
+    },
+    {
+      "id": "osab8CvgOUg",
+      "path": "/biblioteca-de-palestras/preocupacao-ultrapassando-a-barreira-dos-pensamentos-repetitivos-osab8cvgoug/",
+      "title": "Preocupação: Ultrapassando a Barreira dos Pensamentos Repetitivos",
+      "description": "Assista a palestra completa pelo link abaixo\n\nhttps://www.youtube.com/watch?v=eSKcgkJLnec\n\nA Rosacruz Áurea é uma Escola iniciática contemporânea, dedicada à transformação da consciência e da vida do ser humano atual.",
+      "summary": "Preocupação: Ultrapassando a Barreira dos Pensamentos Repetitivos. Gravação da Rosacruz Áurea. Temas: preocupação, pensamento, silêncio interior.",
+      "lectureDate": "2026-04-14",
+      "dateSource": "Descrição do canal vincula a versão completa eSKcgkJLnec, cuja data ao vivo foi conferida no YouTube",
+      "publishedAt": "2026-05-13",
+      "publicationDateSource": "YouTube: 13 de mai. de 2026",
+      "durationSeconds": 1993,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "preocupação",
+        "pensamento",
+        "silêncio interior"
+      ],
+      "categories": [
+        "vida cotidiana e relações"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-osab8cvgoug.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=osab8CvgOUg",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [
+        "eSKcgkJLnec"
+      ],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=osab8CvgOUg",
+        "retrievedAt": "2026-12-27T03:16:48.927708+00:00",
+        "savedHtmlSha256": "bf4784636da1920ac4e4684d10732f7119d57050fa31f0ee4fb75301b28b9c7f"
+      }
+    },
+    {
+      "id": "wtxWEy9vWY0",
+      "path": "/biblioteca-de-palestras/registros-akashicos-wtxwey9vwy0/",
+      "title": "Registros Akáshicos",
+      "description": "Palestra exibida originalmente no Tik Tok.\n\nA Rosacruz Áurea é uma Escola iniciática contemporânea, dedicada à transformação da consciência e da vida do ser humano atual.",
+      "summary": "Registros Akáshicos. Gravação da Rosacruz Áurea. Temas: registros akáshicos.",
+      "lectureDate": null,
+      "dateSource": "Data de realização não informada na fonte consultada",
+      "publishedAt": "2026-05-11",
+      "publicationDateSource": "YouTube: 11 de mai. de 2026",
+      "durationSeconds": 4407,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "registros akáshicos"
+      ],
+      "categories": [
+        "campos espirituais e ser humano"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-wtxwey9vwy0.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=wtxWEy9vWY0",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=wtxWEy9vWY0",
+        "retrievedAt": "2026-12-27T03:16:50.466416+00:00",
+        "savedHtmlSha256": "9c9978bec56f7fc07d53237bbe90a73676f1d9686bc11a5b639e36e100302e1d"
+      }
+    },
+    {
+      "id": "0lwgdg9kpEQ",
+      "path": "/biblioteca-de-palestras/ansiedade-alem-da-prisao-das-emocoes-0lwgdg9kpeq/",
+      "title": "Ansiedade: Além da Prisão das Emoções",
+      "description": "Assista a palestra completa pelo link abaixo \n\nhttps://www.youtube.com/watch?v=JBRtB2pplqg\n\n\nA Rosacruz Áurea é uma Escola iniciática contemporânea, dedicada à transformação da consciência e da vida do ser humano atual.",
+      "summary": "Ansiedade: Além da Prisão das Emoções. Gravação da Rosacruz Áurea. Temas: ansiedade, emoções, transformação interior.",
+      "lectureDate": "2026-04-07",
+      "dateSource": "Descrição do canal vincula a versão completa JBRtB2pplqg, cuja data ao vivo foi conferida no YouTube",
+      "publishedAt": "2026-05-06",
+      "publicationDateSource": "YouTube: 6 de mai. de 2026",
+      "durationSeconds": 2263,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "ansiedade",
+        "emoções",
+        "transformação interior"
+      ],
+      "categories": [
+        "vida cotidiana e relações"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-0lwgdg9kpeq.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=0lwgdg9kpEQ",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [
+        "JBRtB2pplqg"
+      ],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=0lwgdg9kpEQ",
+        "retrievedAt": "2026-12-27T03:16:52.007555+00:00",
+        "savedHtmlSha256": "f0a2c519ae3d5dac02a36a18d94652736c98207302dd3956580a2ec0a62ca153"
+      }
+    },
+    {
+      "id": "eXraXBwguj4",
+      "path": "/biblioteca-de-palestras/a-veste-de-luz-da-alma-o-campo-sutil-da-vida-humana-exraxbwguj4/",
+      "title": "A Veste de Luz da Alma - O Campo Sutil da Vida Humana",
+      "description": "Veja a palestra completa pelo link abaixo.\n\nhttps://www.youtube.com/watch?v=HZ9Cbwd0VJQ\n\nA Rosacruz Áurea é uma Escola iniciática contemporânea, dedicada à transformação da consciência e da vida do ser humano atual.",
+      "summary": "A Veste de Luz da Alma - O Campo Sutil da Vida Humana. Gravação da Rosacruz Áurea. Temas: veste de luz, alma, campo espiritual.",
+      "lectureDate": "2026-03-24",
+      "dateSource": "Descrição do canal vincula a versão completa HZ9Cbwd0VJQ, cuja data ao vivo foi conferida no YouTube",
+      "publishedAt": "2026-04-29",
+      "publicationDateSource": "YouTube: 29 de abr. de 2026",
+      "durationSeconds": 1653,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "veste de luz",
+        "alma",
+        "campo espiritual"
+      ],
+      "categories": [
+        "campos espirituais e ser humano"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-exraxbwguj4.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=eXraXBwguj4",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [
+        "HZ9Cbwd0VJQ"
+      ],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=eXraXBwguj4",
+        "retrievedAt": "2026-12-27T03:16:53.661562+00:00",
+        "savedHtmlSha256": "30acaecbe8a7df325b34c46354adb822a431766a93ab7fd66cd8da6d187af3d1"
+      }
+    },
+    {
+      "id": "oXSErx3Rsds",
+      "path": "/biblioteca-de-palestras/o-corpo-vivo-o-campo-de-forca-da-escola-espiritual-oxserx3rsds/",
+      "title": "O Corpo Vivo - O Campo de Força da Escola Espiritual",
+      "description": "Assista a palestra completa através do link \n\nhttps://www.youtube.com/watch?v=wIiLBickg0A\n\n\nA Rosacruz Áurea é uma Escola iniciática contemporânea, dedicada à transformação da consciência e da vida do ser humano atual.",
+      "summary": "O Corpo Vivo - O Campo de Força da Escola Espiritual. Gravação da Rosacruz Áurea. Temas: corpo vivo, escola espiritual, campo de força.",
+      "lectureDate": "2026-03-17",
+      "dateSource": "Descrição do canal vincula a versão completa wIiLBickg0A, cuja data ao vivo foi conferida no YouTube",
+      "publishedAt": "2026-04-08",
+      "publicationDateSource": "YouTube: 8 de abr. de 2026",
+      "durationSeconds": 1532,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "corpo vivo",
+        "escola espiritual",
+        "campo de força"
+      ],
+      "categories": [
+        "campos espirituais e ser humano"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-oxserx3rsds.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=oXSErx3Rsds",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [
+        "wIiLBickg0A"
+      ],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=oXSErx3Rsds",
+        "retrievedAt": "2026-12-27T03:16:59.891695+00:00",
+        "savedHtmlSha256": "c78be791c088b627a4b1218a91e5f4e174a96339656740310580809878b798fb"
+      }
+    },
+    {
+      "id": "pliiEBwzMAk",
+      "path": "/biblioteca-de-palestras/o-cristo-cosmico-o-campo-de-luz-da-fraternidade-universal-pliiebwzmak/",
+      "title": "O Cristo Cósmico - O Campo de Luz da Fraternidade Universal",
+      "description": "Assista a palestra completa pelo link abaixo \n\nhttps://www.youtube.com/watch?v=ho5PL6oy2IY\n\nA Rosacruz Áurea é uma Escola iniciática contemporânea, dedicada à transformação da consciência e da vida do ser humano atual.",
+      "summary": "O Cristo Cósmico - O Campo de Luz da Fraternidade Universal. Gravação da Rosacruz Áurea. Temas: cristo cósmico, fraternidade universal, campo de luz.",
+      "lectureDate": "2026-03-10",
+      "dateSource": "Descrição do canal vincula a versão completa ho5PL6oy2IY, cuja data ao vivo foi conferida no YouTube",
+      "publishedAt": "2026-04-04",
+      "publicationDateSource": "YouTube: 4 de abr. de 2026",
+      "durationSeconds": 2176,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "cristo cósmico",
+        "fraternidade universal",
+        "campo de luz"
+      ],
+      "categories": [
+        "campos espirituais e ser humano"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-pliiebwzmak.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=pliiEBwzMAk",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [
+        "ho5PL6oy2IY"
+      ],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=pliiEBwzMAk",
+        "retrievedAt": "2026-12-27T03:17:01.430525+00:00",
+        "savedHtmlSha256": "0cea86076413507a1baab29963ee57a2b5c6e7f6d5afd43733ca7560cebd553b"
+      }
+    },
+    {
+      "id": "zt7PJLcAhss",
+      "path": "/biblioteca-de-palestras/ou-voce-muda-ou-tudo-se-repete-zt7pjlcahss/",
+      "title": "Ou você muda ou tudo se repete.",
+      "description": "Live exibida originalmente no Tik Tok dia 30/03/2026.\n\nA Rosacruz Áurea é uma Escola iniciática contemporânea, dedicada à transformação da consciência e da vida do ser humano atual.",
+      "summary": "Ou você muda ou tudo se repete.. Gravação da Rosacruz Áurea. Temas: ego, transformação interior, autoconhecimento.",
+      "lectureDate": "2026-03-30",
+      "dateSource": "Data da transmissão original no TikTok informada na descrição do canal",
+      "publishedAt": "2026-03-30",
+      "publicationDateSource": "YouTube: 30 de mar. de 2026",
+      "durationSeconds": 581,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "ego",
+        "transformação interior",
+        "autoconhecimento"
+      ],
+      "categories": [
+        "consciência e autoconhecimento"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-zt7pjlcahss.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=zt7PJLcAhss",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=zt7PJLcAhss",
+        "retrievedAt": "2026-12-27T03:17:02.943491+00:00",
+        "savedHtmlSha256": "2af7337198568c0b4b2fe74085335f8e7850b87f3f5de92e93815606b040de80"
+      }
+    },
+    {
+      "id": "nfACR3DLOdc",
+      "path": "/biblioteca-de-palestras/alquimia-real-da-escuridao-a-luz-nfacr3dlodc/",
+      "title": "Alquimia Real: Da Escuridão à Luz",
+      "description": "Veja a palestra completa pelo link abaixo!\n\nhttps://www.youtube.com/watch?v=AQ3Y31zihUM\n\nA Rosacruz Áurea é uma Escola iniciática contemporânea, dedicada à transformação da consciência e da vida do ser humano atual.",
+      "summary": "Alquimia Real: Da Escuridão à Luz. Gravação da Rosacruz Áurea. Temas: alquimia interior, alma, transformação interior.",
+      "lectureDate": "2025-03-25",
+      "dateSource": "Descrição vincula a palestra completa AQ3Y31zihUM, conferida no YouTube: transmitida ao vivo em 25 de março de 2025. Esta versão foi publicada em 2026.",
+      "publishedAt": "2026-03-25",
+      "publicationDateSource": "YouTube: 25 de mar. de 2026",
+      "durationSeconds": 2638,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "alquimia interior",
+        "alma",
+        "transformação interior"
+      ],
+      "categories": [
+        "alma e transfiguração"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-nfacr3dlodc.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=nfACR3DLOdc",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=nfACR3DLOdc",
+        "retrievedAt": "2026-12-27T03:17:04.398225+00:00",
+        "savedHtmlSha256": "6127f828e5df28fae9f0210522040a0d3286865d0c7380fc5f6e0b0b12a5f713"
+      },
+      "originalRecording": {
+        "id": "AQ3Y31zihUM",
+        "url": "https://www.youtube.com/watch?v=AQ3Y31zihUM",
+        "dateLabel": "Transmitido ao vivo em 25 de mar. de 2025"
+      }
+    },
+    {
+      "id": "ppk28aclllk",
+      "path": "/biblioteca-de-palestras/guerra-e-violencia-nos-dias-atuais-qual-e-o-sentido-do-verdadeiro-fazer-ppk28aclllk/",
+      "title": "Guerra e violência nos dias atuais: qual é o sentido do verdadeiro fazer",
+      "description": "Veja a palestra completa pelo link abaixo!\n\nhttps://www.youtube.com/watch?v=McVFmwsGyKs\n\n\n\nA Rosacruz Áurea é uma Escola iniciática contemporânea, dedicada à transformação da consciência e da vida do ser humano atual.",
+      "summary": "Guerra e violência nos dias atuais: qual é o sentido do verdadeiro fazer. Gravação da Rosacruz Áurea. Temas: guerra e violência, ação consciente, responsabilidade.",
+      "lectureDate": "2026-02-24",
+      "dateSource": "Descrição do canal vincula a versão completa McVFmwsGyKs, cuja data ao vivo foi conferida no YouTube",
+      "publishedAt": "2026-03-18",
+      "publicationDateSource": "YouTube: 18 de mar. de 2026",
+      "durationSeconds": 1129,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "guerra e violência",
+        "ação consciente",
+        "responsabilidade"
+      ],
+      "categories": [
+        "vida cotidiana e relações"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-ppk28aclllk.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=ppk28aclllk",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [
+        "McVFmwsGyKs"
+      ],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=ppk28aclllk",
+        "retrievedAt": "2026-12-27T03:17:05.899431+00:00",
+        "savedHtmlSha256": "e6364e8f42df6a1663a0e73d8229c794251b8335caeeb706ff7eaf7ad307b8cf"
+      }
+    },
+    {
+      "id": "D053kS0ipGc",
+      "path": "/biblioteca-de-palestras/manipulacao-ou-sabedoria-qual-e-o-verdadeiro-desafio-do-ensinar-d053ks0ipgc/",
+      "title": "Manipulação ou sabedoria: qual é o verdadeiro desafio do ensinar?",
+      "description": "Veja a palestra completa pelo link abaixo \n\nhttps://www.youtube.com/watch?v=7rhHDEwmnJw\n\n\nA Rosacruz Áurea é uma Escola iniciática contemporânea, dedicada à transformação da consciência e da vida do ser humano atual.",
+      "summary": "Manipulação ou sabedoria: qual é o verdadeiro desafio do ensinar?. Gravação da Rosacruz Áurea. Temas: educação, discernimento, sabedoria.",
+      "lectureDate": "2026-02-10",
+      "dateSource": "Descrição do canal vincula a versão completa 7rhHDEwmnJw, cuja data ao vivo foi conferida no YouTube",
+      "publishedAt": "2026-03-13",
+      "publicationDateSource": "YouTube: 13 de mar. de 2026",
+      "durationSeconds": 1220,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "educação",
+        "discernimento",
+        "sabedoria"
+      ],
+      "categories": [
+        "vida cotidiana e relações"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-d053ks0ipgc.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=D053kS0ipGc",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [
+        "7rhHDEwmnJw"
+      ],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=D053kS0ipGc",
+        "retrievedAt": "2026-12-27T03:17:07.490372+00:00",
+        "savedHtmlSha256": "2f4ae05c05492773fa1043e0bdcb8f92ccc83532febdb67ccffc221be70a5dd1"
+      }
+    },
+    {
+      "id": "ejtp3ipJ-WQ",
+      "path": "/biblioteca-de-palestras/o-poder-da-palavra-como-o-falar-consciente-transforma-a-vida-ejtp3ipj-wq/",
+      "title": "O Poder da Palavra: Como o falar consciente transforma a vida",
+      "description": "De onde nascem as nossas palavras e o que elas realmente revelam sobre nós? \n\nQuando o falar expressa verdade e quando se aproxima da mentira, mesmo sem intenção consciente? \n\nÉ possível perceber se a palavra brota de reações automáticas ou de uma consciência transformada e conectada à essência humana, à centelha divina, fazendo do falar um caminho de autoconhecimento?\n\nAssista a palestra completa com perguntas e respostas pelo link abaixo!\n\nhttps://www.youtube.com/watch?v=mwph5OCM_Z4\n\n\nA Rosacruz Áurea é uma Escola iniciática contemporânea, dedicada à transformação da consciência e da vida do ser humano atual.",
+      "summary": "De onde nascem as nossas palavras e o que elas realmente revelam sobre nós? Quando o falar expressa verdade e quando se aproxima da mentira, mesmo sem intenção consciente? É possível perceber se a palavra brota",
+      "lectureDate": "2026-02-03",
+      "dateSource": "Descrição do canal vincula a versão completa mwph5OCM_Z4, cuja data ao vivo foi conferida no YouTube",
+      "publishedAt": "2026-03-04",
+      "publicationDateSource": "YouTube: 4 de mar. de 2026",
+      "durationSeconds": 2193,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "palavra consciente",
+        "autoconhecimento",
+        "centelha divina"
+      ],
+      "categories": [
+        "vida cotidiana e relações"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-ejtp3ipj-wq.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=ejtp3ipJ-WQ",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [
+        "mwph5OCM_Z4"
+      ],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=ejtp3ipJ-WQ",
+        "retrievedAt": "2026-12-27T03:17:09.055688+00:00",
+        "savedHtmlSha256": "f4ac498a38c41ca12678d88ccde24fbfc8aa3e75464542adc27a1ad0fe524a2c"
+      }
+    },
+    {
+      "id": "xj1BHBpQjVg",
+      "path": "/biblioteca-de-palestras/a-alquimia-da-alma-xj1bhbpqjvg/",
+      "title": "A Alquimia da Alma",
+      "description": "Palestra exibida originalmente no Tik Tok dia 23/02/2026.\nA Rosacruz Áurea é uma Escola iniciática contemporânea, dedicada à transformação da consciência e da vida do ser humano atual.",
+      "summary": "A Alquimia da Alma. Gravação da Rosacruz Áurea. Temas: alquimia interior, alma, transformação interior.",
+      "lectureDate": "2026-02-23",
+      "dateSource": "Data da transmissão original no TikTok informada na descrição do canal",
+      "publishedAt": "2026-02-26",
+      "publicationDateSource": "YouTube: 26 de fev. de 2026",
+      "durationSeconds": 4801,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "alquimia interior",
+        "alma",
+        "transformação interior"
+      ],
+      "categories": [
+        "alma e transfiguração"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-xj1bhbpqjvg.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=xj1BHBpQjVg",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=xj1BHBpQjVg",
+        "retrievedAt": "2026-12-27T03:17:10.686290+00:00",
+        "savedHtmlSha256": "0387314ad4f915aa42323bd962baa906ce9da20c58af2533be2ff6c18bf1b114"
+      }
+    },
+    {
+      "id": "r6PW4rS9AS0",
+      "path": "/biblioteca-de-palestras/manipulacao-ou-sabedoria-qual-e-o-verdadeiro-desafio-do-ensinar-palestra-compl-r6pw4rs9as0/",
+      "title": "Manipulação ou sabedoria  qual é o verdadeiro desafio do ensinar. (Palestra completa)",
+      "description": "Você sabia que ensinar pode libertar ou aprisionar? Quando perde seu eixo interior, o ensino transforma-se em simples acumulação de informações, enfraquecendo o discernimento e a autonomia. Uma educação libertadora nasce quando o processo se abre ao novo, ao transcendente e ao não elaborado, favorecendo o reconhecimento do mundo interior. Assim, cada ser humano é chamado a escolher, a cada encontro, gerar uma nova realidade baseada em consciência, maturidade da alma e responsabilidade diante da vida.\nA Rosacruz Áurea é uma Escola iniciática contemporânea, dedicada à transformação da consciência e da vida do ser humano atual.",
+      "summary": "Você sabia que ensinar pode libertar ou aprisionar? Quando perde seu eixo interior, o ensino transforma-se em simples acumulação de informações, enfraquecendo o discernimento e a autonomia. Uma educação liberta",
+      "lectureDate": null,
+      "dateSource": "Data de realização não informada na fonte consultada",
+      "publishedAt": "2026-02-11",
+      "publicationDateSource": "YouTube: 11 de fev. de 2026",
+      "durationSeconds": 5294,
+      "speakers": [],
+      "speakerStatus": "Palestrante não informado nos metadados consultados; identificação pendente de revisão da transcrição.",
+      "sourceTags": [],
+      "sourceTagsStatus": "Tags nativas do vídeo não disponíveis na fonte pública consultada; temas abaixo são curadoria identificada.",
+      "tags": [
+        "educação",
+        "discernimento",
+        "sabedoria"
+      ],
+      "categories": [
+        "vida cotidiana e relações"
+      ],
+      "tagsStatus": "Curadoria pelo título e descrição, proposta para revisão editorial; sem alegação de tags nativas.",
+      "thumbnail": "assets/lecture-r6pw4rs9as0.jpg",
+      "transcript": {
+        "status": "pending-source",
+        "segments": []
+      },
+      "source": "https://www.youtube.com/watch?v=r6PW4rS9AS0",
+      "channelUrl": "https://www.youtube.com/@rosacruzaurea",
+      "checkedAt": "2026-12-27",
+      "playback": {
+        "mode": "youtube-embed",
+        "status": "embedded; external playback subject to YouTube availability"
+      },
+      "relatedVideoIds": [],
+      "article": {
+        "status": "planned",
+        "body": ""
+      },
+      "metadataSource": {
+        "url": "https://www.youtube.com/watch?v=r6PW4rS9AS0",
+        "retrievedAt": "2026-12-27T03:17:12.416482+00:00",
+        "savedHtmlSha256": "fcfef89d6dd5fa510d3c2db57a32bd0822c277f6569f3a2615ceb0d98586c447"
       }
     }
   ]

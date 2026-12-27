@@ -1,5 +1,7 @@
 # Vídeos incorporados e correção dos menus
 
+> Histórico desta etapa. A ampliação vigente de 2026 está em [BIBLIOTECA-2026.md](BIBLIOTECA-2026.md), com 63 páginas de vídeos e cobertura de transcrição explicitada. Contagens e limitações datadas abaixo não substituem o [estado atual](ESTADO-ATUAL.md).
+
 27/12/2026. Escopo: vídeos já cadastrados no static-site, PR #8 e prévia. Sem importação do restante do canal, merge ou produção.
 
 ## Player e preservação

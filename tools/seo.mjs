@@ -1,3 +1,4 @@
+import {youtubeEmbed} from '../site/assets/youtube-url.mjs';
 import {primary} from './visual.mjs';
 // One identity per resource; preview never claims a second public origin.
 const base = 'https://rosacruzaurea.org.br';
@@ -14,8 +15,8 @@ export function metadata(path, title, description, data, canonical, indexable, v
  const article = data.articles.find(a => primary(a.path)===canonical);
  const home = canonical==='/';
  const name = plain(title);
- const full = home ? 'Rosacruz Áurea | Lectorium Rosicrucianum' : name.endsWith(brand) ? name : name+' | '+brand;
- const desc = plain(description || name);
+ const full = video ? name+' | Publicação '+video.publishedAt+' | '+brand : home ? 'Rosacruz Áurea | Lectorium Rosicrucianum' : name.endsWith(brand) ? name : name+' | '+brand;
+ const desc = plain(description || name)+(video?' Publicado no YouTube em '+video.publishedAt+'.':'');
  const link = url(canonical);
  const uploads='https://s.criacaostatic.cc/rosacruzaureas405hqj4/uploads/';
  const image = video ? url('/'+video.thumbnail) : article ? article.imageSource : uploads+'2020/10/desperte-slider.jpg';
@@ -47,7 +48,18 @@ export function metadata(path, title, description, data, canonical, indexable, v
   page.primaryImageOfPage={'@type':'ImageObject',url:image};
   page.keywords=video.tags.join(', ');
   page.about={'@type':'CreativeWork',name:video.title,url:video.source};
-  // No VideoObject/embedUrl/SeekToAction until playback and publication metadata are verified.
+  const videoId=link+'#video';
+  page.mainEntity={'@id':videoId};
+  page.datePublished=video.publishedAt;
+  const object={'@type':'VideoObject','@id':videoId,name:video.title,description:desc,
+   thumbnailUrl:[image],uploadDate:video.publishedAt,inLanguage:'pt-BR',
+   embedUrl:youtubeEmbed(video.id),url:link,publisher:id('organization'),
+   keywords:video.tags.join(', '),mainEntityOfPage:{'@id':page['@id']},
+   ...(video.durationSeconds?{duration:'PT'+video.durationSeconds+'S'}:{}),
+   potentialAction:{'@type':'SeekToAction',target:link+'?t={seek_to_second_number}',
+    'startOffset-input':'required name=seek_to_second_number'}};
+  if(video.transcript.status==='reviewed')object.hasPart={'@id':link+'#transcricao'};
+  graph.push(object);
   if(video.transcript.status==='reviewed')page.hasPart={'@type':'CreativeWork','@id':link+'#transcricao',name:'Transcrição desidentificada: '+video.title,inLanguage:'pt-BR',url:link+'#transcricao'};
  }
  if(path==='/enderecos/'){

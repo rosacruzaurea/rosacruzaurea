@@ -2,6 +2,12 @@
 
 27/12/2026.
 
+## Biblioteca de 2026: ampliação em validação
+
+Solicitação de 27/12/2026. Preparadas 63 páginas de vídeos publicados em2026, 7 categorias, temas em minúsculas/equivalências, 63 VideoObjects e índice llms.txt. Os17textos e270serviços foram preservados. Inventário:76publicaçõesdoano,13exclusõesdocumentadas. **Transcrições:1revisada e62pendentes; pedido integral ainda não concluído.** Ver [escopo, fontes, limites e continuação](BIBLIOTECA-2026.md).
+
+Candidato de catálogo preparado para atualizar o PR e a prévia; a publicação será registrada após a confirmação remota. Testes estruturais:244páginas,9151referências,116URLsnositemap,17gruposdebusca,63schemasdevídeo. Interface: oito jornadas independentes passaram em390/1365px (busca/filtros/datas, transcrição/tempo/retorno, nova página de vídeo e catálogo semJS). A execução longa inicial teve timeouts e uma interrupção SIGTERM; não é reportada como integralmente aprovada. Validação pública pendente de deploy. Os SHAs/Pages abaixo pertencem à etapa anterior de players/menus. PR8continua draft; sem merge/produção. Fontes brutas permanecem fora doGit; nova legenda só entra após revisão de privacidade.
+
 ## Base integrada
 
 [PR #6](https://github.com/rosacruzaurea/static-site/pull/6) integrado em `04cb795c0bcfcd71bfa651c573dc7e5ed94d4f54`, com árvore idêntica ao candidato aprovado. Main e produção institucional não foram alteradas pelo piloto.

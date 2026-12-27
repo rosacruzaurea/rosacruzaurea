@@ -24,5 +24,7 @@ for(const r of routes){
 const services=JSON.parse(fs.readFileSync('content/services.json')),entries=services.collections.flatMap(c=>c.entries),html=fs.readFileSync('site/biblioteca-de-servicos-e-conferencias/index.html','utf8');
 assert.equal((html.match(/data-service-entry /g)||[]).length,entries.length);assert.equal((html.match(/data-youtube-play/g)||[]).length,entries.length);assert(!html.includes('<iframe'));
 for(const entry of entries)assert(youtubeVideo(entry.url));
-for(const f of ['content/site.json','content/library-videos.json','content/services.json'])assert.equal(fs.readFileSync(f,'utf8'),execFileSync('git',['show','f9d93e0:'+f],{encoding:'utf8'}),f+': source content preserved');
-console.log(JSON.stringify({pagesWithVideos:pages,staticFrames:frames,selectableLinks:links,distinctVideoIds:ids.size,serviceEntries:entries.length,collections:services.collections.length,sourceData:'unchanged',negativeCases:'passed'},null,2));
+for(const f of ['content/site.json','content/services.json'])assert.equal(fs.readFileSync(f,'utf8'),execFileSync('git',['show','f9d93e0:'+f],{encoding:'utf8'}),f+': source content preserved');
+const before=JSON.parse(execFileSync('git',['show','7d22e78:content/library-videos.json'],{encoding:'utf8'})),now=JSON.parse(fs.readFileSync('content/library-videos.json'));
+for(const old of before.videos){const kept=now.videos.find(v=>v.id===old.id);assert(kept);assert.equal(kept.path,old.path);assert.deepEqual(kept.transcript,old.transcript);}
+console.log(JSON.stringify({pagesWithVideos:pages,staticFrames:frames,selectableLinks:links,distinctVideoIds:ids.size,serviceEntries:entries.length,collections:services.collections.length,sourceData:'articles/services and existing reviewed transcript unchanged; annual metadata expanded',negativeCases:'passed'},null,2));

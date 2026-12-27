@@ -14,7 +14,7 @@ try{for(const width of (process.env.WIDTH?[Number(process.env.WIDTH)]:[320,390,1
  const mem=Number(fs.readFileSync('/proc/meminfo','utf8').match(/MemAvailable:\s+(\d+)/)[1]);if(mem<401000)throw Error('Memory checkpoint before next browser context');
  const c=await b.newContext({viewport:{width,height:900},javaScriptEnabled:js,locale:'pt-BR'}),p=await c.newPage();const errors=[],external=[];p.setDefaultTimeout(15000);p.on('console',m=>{if(m.type()==='error')errors.push(m.text())});p.on('pageerror',e=>errors.push(e.message));
  try{
- await c.route('**/*',async r=>{const u=r.request().url();if(!u.startsWith(base)){external.push(u);return r.abort();}if(live||server)return r.continue();const name=decodeURIComponent(u.slice(base.length).split(/[?#]/)[0]);const file=path.join(site,name,(name.endsWith('/')||!name)?'index.html':'');return r.fulfill({path:file,contentType:name.endsWith('.mjs')?'text/javascript':undefined});});
+ await c.route('**/*',async r=>{const u=r.request().url();if(u.startsWith('https://www.youtube-nocookie.com/embed/'))return r.fulfill({contentType:'text/html',body:'Player fixture (interface only)'});if(!u.startsWith(base)){external.push(u);return r.abort();}if(live||server)return r.continue();const name=decodeURIComponent(u.slice(base.length).split(/[?#]/)[0]);const file=path.join(site,name,(name.endsWith('/')||!name)?'index.html':'');return r.fulfill({path:file,contentType:name.endsWith('.mjs')?'text/javascript':undefined});});
  await p.goto(base+'biblioteca-de-palestras/',{waitUntil:'networkidle'});
  assert(await p.evaluate(()=>document.documentElement.scrollWidth)<=width,'library overflow');
  const count=()=>p.locator('.lib-card:visible').count();
@@ -27,26 +27,26 @@ try{for(const width of (process.env.WIDTH?[Number(process.env.WIDTH)]:[320,390,1
    const lum=c=>c.match(/[0-9.]+/g).slice(0,3).map(Number).map(x=>x/255).map(x=>x<=.04045?x/12.92:((x+.055)/1.055)**2.4).reduce((a,x,i)=>a+x*[.2126,.7152,.0722][i],0);
    const a=lum(colors.fg),b=lum(colors.bg);assert((Math.max(a,b)+.05)/(Math.min(a,b)+.05)>=4.5,'button contrast '+state);
   }
-  assert.equal(await count(),12);await p.locator('#library-more').click();assert.equal(await count(),19);
+  assert.equal(await count(),12);await p.locator('#library-more').click();assert.equal(await count(),24);
   if([390,1365].includes(width)){await p.evaluate(()=>window.scrollTo(0,0));await p.screenshot({path:path.join(dir,(live?'public':'local')+'-library-'+width+'.png'),fullPage:false});}
   const q=p.locator('[name=q]');await q.fill('"bússola"');await p.getByRole('button',{name:'Buscar',exact:true}).click();assert(await count()>=1);assert(await p.locator('.lib-hits a').count()>0);
   const link=p.locator('.lib-hits a').first();const href=await link.getAttribute('href');assert(href.includes('?t=')&&href.includes('#fala-'));
-  await link.click();await p.waitForURL(/fala-/);assert(await p.locator('#transcricao').getAttribute('open')!==null);assert.equal(await p.locator('.lib-active').count(),1);assert((await p.locator('#external-video').getAttribute('href')).includes('&t='));
+  await link.click();await p.waitForURL(/fala-/);assert(await p.locator('#transcricao').getAttribute('open')!==null);assert.equal(await p.locator('.lib-active').count(),1);assert((await p.locator('#player [data-youtube-fallback]').getAttribute('href')).includes('&t='));
   assert(await p.evaluate(()=>document.documentElement.scrollWidth)<=width,'lecture overflow');
   if([390,1365].includes(width)){await p.evaluate(()=>window.scrollTo(0,0));await p.screenshot({path:path.join(dir,(live?'public':'local')+'-lecture-'+width+'.png'),fullPage:false});}
   await p.getByRole('link',{name:'← Voltar à biblioteca',exact:true}).click();await p.locator('#library-search').waitFor({state:'visible'});
   await p.locator('[name=speaker]').selectOption('Carlos César');await p.waitForTimeout(200);assert.equal(await count(),1);
   await p.getByRole('button',{name:'Limpar filtros',exact:true}).click();await p.waitForTimeout(200);
   await p.locator('[name=from]').fill('2026-12-15');await p.locator('[name=to]').fill('2026-12-15');await p.getByRole('button',{name:'Buscar',exact:true}).click();assert.equal(await count(),1);
-  await p.locator('[name=dateType]').selectOption('publication');await p.waitForTimeout(200);assert.equal(await count(),0);
+  await p.locator('[name=dateType]').selectOption('publication');await p.waitForTimeout(200);assert.equal(await count(),1);
   await p.locator('[name=from]').fill('2027-01-01');await p.getByRole('button',{name:'Buscar',exact:true}).click();assert((await p.locator('#library-status').textContent()).includes('data inicial'));
   await p.getByRole('button',{name:'Limpar filtros',exact:true}).click();await p.waitForTimeout(200);assert.equal(await count(),12);
-  await p.locator('[name=tag]').selectOption('Pioneirismo espiritual');await p.waitForTimeout(200);assert.equal(await count(),1);
+  await p.locator('[name=tag]').selectOption('pioneirismo espiritual');await p.waitForTimeout(200);assert.equal(await count(),1);
   await p.locator('[name=q]').fill('<script>bad()</script>');await p.getByRole('button',{name:'Buscar',exact:true}).click();assert.equal(await count(),0);assert(await p.locator('#library-empty').isVisible());assert.equal(await p.locator('script:not([src]):not([type="application/ld+json"])').count(),0);
   await p.getByRole('button',{name:'Limpar filtros',exact:true}).click();await p.waitForTimeout(200);assert.equal(await count(),12);
   await p.keyboard.press('Tab');await q.focus();assert(await q.evaluate(el=>el===document.activeElement&&getComputedStyle(el).outlineStyle==='solid'));
  }else{
-  assert.equal(await count(),19);assert(!await p.locator('#library-search').isVisible());
+  assert.equal(await count(),80);assert(!await p.locator('#library-search').isVisible());
   await p.getByRole('link',{name:'Pioneirismo espiritual: um novo dia para a humanidade',exact:true}).click();await p.locator('summary').click();assert.equal(await p.locator('#transcricao li:visible').count(),664);assert(await p.evaluate(()=>document.documentElement.scrollWidth)<=width,'noJS lecture overflow');
  }
  await p.goto(base+'palestras-ao-vivo/',{waitUntil:'networkidle'});assert((await p.locator('main').textContent()).includes('2 de fevereiro de 2027'));assert(await p.evaluate(()=>document.documentElement.scrollWidth)<=width,'agenda overflow');

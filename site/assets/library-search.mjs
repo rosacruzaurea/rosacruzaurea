@@ -1,3 +1,4 @@
+import {canonicalTag} from './library-taxonomy.mjs';
 // Pure, bounded search over public, reviewed records. Used in the browser and tests.
 export const normalize = value => String(value??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase('pt-BR').replace(/\s+/g,' ').trim();
 export function parseQuery(value) {
@@ -16,7 +17,8 @@ export function search(records, filters={}) {
  if(start&&end&&start>end)return {error:'A data inicial deve ser anterior ou igual à final.',results:[]};
  for(const r of records){
   if(filters.format&&r.format!==filters.format)continue;
-  if(filters.tag&&!r.tags.includes(filters.tag))continue;
+  if(filters.category&&!(r.categories||[]).includes(filters.category))continue;
+  if(filters.tag&&!r.tags.includes(canonicalTag(filters.tag)))continue;
   if(filters.speaker==='unknown'&&r.speakers.length)continue;
   if(filters.speaker&&filters.speaker!=='unknown'&&!r.speakers.includes(filters.speaker))continue;
   if(filters.coverage==='transcript'&&r.transcriptStatus!=='reviewed')continue;
@@ -45,7 +47,7 @@ export function search(records, filters={}) {
   const score=(fields.includes('Título')?10:0)+(fields.includes('Palestrante')?6:0)+fields.length+moments.length*2;
   matches.push({record:r,fields,moments,score});
  }
- const date=r=>(r.lectureDate||r.publishedAt||'').slice(0,10);
+ const date=r=>(allowedDate==='publication'?(r.publishedAt||''):(r.lectureDate||r.publishedAt||'')).slice(0,10);
  matches.sort((a,b)=>{
   const ad=date(a.record),bd=date(b.record);
   const cmp=!ad&&!bd?0:!ad?1:!bd?-1:filters.sort==='oldest'?ad.localeCompare(bd):bd.localeCompare(ad);

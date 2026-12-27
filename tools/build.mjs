@@ -1,3 +1,4 @@
+import {writeDiscovery} from './library-discovery.mjs';
 import {incorporateVideos} from './youtube.mjs';
 import {videos,libraryPage,videoPage,agendaPage,writeIndex} from './library-page.mjs';
 import {metadata,sitemap} from './seo.mjs';
@@ -169,6 +170,7 @@ ${release?'':'<meta name="robots" content="noindex,nofollow">'}
 }
 if(!release)fs.writeFileSync(path.join(root,'docs/redirects-addresses.json'),JSON.stringify(
   Object.entries(redirects).map(([from,to])=>({from,to,status:301})),null,2)+'\n');
+writeDiscovery(data,output,release);
 fs.writeFileSync(path.join(output,'sitemap.xml'),sitemap(publicPaths));
 fs.writeFileSync(path.join(output,'robots.txt'),release?'User-agent: *\nAllow: /\nSitemap: https://rosacruzaurea.org.br/sitemap.xml\n':'User-agent: *\nDisallow: /\n');
 fs.writeFileSync(path.join(output,'_headers'),`/*\n  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; frame-src https://www.youtube-nocookie.com; base-uri 'none'; form-action 'none'; frame-ancestors 'none'\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  Permissions-Policy: camera=(), microphone=(), geolocation=()\n${release?"":"  X-Robots-Tag: noindex, nofollow\n"}`);

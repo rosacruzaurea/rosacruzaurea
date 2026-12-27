@@ -1,5 +1,7 @@
 # Biblioteca: piloto de uma palestra
 
+> Histórico desta etapa. A ampliação vigente de 2026 está em [BIBLIOTECA-2026.md](BIBLIOTECA-2026.md), com 63 páginas de vídeos e cobertura de transcrição explicitada. Contagens e limitações datadas abaixo não substituem o [estado atual](ESTADO-ATUAL.md).
+
 24/12/2026. Implementação autorizada após a discussão do plano v3. Escopo: PR #8 e prévia de revisão, sem merge nem produção institucional. Aprovação editorial: grupo Presidium no Telegram, ainda pendente.
 
 ## Conteúdo e procedência
