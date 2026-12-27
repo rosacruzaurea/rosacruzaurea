@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {videos,escape} from './library-page.mjs';
 const records=JSON.parse(fs.readFileSync('site/assets/library-index.json','utf8')).records;
+for(const [id,time,phrase] of [['GeYeJDV5ffU',3770000,'uma Rosacruz Áurea'],['McVFmwsGyKs',2940000,'dentro da Rosacruz Áurea'],['mwph5OCM_Z4',4992000,'escola da Rosacruz Áurea']]){const segment=videos.find(video=>video.id===id)?.transcript.segments.find(segment=>segment.startMs===time);assert.ok(segment?.text.includes(phrase),id+' confirmed institutional name');}
 let count=0;
 for(const video of videos){
  const segments=video.transcript.segments;
