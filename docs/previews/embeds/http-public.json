@@ -1,0 +1,90 @@
+[
+  {
+    "url": "https://rosacruzaurea.github.io/static-site/index.html",
+    "status": 200,
+    "sha256": "c1d3d3122c5cbe48ca3eeeebdf0c8e10e89a5b04347d508d96259b548df006f9",
+    "matchesCandidate": true,
+    "contentType": "text/html; charset=utf-8",
+    "liveMenuLinks": 2
+  },
+  {
+    "url": "https://rosacruzaurea.github.io/static-site/palestras-ao-vivo/index.html",
+    "status": 200,
+    "sha256": "98259d2dffacfb4a9d558ea853b252cb34f65b3e00689ad6730f1d38021c010f",
+    "matchesCandidate": true,
+    "contentType": "text/html; charset=utf-8",
+    "liveMenuLinks": 2
+  },
+  {
+    "url": "https://rosacruzaurea.github.io/static-site/biblioteca-de-palestras/index.html",
+    "status": 200,
+    "sha256": "9319b5cdfa7a303680f2ebfb17c325374039546037a928466ba9fd93273ea5dd",
+    "matchesCandidate": true,
+    "contentType": "text/html; charset=utf-8",
+    "liveMenuLinks": 2
+  },
+  {
+    "url": "https://rosacruzaurea.github.io/static-site/biblioteca-de-palestras/pioneirismo-espiritual-meudbcvjk-k/index.html",
+    "status": 200,
+    "sha256": "639bbed4e2082e5edddc27e7a6f884da20444c5a9af3447f92a746f6e3ad68ca",
+    "matchesCandidate": true,
+    "contentType": "text/html; charset=utf-8",
+    "liveMenuLinks": 2
+  },
+  {
+    "url": "https://rosacruzaurea.github.io/static-site/biblioteca-de-servicos-e-conferencias/index.html",
+    "status": 200,
+    "sha256": "8ed9c9927080eaa292d3e3a36349635901523cf8c8f5d35095e3f0837cb3072a",
+    "matchesCandidate": true,
+    "contentType": "text/html; charset=utf-8",
+    "liveMenuLinks": 1
+  },
+  {
+    "url": "https://rosacruzaurea.github.io/static-site/politica-de-privacidade/index.html",
+    "status": 200,
+    "sha256": "b78748ffd099336f4f6faf2aec361032226c09960e017000135e4e37798e009d",
+    "matchesCandidate": true,
+    "contentType": "text/html; charset=utf-8",
+    "liveMenuLinks": 2
+  },
+  {
+    "url": "https://rosacruzaurea.github.io/static-site/assets/youtube-player.mjs",
+    "status": 200,
+    "sha256": "d3268e17a4109bb8fc9f0a027248ba8b9bb80c3fadac31611983017a800326c7",
+    "matchesCandidate": true,
+    "contentType": "text/javascript; charset=utf-8"
+  },
+  {
+    "url": "https://rosacruzaurea.github.io/static-site/assets/youtube-url.mjs",
+    "status": 200,
+    "sha256": "bd15202735230f65ef0afca89e1e3b2891e8a4748218b02c9e4bc29ed6df9db2",
+    "matchesCandidate": true,
+    "contentType": "text/javascript; charset=utf-8"
+  },
+  {
+    "url": "https://rosacruzaurea.github.io/static-site/assets/youtube.css",
+    "status": 200,
+    "sha256": "39447ede4b43973c3d3d10d0a6237c21eed5be4cf6b7639d9de404e643edf8e5",
+    "matchesCandidate": true,
+    "contentType": "text/css; charset=utf-8"
+  },
+  {
+    "url": "https://rosacruzaurea.github.io/static-site/assets/lecture.mjs",
+    "status": 200,
+    "sha256": "73dd57fe503b11bbc557d9f351e09bb7ae1bbf21dd1671c36af3937c9ca02c8a",
+    "matchesCandidate": true,
+    "contentType": "text/javascript; charset=utf-8"
+  },
+  {
+    "url": "https://rosacruzaurea.github.io/static-site/autoconhecimento-e-espiritualidade/",
+    "status": 404
+  },
+  {
+    "url": "https://rosacruzaurea.github.io/static-site/autoconhecimento-e-espiritualidade/index.html",
+    "status": 404
+  },
+  {
+    "url": "https://rosacruzaurea.github.io/static-site/assets/transcripts/MEUDBcVjK-k.vtt",
+    "status": 404
+  }
+]

@@ -30,6 +30,10 @@ Comandos: `node tools/build.mjs`, `node tools/check.mjs`, `node tools/check-libr
 
 Testes específicos verificam allowlist/entradas inválidas, preservação das três fontes JSON, cobertura dos links, menu Palestras ao vivo e Ingresso em todas as páginas, e ausência do arquivo removido. Testes de interface com fixture de iframe são registrados separadamente da reprodução real.
 
-Nos dois testes reais locais, o player carregou, mas o YouTube solicitou login para confirmar que o visitante não é um robô. Não houve tentativa de contornar essa verificação nem alegação de reprodução confirmada. É necessária a conferência em navegador humano. Resultado de publicação e testes públicos será registrado no estado atual.
+Nos dois testes reais locais e nos dois públicos, o player carregou, mas o YouTube solicitou login para confirmar que o visitante não é um robô. Não houve tentativa de contornar essa verificação nem alegação de reprodução confirmada. É necessária a conferência em navegador humano. Resultado de publicação e testes públicos será registrado no estado atual.
 
 Interface local: 14 jornadas passaram em 390/1365px, com dois percursos sem JavaScript. Busca→trecho→player, troca/fechamento de seleção, filtros/limpeza, tempo inicial de artigo, home e menu ao vivo. Evidências em [previews/embeds](previews/embeds/browser-local.json). `tools/browser-youtube-check.mjs` usa fixture explícita do iframe; `tools/playback-youtube-check.mjs` usa o YouTube real e não contorna desafios. Resultado de reprodução real separado em [playback-local.json](previews/embeds/playback-local.json).
+
+Publicação verificada: aplicação `5979ef0`, artefato `1bbab9d`, [Pages52047792527](https://github.com/rosacruzaurea/static-site/actions/runs/52047792527). As 14 jornadas de interface também passaram na prévia pública. Dez arquivos conferidos por HTTP/hash e três URLs retiradas com404. [Resultados públicos](previews/embeds/browser-public.json).
+
+[Resultado do player real na prévia](previews/embeds/playback-public.json): ambos os exemplos carregaram o player, mas exigiram login antirrobô. Reprodução não confirmada no ambiente automatizado; nenhuma alteração foi feita para contornar o controle do YouTube.

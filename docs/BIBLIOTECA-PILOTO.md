@@ -47,7 +47,7 @@ A data exata de publicação do vídeo ainda não está confirmada. Não há dec
 - `library-ui.mjs`: atualização do DOM por `textContent`, sem execução/HTML vindo da consulta. Limite de 200 caracteres/20 termos. Fetch do índice somente na mesma origem; nenhuma busca enviada a terceiros.
 - CSP mantém scripts locais e permite frames apenas de `https://www.youtube-nocookie.com` nas páginas de vídeo; as demais preservam o bloqueio de frames. A biblioteca permite conexão à própria origem para ler seu índice. `_headers` é orientação para hosts compatíveis, não evidência de headers ativos no Pages.
 - O servidor loopback suporta módulos, preserva contenção de caminhos e métodos GET/HEAD. Não houve instalação de pacotes, alteração do YouTube, de DNS, de infraestrutura ou do Pentagrama.
-- Serviços/conferências, endereços, artigos e rotas anteriores preservados. Não se incluiu biblioteca restrita no índice.
+- Conteúdo dos serviços/conferências, endereços e artigos preservado. A página intermediária de cadastro foi removida por solicitação posterior; os menus ao vivo foram corrigidos. Não se incluiu biblioteca restrita no índice.
 
 ## Verificação e continuidade
 

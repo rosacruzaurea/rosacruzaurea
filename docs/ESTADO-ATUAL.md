@@ -16,9 +16,11 @@ Players incorporados implementados no candidato atual, com tempos da transcriç�
 
 “Palestras ao vivo” foi corrigido nos menus desktop/celular. A página intermediária `/autoconhecimento-e-espiritualidade/` foi removida do gerador e do artefato; “Ingresso” mantém o destino externo oficial. Nenhuma outra rota foi removida.
 
-## Prévia anterior e atualização em andamento
+## Publicação atual da prévia
 
-URL: https://rosacruzaurea.github.io/static-site/ . Origem preservada: `preview-pages:/`, sem domínio próprio. Aplicação `bfe7e8129bbb210e8744951e4cbfa91ca9e3bf0d`; artefato `639b63f62abac7da48f385672a0d77bd88e9d637`, com 312 arquivos públicos e `.nojekyll`. [Pages52034859710](https://github.com/rosacruzaurea/static-site/actions/runs/52034859710) concluído com sucesso. A revisão atual retira o rodapé institucional repetitivo da descrição da palestra e do índice, preservando a transcrição. O arquivo VTT antigo continua retornando HTTP404. Commits posteriores de documentação não alteram o artefato.
+URL: https://rosacruzaurea.github.io/static-site/ . Origem preservada: `preview-pages:/`, sem domínio próprio. Aplicação `5979ef0e51dca8a14df05fcc6156b543a905c3b6`; artefato `1bbab9d1dc446a411c539d0612f86b117357a9f2`, com 314 arquivos públicos e `.nojekyll`. [Pages52047792527](https://github.com/rosacruzaurea/static-site/actions/runs/52047792527) concluído com sucesso.
+
+14 jornadas de interface locais e 14 públicas, com iframe de teste explicitamente separado da reprodução. Dez arquivos servidos iguais ao candidato por HTTP/hash; a página intermediária retorna404 com e sem `index.html`; o VTT antigo continua404. Menus ao vivo conferidos em celular e desktop. [HTTP](previews/embeds/http-public.json), [navegação](previews/embeds/browser-public.json), [escopo e limites](VIDEOS-INCORPORADOS.md). A reprodução real no teste automatizado encontrou desafio de login do YouTube, não contornado; o funcionamento em navegador humano deve ser conferido.
 
 Sem configuração de CI específica do PR; verificações locais não equivalem a CI remota. Sem ativação de importação em lote, automações, alterações no YouTube/Pentagrama, DNS ou produção. Referência histórica das decisões: [plano v3](BIBLIOTECA-PLANO.md).
 
@@ -34,4 +36,8 @@ A descrição temática é preservada; o bloco final “Mais informações” co
 
 ## Candidato de 27/12: incorporação e menus
 
-182 páginas geradas. Cobertura de 282 IDs de vídeo, 32 players estáticos em 26 páginas e 279 links de seleção, incluindo 270 registros em 58 coleções de serviços. Fontes JSON preservadas. 14 jornadas de interface locais passaram; reprodução real limitada pelo desafio de login do YouTube em dois exemplos. Publicação em andamento; não confundir a prévia anterior acima com este candidato.
+182 páginas geradas. Cobertura de 282 IDs de vídeo, 32 players estáticos em 26 páginas e 279 links de seleção, incluindo 270 registros em 58 coleções de serviços. Fontes JSON preservadas. 14 jornadas de interface locais e 14 públicas passaram; a reprodução real foi limitada pelo desafio de login do YouTube, conforme o registro acima. Sem merge ou produção.
+
+## Próxima etapa autorizada
+
+Completar a Biblioteca de Palestras com as palestras públicas longas de 2026, excluindo Shorts/chamadas e sem misturar o acervo de serviços/conferências. Inventariar e conferir cobertura, extrair descrições/transcrições/temas, revisar identificadores antes do Git, padronizar temas em minúsculas e preparar páginas/metadados para buscadores e LLMs. O catálogo anual ainda não foi declarado completo. Sem downloads dedicados de transcrição, merge ou indexação da prévia.
