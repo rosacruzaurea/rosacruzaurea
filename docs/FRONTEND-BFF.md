@@ -54,3 +54,9 @@ Regressões: `node tools/check-account.mjs` compara os fragmentos com a agenda, 
 A sessão é validada por `/api/me`, com cookie HttpOnly/SameSite e Secure em HTTPS; não há token ou identidade persistidos em localStorage. Com sessão válida, cadastro/login desaparecem e a tela informa “Já logado como …”, mantendo as preferências e a opção Excluir conta. Uma resposta indisponível não vira login válido nem autoriza envio.
 
 Excluir conta abre confirmação com senha atual e aceite explícito. O BFF só aceita POST da mesma origem, sessão verificada e payload sem seletor de alvo; a biblioteca valida a senha. A interface aguarda sucesso real, limpa a senha após tentativa e mantém a conta em erro. Revogação/cascatas e isolamento são testados no PR do BFF. Staging estático não executa exclusão nem cadastro real.
+
+## Simulação sem banco (não é autenticação real)
+
+O contrato opcional `authMode:demo` abre uma interface separada, com aviso permanente e somente emails fictícios `@example.test`, sem senha ou preferências privadas. POST `/api/demo/enter` faz a API emitir cookie HttpOnly; GET `/api/me` precisa responder `demo:true` para a tela reconhecer a sessão. Nenhum token é inventado ou gravado pelo JavaScript. Encerramento/exclusão simulados limpam apenas o cookie local, sem alegar exclusão de conta inexistente.
+
+O BFF mantém esse simulador em entrypoint próprio, somente loopback por enquanto; o Worker real não o importa. Testes HTTP/workerd foram executados sem banco. Não há endpoint demo online: Pages sem API continua mostrando o formulário desativado. Preparação de ambiente de homologação é dependência separada; produção, dados reais e gate do BFF permanecem intactos.

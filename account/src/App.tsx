@@ -1,3 +1,4 @@
+import {DemoAccount} from './DemoAccount';
 import {DeleteAccount} from './DeleteAccount';
 import {BackendBoundary} from './BackendBoundary';
 import { useEffect, useRef, useState, type FormEvent } from 'react';
@@ -141,5 +142,5 @@ export function Account({availability='ready'}:{availability?:'ready'|'checking'
 
 export function App() {
   const [initialToken]=useState(()=>{const value=new URLSearchParams(window.location.hash.slice(1)).get('token')||'';if(window.location.hash)window.history.replaceState(null,'',window.location.pathname+window.location.search);return value;});
-  return <BackendBoundary fallback={state=><Account availability={state}/>} >{new URLSearchParams(window.location.search).has('confirmar-email') ? <ConfirmEmail initialToken={initialToken} /> : <Account />}</BackendBoundary>;
+  return <BackendBoundary fallback={state=><Account availability={state}/>} >{mode=>mode==='demo'?<DemoAccount/>:new URLSearchParams(window.location.search).has('confirmar-email') ? <ConfirmEmail initialToken={initialToken} /> : <Account />}</BackendBoundary>;
 }

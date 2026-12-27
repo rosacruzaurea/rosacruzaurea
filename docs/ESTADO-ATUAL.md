@@ -16,6 +16,10 @@ PR #8 mergeado em `7a94b652bb18d76d4f3f995d12a24b56b5846f44`, mesma árvore do c
 
 Cadastro/login visíveis e desativados quando a API estiver indisponível. Durante a consulta de sessão não há formulário; uma sessão confirmada mostra “Já logado como …”, preferências e Excluir conta. Confirmação de exclusão exige senha e aceite explícito, sem token/identidade em localStorage. BFF atualizado em seu PR, sem deploy ou remoção dos gates de produção. 40 testes do frontend passaram, além de tipos/build, DOM do bundle, HTTP local e regressões de menu/rodapé em login, conta autenticada e confirmação. BFF `4033e76`, CI 52092844602 aprovada: 47 unitários e 42 integrações, incluindo cascatas, revogação e isolamento. Sem teste com contas reais.
 
+## Simulação adicional sem banco
+
+UI específica para contrato `authMode:demo`, email fictício `@example.test` e cookie emitido pela API. Sem senha, identidade real ou autorização privada. 44 testes do frontend e bundle aprovados; BFF com 55 unitários e jornada HTTP/workerd sem banco. Simulador backend separado e local, não publicado online. No staging sem API os campos continuam desativados. Ver [fronteira e limites](FRONTEND-BFF.md).
+
 ## Ajuste de estrutura: Lembretes
 
 Lembretes agora usa os mesmos fragmentos e assets de menu/rodapé da agenda, fora da raiz React. Um único `main`, CSS restrito à conta e ausência de rodapé/marca duplicados. Estrutura presente sem JavaScript e preservada nos estados de erro da API, login e confirmação. 33 testes da conta, regressões do bundle/DOM/HTTP, 245 páginas e testes da biblioteca passaram. Nova revisão visual continua indisponível por falta de navegador/CDP; não foi alterada a sandbox. Aplicação `fab3e71`, artefato staging `4c4f80e`, Pages 52091595740 aprovado: 18 páginas, destinos locais do menu/rodapé e recursos comparados por HTTP/hash. PR #9 atualizado, sem merge.
