@@ -1,0 +1,5 @@
+import {it,expect,vi,afterEach} from 'vitest';import {api} from '../../src/api';
+afterEach(()=>vi.unstubAllGlobals());
+it.each(['https://other.example.test/api/me','//other.example.test/api/me','/api/../outside','/api/\\other.example.test'])('rejects a destination outside the same-origin API: %s',async path=>{const fetch=vi.fn();vi.stubGlobal('fetch',fetch);await expect(api(path)).rejects.toThrow();expect(fetch).not.toHaveBeenCalled();});
+it('sends same-origin cookies and no-store while allowing a reminder query',async()=>{const fetch=vi.fn().mockResolvedValue(Response.json({ok:true}));vi.stubGlobal('fetch',fetch);await api('/api/push/calendar?reminder=synthetic');expect(fetch).toHaveBeenCalledWith('/api/push/calendar?reminder=synthetic',expect.objectContaining({credentials:'same-origin',cache:'no-store'}));});
+it('does not treat an HTML fallback as a working API',async()=>{vi.stubGlobal('fetch',vi.fn().mockResolvedValue(new Response('<html>Fallback</html>',{headers:{'Content-Type':'text/html'}})));await expect(api('/api/config')).rejects.toThrow('Serviço indisponível');});

@@ -1,3 +1,4 @@
+import {writeAccount} from './account-page.mjs';
 import {writeDiscovery} from './library-discovery.mjs';
 import {incorporateVideos} from './youtube.mjs';
 import {videos,libraryPage,videoPage,agendaPage,writeIndex} from './library-page.mjs';
@@ -19,7 +20,7 @@ const data = JSON.parse(fs.readFileSync(path.join(root, 'content/site.json'), 'u
 const services = JSON.parse(fs.readFileSync(path.join(root, 'content/services.json'), 'utf8'));
 const e = value => String(value ?? '').replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 const states = {'amazonas':'Amazonas','bahia':'Bahia','ceara':'Ceará','distrito-federal':'Distrito Federal','espirito-santo':'Espírito Santo','goias':'Goiás','mato-grosso':'Mato Grosso','minas-gerais':'Minas Gerais','para':'Pará','parana':'Paraná','rio-de-janeiro':'Rio de Janeiro','rio-grande-do-norte':'Rio Grande do Norte','rio-grande-do-sul':'Rio Grande do Sul','santa-catarina':'Santa Catarina','sao-paulo':'São Paulo'};
-const routes = new Set(['/', '/sobre/', '/enderecos/', '/biblioteca-de-palestras/', '/carta-aberta-aos-buscadores-da-verdade/', '/politica-de-privacidade/', '/palestras-ao-vivo/', ...data.articles.map(a => a.path)]);
+const routes = new Set(['/', '/sobre/', '/enderecos/', '/biblioteca-de-palestras/', '/carta-aberta-aos-buscadores-da-verdade/', '/politica-de-privacidade/', '/palestras-ao-vivo/', '/lembretes/', ...data.articles.map(a => a.path)]);
 const categories = [...new Set(data.articles.flatMap(a=>a.categories))].sort();
 for (const category of categories) routes.add(`/category/${category}/`);
 for (const state of new Set(data.locations.map(l=>l.state))) if(state) routes.add(`/estados/${state}/`);
@@ -98,6 +99,8 @@ function categoryLabel(key) { return {'autoconhecimento':'Autoconhecimento','con
 }
 for(const v of videos)page(v.path,v.title,v.summary,'',false,{custom:videoPage(v,relative),styles:['library.css'],modules:['lecture.mjs'],video:v});
 writeIndex(data,output);
+writeAccount(root,output,metadata('/lembretes/','Lembretes','Acesso à conta e preferências de notificações de palestras e outras atividades.',data,'/lembretes/',false));
+routeFiles.push({path:'/lembretes/',title:'Lembretes',file:'lembretes/index.html'});
 // Direct-URL collection: intentionally absent from shared navigation and landing pages.
 {
  const r='/biblioteca-de-servicos-e-conferencias/';
@@ -175,4 +178,4 @@ fs.writeFileSync(path.join(output,'sitemap.xml'),sitemap(publicPaths));
 fs.writeFileSync(path.join(output,'robots.txt'),release?'User-agent: *\nAllow: /\nSitemap: https://rosacruzaurea.org.br/sitemap.xml\n':'User-agent: *\nDisallow: /\n');
 fs.writeFileSync(path.join(output,'_headers'),`/*\n  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; frame-src https://www.youtube-nocookie.com; base-uri 'none'; form-action 'none'; frame-ancestors 'none'\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  Permissions-Policy: camera=(), microphone=(), geolocation=()\n${release?"":"  X-Robots-Tag: noindex, nofollow\n"}`);
 if(!release)fs.writeFileSync(path.join(root,'docs/routes.json'),JSON.stringify(routeFiles,null,2)+'\n');
-console.log(`Generated ${routeFiles.length} static HTML pages. No runtime dependencies.`);
+console.log(`Generated ${routeFiles.length} HTML pages. Institutional pages are static; account frontend is bundled separately.`);

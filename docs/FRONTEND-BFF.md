@@ -1,0 +1,44 @@
+# Separação frontend/BFF e Lembretes
+
+## Estado e fronteira
+
+A interface de conta foi migrada do candidato privado `rosacruzaurea-bff@2078acf` para `account/`. Não foram copiados calendário editorial, banco, emails, `.env`, chaves ou dados de usuários. Testes de calendário usam eventos fictícios. Código original e testes permanecem recuperáveis no histórico; a origem da migração é registrada, sem atribuir autoria humana não consentida.
+
+- Público: páginas institucionais estáticas, biblioteca e frontend de conta em `/lembretes/`.
+- Privado: Worker, autenticação Better Auth/PostgreSQL, envio de email, preferências/fila/calendário no BFF.
+- Staging: artefato do mesmo commit, base própria, semCNAME/noindex. Não é outra fonte de conteúdo.
+
+## Contrato de acesso
+
+A separação de repositórios não exige origens web distintas. O frontend usa somente `/api/` na **mesma origem HTTPS**. A futura hospedagem deverá rotear essa área para o BFF; GitHub Pages sozinho não executa a API. Não há CORS aberto, endpoint configurável pelo visitante ou token em localStorage. Não colocar secrets em variáveisVITE.
+
+`GET /api/config` deve responder JSON com `apiVersion:1` e `authEnabled:true`. Sem esse contrato, a tela não monta cadastro/login nem Turnstile, e informa indisponibilidade. HTTP200 de fallbackHTML não é API funcional. Este sinal não é autorização do usuário nem prova de disponibilidade do banco: todas as operações continuam validadas no servidor.
+
+Autenticação reutiliza o fluxo anterior: confirmação de email, login por senha, cookiesHttpOnly/SameSite/Secure emHTTPS, Originexato, limites e validação de dados. A confirmação usa `/lembretes/?confirmar-email#token=...`, limpa o fragmento do histórico imediatamente e exige clique. Preferências e ativação por dispositivo permanecem desligadas por padrão. Conta não comprova filiação.
+
+Service worker restrito à área de Lembretes; somente fallback/ícones públicos em cache. API, navegações autenticadas e dados da conta nunca são persistidos no cache. Textos de notificações permanecem genéricos. Nenhuma cópia do calendário privado é incluída no bundle.
+
+## Desenvolvimento e build
+
+1. `npm --prefix account ci --include=dev --ignore-scripts`.
+2. `npm --prefix account run check` (tipos, testes, build com hash das fontes).
+3. `node tools/build.mjs`, `node tools/check-account.mjs` e verificações do site. O gerador recusa frontend desatualizado.
+4. Para staging, usar worktree doSHA exato e `PREVIEW_BASE_URL=https://rosacruzaurea.github.io/rosacruzaurea-staging node tools/build.mjs`. Publicar só `site/`. O teste `check-account` rejeita bundles antigos sobrando em `site/lembretes/assets/`; revisar e retirar somente os arquivos gerados que foram substituídos, nunca apagar outros assets por conveniência.
+
+Os contratos públicos de`account/shared/` são a projeção versionada dos schemas do BFF. Nesta migração, igualdade conferida porhash; mudanças futuras de contrato exigem revisão nos dois repositórios e testes, não cópia de dados operacionais.
+
+Desenvolvimento combinado: BFF local na porta8787 com`APP_ORIGIN=http://localhost:5173`; Vite emlocalhost5173 encaminha `/api` para o Worker. É uma configuração de teste local, não um modo permitido na Internet. A integraçãoHTTP do BFF também pode rodar isoladamente comAPP_ORIGIN8787, como naCI.
+
+## Liberação pendente
+
+O BFF continua deliberadamente bloqueado em produção. A CLI consultada nesta etapa não tem autenticação Cloudflare configurada. Antes de coletar dados reais: escolher/provisionar conta, PostgreSQL/Hyperdrive semcache, email/Turnstile/VAPID, homologação isolada, recuperação/exclusão de conta, governança de dados e revisão técnica humana. Nenhum fornecedor foi contratado nem envio real realizado.
+
+A agenda editorial do BFF ainda exige conciliação; não confundir a programação pública de palestras (retorno02/02/2027, terças20hBrasília) com ativação da fila de lembretes. A opção “Palestras e outros eventos” usa a preferência existente `events` e a política `other`; não cria uma nova inscrição nem ativa registros do calendário. As palestras públicas ainda precisam de cadastro/curadoria no calendário do BFF. Avisos ao público serão opcionais, mas não estão sendo enviados. O email serve atualmente para cadastro/confirmar acesso, não há boletim de lembretes por email implementado.
+
+GitHubPages não aplica`_headers`. Na hospedagem futura, configurar e verificar CSP efetiva da conta (CloudflareTurnstile) e headers no-store das APIs, sem relaxar a CSP das páginas institucionais. A tela HTML já tem política própria; isso não certifica os headers do provedor final.
+
+## Verificação e limites
+
+Frontend:33 testes unitários/interação, tipos/build e HTMLintegrado. BFF:testes de autenticação/validação e Worker, maisCI de integração identificada noPR. Auditorias de lockfiles sem avisos conhecidos após atualização. Não é auditoria independente.
+
+Chrome/CDP indisponível na nova rodada: testesDOM não comprovam layout, dispositivo real, instalaçãoPWA ou entrega física deemail/push. A ausência de backend no staging é uma indisponibilidade explícita, não um cadastro simulado.

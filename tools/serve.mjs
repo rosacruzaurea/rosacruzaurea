@@ -1,16 +1,18 @@
+import {accountCsp} from './account-page.mjs';
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 const root=fs.realpathSync(path.join(path.dirname(fileURLToPath(import.meta.url)),'../site'));
 const port=Number(process.env.PORT || 4173);
-const types={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.mjs':'text/javascript; charset=utf-8','.json':'application/json; charset=utf-8','.png':'image/png','.jpg':'image/jpeg','.jpeg':'image/jpeg','.webp':'image/webp','.txt':'text/plain; charset=utf-8','.woff2':'font/woff2'};
-const csp="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'";
+const types={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.mjs':'text/javascript; charset=utf-8','.json':'application/json; charset=utf-8','.webmanifest':'application/manifest+json; charset=utf-8','.svg':'image/svg+xml','.png':'image/png','.jpg':'image/jpeg','.jpeg':'image/jpeg','.webp':'image/webp','.txt':'text/plain; charset=utf-8','.woff2':'font/woff2'};
+const csp="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; frame-src https://www.youtube-nocookie.com; base-uri 'none'; form-action 'none'; frame-ancestors 'none'";
 const server=http.createServer((req,res)=>{
  try {
   res.setHeader('Content-Security-Policy',csp);res.setHeader('X-Content-Type-Options','nosniff');res.setHeader('X-Robots-Tag','noindex, nofollow');res.setHeader('Referrer-Policy','strict-origin-when-cross-origin');
   if(!['GET','HEAD'].includes(req.method)){res.writeHead(405,{'Allow':'GET, HEAD'});res.end();return;}
   const parsed=new URL(req.url,'http://127.0.0.1');const decoded=decodeURIComponent(parsed.pathname);
+  if(decoded.startsWith('/lembretes/')){res.setHeader('Content-Security-Policy',accountCsp);res.setHeader('Referrer-Policy','no-referrer');}
   let filename=path.resolve(root,'.'+decoded);
   if(filename!==root&&!filename.startsWith(root+path.sep)){res.writeHead(403);res.end('Forbidden');return;}
   if(fs.existsSync(filename)&&fs.statSync(filename).isDirectory()){
@@ -26,4 +28,4 @@ const server=http.createServer((req,res)=>{
   fs.createReadStream(actual).pipe(res);
  }catch{res.writeHead(400);res.end('Bad request');}
 });
-server.listen(port,'127.0.0.1',()=>console.log(`Preview: http://127.0.0.1:${port} (loopback only)`));
+server.listen(port,'127.0.0.1',()=>console.log(`Preview: http://127.0.0.1:${server.address().port} (loopback only)`));

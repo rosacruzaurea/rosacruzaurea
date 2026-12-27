@@ -1,33 +1,38 @@
 # Estado atual
 
-27/12/2026. Repositório `rosacruzaurea/rosacruzaurea`; PR #8 mergeado. Nova etapa de separação frontend/BFF em branch própria.
+27/12/2026. Fonte pública `rosacruzaurea/rosacruzaurea`. PR #8 integrado; separação frontend/BFF em revisão no PR #9, sem merge dessa etapa.
 
-## Biblioteca de 2026
+## Biblioteca publicada
 
-63 publicações longas com páginas próprias, players oficiais, descrições, temas padronizados e **63 transcrições revisadas para privacidade**. Foram lidas integralmente as 62 fontes novas; somente projeções saneadas entraram no repositório. Piloto preservado. Identificadores do público omitidos, perguntas mantidas. Revisão editorial pendente do Presidium; não houve cotejo integral com áudio.
+63 publicações longas de 2026 com páginas próprias, players oficiais, descrições, temas em minúsculas e transcrições revisadas para privacidade. As 62 fontes novas foram lidas integralmente e saneadas antes do primeiro commit; piloto preservado. Identificadores de espectadores omitidos, perguntas mantidas. Revisão editorial pendente do Presidium; não houve cotejo integral com áudio.
 
-36 novas fichas têm participantes identificados total ou parcialmente; as demais não recebem nomes inferidos. Seis datas de realização continuam desconhecidas. Republicações mantêm páginas próprias e referências cruzadas; publicação em2026 não significa realização em2026. [Escopo e proveniência](BIBLIOTECA-2026.md).
+Há republicações de gravações anteriores e seis datas de realização desconhecidas. Data de publicação não foi apresentada como data da palestra quando desconhecida. [Inventário/proveniência](BIBLIOTECA-2026.md).
 
-17 textos e catálogo separado de270serviços/58coleções preservados. Não há exportaçãoSRT/VTT nem botão de download. HTML e busca são públicos e copiáveis. Menus de Palestras ao vivo levam à agenda; antiga página intermediária removida. Ingresso mantém o cadastro externo oficial.
+17 textos, 270 serviços e 58 coleções preservados. Sem exportação SRT/VTT ou botão de download; HTML e índice público permanecem copiáveis. Palestras ao vivo leva à agenda; antiga página intermediária removida. Ingresso mantém o formulário externo oficial.
 
-## Validação atual
+PR #8 mergeado em `7a94b652bb18d76d4f3f995d12a24b56b5846f44`, mesma árvore do candidato `a891a4e`. Biblioteca publicada e conferida nos novos endereços. Artefatos da etapa de renomeação: principal `d23dd5c`, staging `84769ff`; 138 arquivos HTTP/hash verificados.
 
-244páginas,9154referências locais,116URLsnositemap e18grupos de testes da biblioteca passaram. 63VideoObjects e links do índiceLLM conferidos. Índice público:3.70MB; preparação local~0.73s e maior consulta da amostra~74ms, sem alegação de desempenho em celular real.
+## Repositórios e interface
 
-Correções encontradas pela expansão: âncoras duplicadas quando dois trechos começam no mesmo segundo; teste que confundia a palavra “download” no texto com atributoHTML. Tempos/textos mantidos; regressões verificadas.
+- Frontend: https://github.com/rosacruzaurea/rosacruzaurea . PR #9 reúne preparação dos caminhos e migração da conta para `account/`.
+- Staging: https://rosacruzaurea.github.io/rosacruzaurea-staging/ . Apenas artefato, não uma segunda fonte de conteúdo.
+- Prévia principal: https://rosacruzaurea.github.io/rosacruzaurea/ . Biblioteca integrada; nova conta é revisada primeiro no staging.
+- BFF privado: `rosacruzaurea-bff`, PR #5 baseado no incremento ainda aberto do PR #2. Sem merge/deploy do backend.
 
-Navegação da versão anterior foi testada em390/1365px, com e semJavaScript. Nova rodada de navegador pendente: Chrome/CDP intermitente, sem alteração de sandbox ou autenticação. Resultados anteriores não certificam a versão atual. Reprodução externa não foi revalidada por automação.
+A agenda agora possui chamada para `/lembretes/`. O frontend usa apenas `/api/` na mesma origem HTTPS, com contrato de configuração e recusa explícita de cadastro quando indisponível. GitHub Pages não executa essa API. Separação, testes e limites em [FRONTEND-BFF](FRONTEND-BFF.md).
 
-## Publicação e autorização
+## Verificação desta etapa
 
-Pedido de conclusão autoriza merge/publicação após transcrições e testes, seguido da reorganização dos repositórios. PR#8 mergeado em `7a94b652bb18d76d4f3f995d12a24b56b5846f44`, árvore igual ao candidato `a891a4e`. Pages `4b695a5`, run52060506701 aprovado;73verificaçõesHTTP/hash/404 e10interaçõesDOM passaram. Não houve nova revisão visual por indisponibilidadeCDP.
+33 testes da interface, tipos, bundle, execução DOM do bundle real e respostas HTTP do servidor local passaram. Gerador verifica hash das fontes do bundle. 245 páginas, 9161 referências locais, 116 URLs no sitemap, 18 grupos de testes da biblioteca e 63 VideoObjects/links LLM validados. Conta excluída do sitemap. Bibliotecas de terceiros distribuídas com seus avisos de licença.
 
-Prévia atual: https://rosacruzaurea.github.io/rosacruzaurea/ ; Pages em `preview-pages:/`, semCNAME. Staging separado `rosacruzaurea-staging` criado, publicação em preparação; BFF renomeado para `rosacruzaurea-bff` e mantido privado. A prévia mantém noindex; domínio institucional/DNS não alterados.
+Chrome/CDP indisponível nesta rodada: testes DOM não comprovam layout, reprodução real, instalação PWA ou recebimento em dispositivo. Resultados visuais antigos não certificam o novo candidato. Auditoria de dependências sem avisos conhecidos no momento da consulta, não uma certificação independente.
 
-## Próximos passos
+## Pendências e condição de retomada
 
-1. Encerrar verificação do candidato, atualizar PR#8, mergear e publicar no escopo autorizado.
-2. Renomear fonte para `rosacruzaurea`; preparar `rosacruzaurea-staging` com artefato próprio/noindex, sem mudarDNS.
-3. Separar frontend e `rosacruzaurea-bff`, preservando revisão e gates de autenticação; integrar Lembretes somente com backend homologado. Não publicar coleta fictícia ou remover controles para viabilizá-la.
+1. Revisão editorial do acervo pelo Presidium.
+2. Conferir a publicação do candidato do PR #9 no staging e registrar o artefato/deploy no PR.
+3. Revisar PRs frontend/BFF e a dependência do PR #2. Não confundir teste local/CI com homologação externa.
+4. Escolher/provisionar ambiente autenticado Cloudflare, banco/Hyperdrive, email e Turnstile/VAPID; conciliar calendário e cumprir os critérios de segurança/governança do BFF antes de coletar dados reais. Produção permanece bloqueada.
+5. Somente após homologação e autorização específica, preparar corte do domínio institucional. Nenhum DNS/CNAME ou produção WordPress foi alterado; prévias continuam noindex.
 
-[Estado anterior integral, histórico](historico/ESTADO-2026-12-27-antes-transcricoes.md). O histórico não revoga a autorização posterior nem representa a cobertura atual.
+[Estado anterior integral](historico/ESTADO-2026-12-27-antes-lembretes.md), preservado como histórico, não como instrução para repetir merge/renomes.

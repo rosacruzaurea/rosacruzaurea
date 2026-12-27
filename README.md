@@ -1,3 +1,7 @@
+## Lembretes e conta
+
+O frontend está em `account/`; leia [contrato e comandos atuais](docs/FRONTEND-BFF.md). O cadastro real permanece indisponível até a homologação do BFF.
+
 ## Organização dos repositórios (27/12/2026)
 
 - Fonte pública/frontend: [rosacruzaurea](https://github.com/rosacruzaurea/rosacruzaurea).
