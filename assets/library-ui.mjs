@@ -1,11 +1,12 @@
+import {canonicalTag} from './library-taxonomy.mjs';
 import {prepare,search} from './library-search.mjs';
 const form=document.querySelector('#library-search');
 if(form){
  const status=document.querySelector('#library-status'),grid=document.querySelector('#library-results'),more=document.querySelector('#library-more'),empty=document.querySelector('#library-empty');
  const cards=new Map([...grid.children].map(el=>[el.dataset.libraryRecord,el]));
- const keys=['q','scope','format','tag','speaker','dateType','from','to','sort','coverage'];
+ const keys=['q','scope','format','category','tag','speaker','dateType','from','to','sort','coverage'];
  let records=[],limit=12,current=[],timer;
- function readURL(){const p=new URLSearchParams(location.search);for(const k of keys){const el=form.elements[k];el.value=p.get(k)||el.querySelector?.('option')?.value||'';if(el.tagName==='SELECT'&&el.selectedIndex<0)el.selectedIndex=0;}}
+ function readURL(){const p=new URLSearchParams(location.search);for(const k of keys){const el=form.elements[k];el.value=(k==='tag'&&p.has(k)?canonicalTag(p.get(k)):p.get(k))||el.querySelector?.('option')?.value||'';if(el.tagName==='SELECT'&&el.selectedIndex<0)el.selectedIndex=0;}}
  function filters(){return Object.fromEntries(keys.map(k=>[k,form.elements[k].value]));}
  function saveURL(f){const p=new URLSearchParams();for(const k of keys)if(f[k]&&f[k]!==form.elements[k].querySelector?.('option')?.value)p.set(k,f[k]);history.replaceState(null,'',location.pathname+(p.size?'?'+p:'')+location.hash);}
  function show(){
