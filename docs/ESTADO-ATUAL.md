@@ -10,7 +10,7 @@ Há republicações de gravações anteriores e seis datas de realização desco
 
 17 textos, 270 serviços e 58 coleções preservados. Sem exportação SRT/VTT ou botão de download; HTML e índice público permanecem copiáveis. Palestras ao vivo leva à agenda; antiga página intermediária removida. Ingresso mantém o formulário externo oficial.
 
-PR #8 mergeado em `7a94b652bb18d76d4f3f995d12a24b56b5846f44`, mesma árvore do candidato `a891a4e`. Biblioteca publicada e conferida nos novos endereços. Artefatos da etapa de renomeação: principal `d23dd5c`, staging `84769ff`; 138 arquivos HTTP/hash verificados.
+PR #8 mergeado em `7a94b652bb18d76d4f3f995d12a24b56b5846f44`, mesma árvore do candidato `a891a4e`. Biblioteca publicada e conferida nos novos endereços. Artefatos da etapa de renomeação: principal `d23dd5c`, staging inicial `84769ff`; 138 arquivos HTTP/hash verificados. Lembretes posteriormente publicado no staging em `c0d2269`, a partir do código `cc92b29`, Pages 52063584566 aprovado e 83 arquivos HTTP/hash conferidos; API ausente (404), conforme comportamento de indisponibilidade testado.
 
 ## Repositórios e interface
 
@@ -30,7 +30,7 @@ Chrome/CDP indisponível nesta rodada: testes DOM não comprovam layout, reprodu
 ## Pendências e condição de retomada
 
 1. Revisão editorial do acervo pelo Presidium.
-2. Conferir a publicação do candidato do PR #9 no staging e registrar o artefato/deploy no PR.
+2. Candidato do PR #9 publicado e conferido no staging; aguarda revisão humana. Conta real ainda não disponível.
 3. Revisar PRs frontend/BFF e a dependência do PR #2. Não confundir teste local/CI com homologação externa.
 4. Escolher/provisionar ambiente autenticado Cloudflare, banco/Hyperdrive, email e Turnstile/VAPID; conciliar calendário e cumprir os critérios de segurança/governança do BFF antes de coletar dados reais. Produção permanece bloqueada.
 5. Somente após homologação e autorização específica, preparar corte do domínio institucional. Nenhum DNS/CNAME ou produção WordPress foi alterado; prévias continuam noindex.
