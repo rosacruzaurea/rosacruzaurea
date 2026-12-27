@@ -6,7 +6,7 @@ import path from 'node:path';
 const root=path.resolve(path.dirname(new URL(import.meta.url).pathname),'..'),dir=process.env.EVIDENCE_DIR||path.join(root,'docs/previews/biblioteca-piloto'),site=path.join(root,'site'),live=process.argv.includes('--live');
 fs.mkdirSync(dir,{recursive:true});
 const server=!!process.env.SERVER;
-const base=server?'http://127.0.0.1:4197/':live?'https://rosacruzaurea.github.io/static-site/':'https://static-site.test/static-site/';
+const base=server?'http://127.0.0.1:4197/':live?'https://rosacruzaurea.github.io/rosacruzaurea/':'https://static-site.test/static-site/';
 let http;
 if(server){http=spawn(process.execPath,[path.join(root,'tools/serve.mjs')],{env:{...process.env,PORT:'4197'},stdio:['ignore','pipe','pipe']});await new Promise((resolve,reject)=>{http.stdout.once('data',resolve);http.once('error',reject);http.once('exit',code=>reject(Error('Server exited '+code)));});}
 const b=await chromium.connectOverCDP(process.env.CDP_URL||'http://127.0.0.1:18800');const report=[];

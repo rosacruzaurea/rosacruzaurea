@@ -1,3 +1,11 @@
+## Organização dos repositórios (27/12/2026)
+
+- Fonte pública/frontend: [rosacruzaurea](https://github.com/rosacruzaurea/rosacruzaurea).
+- Staging: [rosacruzaurea-staging](https://github.com/rosacruzaurea/rosacruzaurea-staging), somente artefatos gerados/noindex.
+- API e serviços: `rosacruzaurea/rosacruzaurea-bff`, privado. Separação de funcionalidades em preparação, não backend de produção.
+- Build de staging: `PREVIEW_BASE_URL=https://rosacruzaurea.github.io/rosacruzaurea-staging node tools/build.mjs`, em worktree do commit exato; publicar somente `site/`.
+- Nenhuma mudança de DNS oficial nesta preparação. [Estado vigente](docs/ESTADO-ATUAL.md).
+
 # Rosacruz Áurea · site estático
 
 [Estado atual: PR #8, biblioteca de 2026 em revisão](docs/ESTADO-ATUAL.md).

@@ -1,7 +1,8 @@
+import {previewBase} from './publication.mjs';
 import fs from 'node:fs';
 import {videos,recordsFor} from './library-page.mjs';
 export function writeDiscovery(site,output,release=false){
- const base=release?'https://rosacruzaurea.org.br':'https://rosacruzaurea.github.io/static-site';
+ const base=release?'https://rosacruzaurea.org.br':previewBase;
  const clean=s=>String(s).replace(/[\[\]\r\n]/g,' ').replace(/\s+/g,' ').trim();
  const sorted=[...videos].sort((a,b)=>b.publishedAt.localeCompare(a.publishedAt));
  const lines=['# Rosacruz Áurea: Biblioteca de Palestras','',

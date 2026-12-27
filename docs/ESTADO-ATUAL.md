@@ -1,6 +1,6 @@
 # Estado atual
 
-27/12/2026. Repositório `rosacruzaurea/static-site`, PR #8.
+27/12/2026. Repositório `rosacruzaurea/rosacruzaurea`; PR #8 mergeado. Nova etapa de separação frontend/BFF em branch própria.
 
 ## Biblioteca de 2026
 
@@ -20,9 +20,9 @@ Navegação da versão anterior foi testada em390/1365px, com e semJavaScript. N
 
 ## Publicação e autorização
 
-Pedido de conclusão autoriza merge/publicação após transcrições e testes, seguido da reorganização dos repositórios. PR#8 ainda aberto nesta anotação; commit/publicação deste incremento serão registrados após confirmação remota.
+Pedido de conclusão autoriza merge/publicação após transcrições e testes, seguido da reorganização dos repositórios. PR#8 mergeado em `7a94b652bb18d76d4f3f995d12a24b56b5846f44`, árvore igual ao candidato `a891a4e`. Pages `4b695a5`, run52060506701 aprovado;73verificaçõesHTTP/hash/404 e10interaçõesDOM passaram. Não houve nova revisão visual por indisponibilidadeCDP.
 
-Prévia atual: https://rosacruzaurea.github.io/static-site/ ; Pages em `preview-pages:/`, semCNAME. Artefato anterior `cedc7bb`, fonte `67eaefe`, run52054723392. A prévia mantém noindex; domínio institucional/DNS não alterados.
+Prévia atual: https://rosacruzaurea.github.io/rosacruzaurea/ ; Pages em `preview-pages:/`, semCNAME. Staging separado `rosacruzaurea-staging` criado, publicação em preparação; BFF renomeado para `rosacruzaurea-bff` e mantido privado. A prévia mantém noindex; domínio institucional/DNS não alterados.
 
 ## Próximos passos
 

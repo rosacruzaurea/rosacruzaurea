@@ -1,7 +1,8 @@
+import {previewBase} from './publication.mjs';
 import {chromium} from '/usr/lib/node_modules/openclaw/node_modules/playwright-core/index.mjs';
 import fs from 'node:fs';import path from 'node:path';import assert from 'node:assert/strict';
 const root=path.resolve(path.dirname(new URL(import.meta.url).pathname),'..'),dir=process.env.EVIDENCE_DIR?path.resolve(process.env.EVIDENCE_DIR):path.join(root,'docs/previews/embeds'),site=path.join(root,'site'),live=process.argv.includes('--live');
-const base='https://rosacruzaurea.github.io/static-site/',pilot='biblioteca-de-palestras/pioneirismo-espiritual-meudbcvjk-k/';
+const base=(previewBase+'/'),pilot='biblioteca-de-palestras/pioneirismo-espiritual-meudbcvjk-k/';
 fs.mkdirSync(dir,{recursive:true});
 const browser=await chromium.connectOverCDP('http://127.0.0.1:18800'),results=[];
 const record=(name,info)=>{results.push({name,...info});console.log('PASS',name,JSON.stringify(info))};
@@ -9,7 +10,7 @@ try{
  for(const width of [390,1365]){
   const c=await browser.newContext({viewport:{width,height:900}}),p=await c.newPage(),errors=[];p.on('pageerror',e=>errors.push(e.message));p.setDefaultTimeout(15000);
   try{
-   await c.route('**/*',async route=>{const u=new URL(route.request().url());if(u.origin==='https://www.youtube-nocookie.com')return route.fulfill({contentType:'text/html',body:'<!doctype html><body style="background:#18201f;color:white;font:20px sans-serif">Player de teste (interface)</body>'});if(live)return route.continue();assert(u.href.startsWith(base),u.href);let rel=u.pathname.slice('/static-site/'.length);if(!rel||rel.endsWith('/'))rel+='index.html';await route.fulfill({path:path.join(site,rel),contentType:rel.endsWith('.mjs')?'text/javascript':undefined});});
+   await c.route('**/*',async route=>{const u=new URL(route.request().url());if(u.origin==='https://www.youtube-nocookie.com')return route.fulfill({contentType:'text/html',body:'<!doctype html><body style="background:#18201f;color:white;font:20px sans-serif">Player de teste (interface)</body>'});if(live)return route.continue();assert(u.href.startsWith(base),u.href);let rel=u.pathname.slice(new URL(previewBase+'/').pathname.length);if(!rel||rel.endsWith('/'))rel+='index.html';await route.fulfill({path:path.join(site,rel),contentType:rel.endsWith('.mjs')?'text/javascript':undefined});});
    await p.goto(base+'biblioteca-de-palestras/',{waitUntil:'networkidle'});
    await p.locator('[name=q]').fill('bússola');await p.getByRole('button',{name:'Buscar',exact:true}).click();const hit=p.locator('.lib-hits a').first();const destination=await hit.getAttribute('href');console.log('SEARCH',width,destination);await hit.click();console.log('NAVIGATED',p.url());await p.waitForURL(/fala-/);
    const seconds=new URL(p.url()).searchParams.get('t');const f=p.locator('#player iframe');
@@ -27,7 +28,7 @@ try{
  }
  const c=await browser.newContext({viewport:{width:390,height:900},javaScriptEnabled:false}),p=await c.newPage();
  try{
-  await c.route('**/*',async route=>{const u=new URL(route.request().url());if(u.origin==='https://www.youtube-nocookie.com')return route.fulfill({contentType:'text/html',body:'Player fixture'});if(live)return route.continue();assert(u.href.startsWith(base));let rel=u.pathname.slice('/static-site/'.length);if(!rel||rel.endsWith('/'))rel+='index.html';return route.fulfill({path:path.join(site,rel),contentType:rel.endsWith('.mjs')?'text/javascript':undefined});});
+  await c.route('**/*',async route=>{const u=new URL(route.request().url());if(u.origin==='https://www.youtube-nocookie.com')return route.fulfill({contentType:'text/html',body:'Player fixture'});if(live)return route.continue();assert(u.href.startsWith(base));let rel=u.pathname.slice(new URL(previewBase+'/').pathname.length);if(!rel||rel.endsWith('/'))rel+='index.html';return route.fulfill({path:path.join(site,rel),contentType:rel.endsWith('.mjs')?'text/javascript':undefined});});
   await p.goto(base+pilot,{waitUntil:'networkidle'});assert.equal(await p.locator('iframe').count(),1);await p.locator('#transcricao summary').click();assert.equal(await p.locator('#transcricao li').count(),664);assert.equal(await p.locator('[data-youtube-fallback]').count(),1);record('no-JS pilot',{width:390,player:true,segments:664});
   await p.goto(base+'biblioteca-de-servicos-e-conferencias/',{waitUntil:'networkidle'});assert.equal(await p.locator('.service-record').count(),270);assert(await p.getByText('Sem JavaScript, os links abrem as gravações no YouTube.').isVisible());record('no-JS catalog fallback',{width:390,records:270});
  }catch(e){console.log('FAIL URL',p.url());await p.screenshot({path:path.join(dir,'failed-ui.png')}).catch(()=>{});throw e;}finally{await c.close();}

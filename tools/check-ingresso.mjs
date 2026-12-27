@@ -1,3 +1,4 @@
+import {previewBase} from './publication.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
@@ -14,8 +15,8 @@ function walk(dir){for(const item of fs.readdirSync(dir,{withFileTypes:true})){
  for(const nav of navs){const links=[...nav.matchAll(/<a\b([^>]*)>Ingresso<\/a>/g)];assert.equal(links.length,1,name);assert(links[0][1].includes('href="'+data.signupUrl+'"'),name);}
  for(const nav of navs){
   const links=[...nav.matchAll(/<a\b([^>]*)>(?:Palestras ao vivo|PALESTRAS AO VIVO)<\/a>/g)];assert.equal(links.length,1,name+': live menu');
-  const href=/href="([^"]+)"/.exec(links[0][1])[1];const target=new URL(href,'https://rosacruzaurea.github.io/static-site/'+path.relative(path.join(root,'site'),name));
-  assert.equal(target.pathname,'/static-site/palestras-ao-vivo/',name+': live destination');
+  const href=/href="([^"]+)"/.exec(links[0][1])[1];const target=new URL(href,(previewBase+'/')+path.relative(path.join(root,'site'),name));
+  assert.equal(target.pathname,new URL(previewBase+'/').pathname+'palestras-ao-vivo/',name+': live destination');
  }
  assert(!html.includes('@signup'),name);assert(!html.includes('cta-redirect.rdstation.com'),name);
  checked++;
