@@ -12,6 +12,24 @@ assert.deepEqual(fs.readdirSync(path.join(root,'site/lembretes/assets')).sort(),
 assert.ok(html.indexOf('Content-Security-Policy')<html.indexOf('<script'));
 assert.match(html,/name="robots" content="noindex,nofollow"/);
 const dom=new JSDOM(html,{url:'https://rosacruzaurea.github.io/rosacruzaurea-staging/lembretes/?confirmar-email#token=synthetic-only',runScripts:'outside-only'});
+const baseline=new JSDOM(fs.readFileSync(path.join(root,'site/palestras-ao-vivo/index.html'),'utf8'));
+for(const selector of ['#site-header','.elementor-location-footer'])assert.equal(dom.window.document.querySelector(selector)?.outerHTML,baseline.window.document.querySelector(selector)?.outerHTML,selector+' must use the shared layout');
+baseline.window.close();
+assert.equal(dom.window.document.querySelectorAll('main').length,1);
+assert.ok(dom.window.document.querySelector('main #root.rc-account'));
+assert.ok(dom.window.document.querySelector('a.skip-link[href="#main"]'));
+assert.equal(dom.window.document.querySelectorAll('.elementor-location-footer').length,1);
+dom.window.matchMedia=()=>({addEventListener(){},matches:false});
+dom.window.eval(fs.readFileSync(path.join(root,'site/assets/app.js'),'utf8'));
+const toggle=dom.window.document.querySelector('[data-menu-toggle]');
+toggle.click();assert.equal(toggle.getAttribute('aria-expanded'),'true');
+dom.window.document.dispatchEvent(new dom.window.KeyboardEvent('keydown',{key:'Escape',bubbles:true}));
+assert.equal(toggle.getAttribute('aria-expanded'),'false');assert.equal(dom.window.document.activeElement,toggle);
+toggle.click();dom.window.document.querySelector('#site-navigation a').addEventListener('click',event=>event.preventDefault());dom.window.document.querySelector('#site-navigation a').dispatchEvent(new dom.window.MouseEvent('click',{bubbles:true,cancelable:true}));assert.equal(toggle.getAttribute('aria-expanded'),'false');
+const cssName=fs.readdirSync(path.join(root,'account/dist/assets')).find(name=>name.endsWith('.css'));
+const style=dom.window.document.createElement('style');style.textContent=fs.readFileSync(path.join(root,'account/dist/assets',cssName),'utf8');dom.window.document.head.append(style);
+function scoped(rules){for(const rule of rules){if(rule.selectorText)for(const selector of rule.selectorText.split(','))assert.ok(selector.trim().startsWith('.rc-account'),selector);if(rule.cssRules)scoped(rule.cssRules);}}
+scoped(style.sheet.cssRules);style.remove();
 const calls=[];
 dom.window.fetch=async (url,options)=>{calls.push({url,options});return new Response('Not Found',{status:404});};
 dom.window.AbortController=AbortController;dom.window.AbortSignal=AbortSignal;
@@ -27,7 +45,7 @@ try {
  assert.equal(dom.window.location.hash,'');
  assert.ok(calls.length>0&&calls.every(call=>call.url==='/api/config'&&call.options.cache==='no-store'&&call.options.credentials==='same-origin'));
  assert.ok(!JSON.stringify(calls).includes('synthetic-only'));
- assert.equal(dom.window.document.querySelector('a').href,'https://rosacruzaurea.github.io/rosacruzaurea-staging/palestras-ao-vivo/');
+ assert.equal(dom.window.document.querySelector('#root a').href,'https://rosacruzaurea.github.io/rosacruzaurea-staging/palestras-ao-vivo/');
  assert.equal(dom.window.document.querySelectorAll('script[src*="challenges.cloudflare.com"]').length,0);
 } finally {dom.window.close();}
 const server=spawn(process.execPath,['tools/serve.mjs'],{cwd:root,env:{...process.env,PORT:'0'},stdio:['ignore','pipe','pipe']});

@@ -12,6 +12,10 @@ Há republicações de gravações anteriores e seis datas de realização desco
 
 PR #8 mergeado em `7a94b652bb18d76d4f3f995d12a24b56b5846f44`, mesma árvore do candidato `a891a4e`. Biblioteca publicada e conferida nos novos endereços. Artefatos da etapa de renomeação: principal `d23dd5c`, staging inicial `84769ff`; 138 arquivos HTTP/hash verificados. Lembretes posteriormente publicado no staging em `c0d2269`, a partir do código `cc92b29`, Pages 52063584566 aprovado e 83 arquivos HTTP/hash conferidos; API ausente (404), conforme comportamento de indisponibilidade testado.
 
+## Ajuste de estrutura: Lembretes
+
+Lembretes agora usa os mesmos fragmentos e assets de menu/rodapé da agenda, fora da raiz React. Um único `main`, CSS restrito à conta e ausência de rodapé/marca duplicados. Estrutura presente sem JavaScript e preservada nos estados de erro da API, login e confirmação. 33 testes da conta, regressões do bundle/DOM/HTTP, 245 páginas e testes da biblioteca passaram. Nova revisão visual continua indisponível por falta de navegador/CDP; não foi alterada a sandbox. Candidato desta revisão será publicado no staging do PR #9, sem merge.
+
 ## Repositórios e interface
 
 - Frontend: https://github.com/rosacruzaurea/rosacruzaurea . PR #9 reúne preparação dos caminhos e migração da conta para `account/`.

@@ -99,7 +99,7 @@ function categoryLabel(key) { return {'autoconhecimento':'Autoconhecimento','con
 }
 for(const v of videos)page(v.path,v.title,v.summary,'',false,{custom:videoPage(v,relative),styles:['library.css'],modules:['lecture.mjs'],video:v});
 writeIndex(data,output);
-writeAccount(root,output,metadata('/lembretes/','Lembretes','Acesso à conta e preferências de notificações de palestras e outras atividades.',data,'/lembretes/',false));
+writeAccount(root,output,metadata('/lembretes/','Lembretes','Acesso à conta e preferências de notificações de palestras e outras atividades.',data,'/lembretes/',false),custom=>render('/lembretes/',{data,e,relative,known:routes,custom}));
 routeFiles.push({path:'/lembretes/',title:'Lembretes',file:'lembretes/index.html'});
 // Direct-URL collection: intentionally absent from shared navigation and landing pages.
 {

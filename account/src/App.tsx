@@ -88,17 +88,10 @@ export function Account() {
   }
 
   return (
-    <main className="layout">
-      <section className="introduction" aria-label="Rosacruz Áurea">
-        <a className="brand" href="../">
-          <span className="monogram" aria-hidden="true">RA</span><span>ROSACRUZ<br /><strong>ÁUREA</strong></span>
-        </a>
-        <div className="intro-copy"><p className="eyebrow">UM ESPAÇO DE ENCONTRO</p><h1>Seu caminho.<br /><em>Em conexão.</em></h1><p>Um lugar para acompanhar a vida da comunidade e continuar sua busca.</p></div>
-        <a className="back-link" href="../">← Voltar ao site</a>
-      </section>
+    <div className="account-page">
+      <div className="account-intro"><h1>Lembretes</h1><p>Escolha receber notificações das palestras e de outras atividades.</p></div>
       <section className="access" aria-labelledby="form-title">
         <div className="card">
-          <p className="eyebrow">APLICATIVO ROSACRUZ ÁUREA</p>
           {checking ? <><h2 id="form-title">Um instante</h2><p role="status">Verificando sua sessão…</p></> : pendingEmail ? <>
             <h2 id="form-title" ref={title} tabIndex={-1}>Confira seu email</h2>
             <p role="status">Se o endereço precisar de confirmação, você receberá um link válido por uma hora. Confira também a pasta de spam.</p>
@@ -134,9 +127,8 @@ export function Account() {
           </>}
           <p className="pilot-note">Versão de desenvolvimento. Use apenas dados fictícios.</p>
         </div>
-        <footer>ROSACRUZ ÁUREA <span>•</span> UM CAMINHO INTERIOR</footer>
       </section>
-    </main>
+    </div>
   );
 }
 

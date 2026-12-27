@@ -42,3 +42,9 @@ GitHubPages não aplica`_headers`. Na hospedagem futura, configurar e verificar 
 Frontend:33 testes unitários/interação, tipos/build e HTMLintegrado. BFF:testes de autenticação/validação e Worker, maisCI de integração identificada noPR. Auditorias de lockfiles sem avisos conhecidos após atualização. Não é auditoria independente.
 
 Chrome/CDP indisponível na nova rodada: testesDOM não comprovam layout, dispositivo real, instalaçãoPWA ou entrega física deemail/push. A ausência de backend no staging é uma indisponibilidade explícita, não um cadastro simulado.
+
+## Estrutura visual de Lembretes
+
+A página reutiliza `render()` e os mesmos fragmentos, CSS e JavaScript de menu/rodapé das páginas institucionais. A raiz React fica dentro de um único `main`, sem marca/rodapé alternativos ou layout de aplicação em tela inteira. O shell existe no HTML, inclusive sem JavaScript e quando a API está indisponível. Os estilos da conta estão limitados a `.rc-account`; não podem modificar o cabeçalho/rodapé.
+
+Regressões: `node tools/check-account.mjs` compara os fragmentos com a agenda, confere menu/Escape, CSS isolado e falha fechada; `node tools/check-account-shell.mjs` verifica login/confirmação com API sintética. São provas DOM/HTTP, não revisão visual nem homologação do backend.

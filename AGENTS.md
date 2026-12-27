@@ -7,6 +7,7 @@ Páginas institucionais em HTML/CSS/JS puros. A interface de conta em `account/`
 
 - Ler `docs/PROJETO.md` e `docs/VERIFICACAO.md` antes de alterar. SOP canônico do workspace permanece aplicável.
 - Comandos: `node tools/build.mjs`, `node tools/check.mjs`, `node tools/serve.mjs`. O conteúdo institucional não exige npm; com a conta, executar antes `npm --prefix account ci --include=dev --ignore-scripts` e `npm --prefix account run check`. O gerador verifica o hash do frontend compilado.
+- Conta/Lembretes usa o mesmo `render()` de cabeçalho/rodapé institucional, fora da raiz React. CSS da conta fica limitado a `.rc-account`; testar shell em falha de API, login e confirmação.
 - Não editar os HTML gerados manualmente; alterar conteúdo/template e regenerar. CSS/JS em `site/assets/` são fontes.
 - Não remover conteúdo editorial por conveniência. Manter URLs locais consistentes, texto sem execução, navegação progressiva e acessibilidade.
 - Nunca colocar chave, cadastro, conteúdo restrito, `.env`, log privado ou dump no repositório. Dados neste projeto são conteúdo público.

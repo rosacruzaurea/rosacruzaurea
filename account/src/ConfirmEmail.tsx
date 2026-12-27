@@ -23,9 +23,8 @@ export function ConfirmEmail({initialToken}:{initialToken?:string}={}) {
     } finally { inFlight.current = false; }
   }
 
-  return <main className="confirmation-page">
+  return <div className="confirmation-page">
     <section className="card" aria-labelledby="confirm-title">
-      <p className="eyebrow">ROSACRUZ ÁUREA</p>
       <h1 id="confirm-title">{status === 'done' ? 'Email confirmado' : 'Confirme seu email'}</h1>
       {status === 'done' ? <p role="status">Seu email foi confirmado. Agora entre com sua senha.</p> : token ? <>
         <p>Confirme para concluir esta etapa do cadastro. O link vale por uma hora.</p>
@@ -34,5 +33,5 @@ export function ConfirmEmail({initialToken}:{initialToken?:string}={}) {
       </> : <p role="alert">Abra o link completo recebido no email ou solicite uma nova confirmação na tela de entrada.</p>}
       <p><a className="text-link" href="./">{status === 'done' ? 'Entrar na conta' : 'Voltar para entrar ou reenviar'}</a></p>
     </section>
-  </main>;
+  </div>;
 }
