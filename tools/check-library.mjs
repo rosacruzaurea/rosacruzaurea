@@ -1,3 +1,4 @@
+import {cleanVideoDescription} from './video-description.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {prepare,search,parseQuery} from '../site/assets/library-search.mjs';
@@ -23,5 +24,15 @@ test('no transcript export or download control',()=>{
  const dir=new URL('../site/assets/transcripts/',import.meta.url);
  assert(!fs.existsSync(dir)||fs.readdirSync(dir).length===0,'no legacy transcript export in deploy output');
  assert(html.includes('Ler transcrição revisada'));
+});
+test('remove only repeated institutional description footer',()=>{
+ const footer='\nMais informações: \nSite: https://www.rosacruzaurea.org.br\nFacebook: / rosacruzaurea\nInstagram: @rosacruzaurea\nSolarium (juvenil): / solarium.rca';
+ assert.equal(cleanVideoDescription('Texto sobre a palestra.'+footer),'Texto sobre a palestra.');
+ assert.equal(cleanVideoDescription('Texto sobre a palestra.'+footer.replaceAll('\n','\r\n')),'Texto sobre a palestra.');
+ for(const text of ['Mais informações:\nA palestra discute o autoconhecimento.','Uma referência: https://www.rosacruzaurea.org.br','Texto integral sem rodapé.'])assert.equal(cleanVideoDescription(text),text);
+ assert.throws(()=>verifyVideo({...v,description:v.description+footer}));
+ for(const record of records.filter(r=>r.format==='video'))assert(!/Mais informações:|contosdoroseiral|solarium\.rca/.test(record.description));
+ assert.equal(search(records,{q:'contosdoroseiral',format:'video'}).results.length,0);
+ assert.equal(search(records,{q:'pioneirismo',format:'video'}).results[0].record.id,v.id);
 });
 console.log(checks,'library test groups passed');

@@ -25,3 +25,7 @@ Sem configuração de CI específica do PR; verificações locais não equivalem
 183 páginas, 7099 referências locais, 54 URLs de sitemap sem órfãs; 13 grupos de testes de busca/schema; 3 cenários Chrome locais e 3 públicos (celular/desktop com JS e celular sem JS). 664 trechos legíveis e nenhum controle de download. Três arquivos públicos conferidos por HTTP/hash e antigo VTT com HTTP404. Fonte textual e índice de busca inalterados. [HTTP](previews/biblioteca-sem-download/http-public.json), [navegação](previews/biblioteca-sem-download/browser-public.json).
 
 A validação ampla do piloto inicial e as verificações de VTT anteriores são históricas; não reintroduzir exportações por causa desses registros. A solicitação atual retira botão, gerador e arquivo de download. Leitura e busca continuam públicas; não se promete impedir cópia/salvamento, apagar caches ou reescrever o histórico Git.
+
+## Revisão de 27/12/2026: descrições sem rodapé repetitivo
+
+A descrição temática é preservada; o bloco final “Mais informações” com canais institucionais é removido da fonte pública, página e índice. Teste de regressão impede sua reintrodução em futuras importações. Transcrição, tags, datas, ausência de download e links gerais do site preservados. Publicação desta revisão em verificação.

@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import {cleanVideoDescription} from './video-description.mjs';
 const data=JSON.parse(fs.readFileSync(new URL('../content/library-videos.json',import.meta.url),'utf8'));
 export const videos=data.videos;
 export const escape=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -10,6 +11,7 @@ export function verifyVideo(v){
  if(!/^assets\/[a-z0-9-]+\.(jpg|png|webp)$/.test(v.thumbnail))throw Error('Local thumbnail required');
  for(const date of [v.lectureDate,v.publishedAt])if(date!==null&&(!/^\d{4}-\d{2}-\d{2}/.test(date)||!Number.isFinite(Date.parse(date))))throw Error('Invalid date');
  for(const list of [v.speakers,v.tags,v.sourceTags])if(!Array.isArray(list)||list.some(x=>typeof x!=='string'||x.length>160))throw Error('Invalid taxonomy');
+ if(cleanVideoDescription(v.description)!==v.description)throw Error('Remove repeated institutional footer from video description before publication');
  const t=v.transcript;
  if(!['pending-source','reviewed'].includes(t.status))throw Error('Transcript must be pending or reviewed');
  if(t.status==='pending-source'&&t.segments.length)throw Error('Unreviewed text cannot enter public build');
@@ -27,7 +29,7 @@ const plain=s=>String(s).replace(/<[^>]+>/g,' ').replace(/&nbsp;/g,' ').replace(
 export function recordsFor(site){
  const records=site.articles.map(a=>({id:a.path,path:a.path,format:'text',title:a.title,description:a.excerpt,body:plain(a.body),tags:[...new Set([...a.tags,...a.categories])],speakers:[],lectureDate:null,publishedAt:a.publishedAt||null,image:a.image,transcriptStatus:'not-applicable',segments:[],source:a.url}));
  for(const v of videos)records.push({id:v.id,path:v.path,format:'video',title:v.title,description:v.description,body:v.article?.body||'',tags:v.tags,speakers:v.speakers,lectureDate:v.lectureDate,publishedAt:v.publishedAt,image:v.thumbnail,transcriptStatus:v.transcript.status,segments:v.transcript.segments,source:v.source});
- for(const ev of site.events){if(videos.some(v=>ev.recording.includes(v.id)))continue;records.push({id:ev.recording,path:null,format:'video',title:ev.title,description:ev.body,body:'',tags:[],speakers:[],lectureDate:ev.day,publishedAt:null,image:null,transcriptStatus:'not-imported',segments:[],source:ev.recording})}
+ for(const ev of site.events){if(videos.some(v=>ev.recording.includes(v.id)))continue;records.push({id:ev.recording,path:null,format:'video',title:ev.title,description:cleanVideoDescription(ev.body),body:'',tags:[],speakers:[],lectureDate:ev.day,publishedAt:null,image:null,transcriptStatus:'not-imported',segments:[],source:ev.recording})}
  return records.sort((a,b)=>(b.lectureDate||b.publishedAt||'').localeCompare(a.lectureDate||a.publishedAt||''));
 }
 export function shell(title,lead,body){return `<main class="site-main clr" id="main" role="main"><header class="page-header"><div class="container clr page-header-inner"><h1 class="page-header-title clr">${escape(title)}</h1></div></header><div class="container lib-page"><p class="lib-lead">${escape(lead)}</p>${body}</div></main>`}

@@ -5,7 +5,7 @@
 ## Conteúdo e procedência
 
 - Última palestra realizada identificada na aba de transmissões do canal oficial: [Pioneirismo espiritual: um novo dia para a humanidade](https://www.youtube.com/watch?v=MEUDBcVjK-k), realizada em **15/12/2026**, conforme a página pública. Não confundida com uploads mais novos de outros formatos.
-- Título, descrição e capa da fonte oficial. Data de publicação e duração exata não confirmadas: campos nulos, sem inferências. Tags originais não disponíveis na consulta; três temas editoriais propostos, identificados como tal.
+- Título, descrição temática e capa da fonte oficial; o rodapé institucional repetido da descrição é omitido. Data de publicação e duração exata não confirmadas: campos nulos, sem inferências. Tags originais não disponíveis na consulta; três temas editoriais propostos, identificados como tal.
 - Carlos César é identificado no texto como participante da apresentação. A grafia do nome do palestrante principal precisa de confirmação; não inferida por rosto ou voz. O campo público informa essa limitação.
 - 673 segmentos recuperados do painel público “Mostrar transcrição”, sem autenticação alternativa ou download de áudio/vídeo. Não é um SRT exportado pelo Studio. Os inícios têm precisão de um segundo; fins são derivados do próximo início, não tempos exatos verificados com o áudio.
 - 664 segmentos de fala publicados. Marcações não verbais isoladas removidas. O texto automático pode conter erros, inclusive em termos doutrinários: **revisão editorial pendente**. Não se apresentou esta revisão de privacidade como cotejo integral com o áudio.
@@ -73,3 +73,11 @@ Removidos o link, o gerador de exportação e o arquivo público `assets/transcr
 Conteúdo público legível/indexável pode ser copiado ou salvo pelo navegador; retirar o download dedicado não constitui controle contra cópia. O texto desidentificado permanece no HTML, no índice e no GitHub, conforme o modelo público aprovado. Sem reescrita de histórico Git, promessa de remoção de caches ou bloqueio artificial de seleção/impressão.
 
 Retirada verificada na prévia: aplicação `ebe91e1`, artefato `70c13c9`, Pages51581943032. Antigo VTT HTTP404; 13 grupos de testes e 3 cenários Chrome locais + 3 públicos passaram. 664 trechos legíveis, sem botão de download; texto e índice inalterados.
+
+## Descrições: apenas o conteúdo da palestra (27/12/2026)
+
+Não publicar o bloco final “Mais informações” com site, redes sociais e canais institucionais. `tools/video-description.mjs` identifica esse rodapé pela combinação do cabeçalho, site oficial e linhas de redes sociais. O texto temático e links relevantes fora desse bloco são preservados. O build recusa novas descrições de vídeos enriquecidos que ainda contenham esse rodapé; aplicar a limpeza antes da publicação/importação. A regra também é aplicada à descrição de gravações legadas no índice.
+
+Página e busca usam a descrição limpa. Não remover o conteúdo falado da transcrição nem links gerais do menu/rodapé do site. Não alterar YouTube, títulos, tags ou datas por esta regra.
+
+Verificação desta revisão: 14 grupos de testes da biblioteca, estrutura/menu em 183 páginas e 3 cenários Chrome locais (celular/desktop com JavaScript e celular sem JavaScript). Comparação antes/depois confirmou alteração apenas na descrição: os demais campos da fonte e do índice, os 664 trechos e o HTML fora da seção descritiva permaneceram iguais. [Evidência](previews/biblioteca-descricoes/preservation.json).
