@@ -1,5 +1,9 @@
 # Biblioteca de Serviços e Conferências
 
+## Atualização de 27/12/2026: reprodução nesta página
+
+Os 270 registros em 58 coleções foram preservados. Com JavaScript, a seleção abre o player oficial do YouTube na própria página; apenas uma gravação é carregada por vez no player compartilhado. Sem JavaScript, os links externos permanecem utilizáveis. Acesso continua por URL direta, sem entrada no menu. As descrições históricas de abertura exclusivamente externa abaixo foram superadas apenas quanto à reprodução. [Detalhes e limites](VIDEOS-INCORPORADOS.md).
+
 ## Atualização de 23/12/2026
 
 Conferência Especial de Dezembro de 2026: abertura, três serviços e encerramento, na ordem de 18 a 20/12, horários de Brasília. Cinco links e títulos conferidos com o canal oficial via oEmbed, sem inventar durações ou verificar a reprodução integral. Os 265 registros anteriores foram preservados. Total: 270 registros em 58 coleções. Acesso por URL direta, sem inclusão no menu.

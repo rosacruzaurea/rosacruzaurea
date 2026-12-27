@@ -1,3 +1,4 @@
+import {validYouTubeFrames} from './youtube.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
@@ -11,7 +12,7 @@ for(const route of routes){
  assert((html.match(/<h1(?:\s|>)/g)||[]).length===1,route.path+': exactly one h1');
  assert(html.includes('<html lang="pt-BR">'),route.path+': language');
  assert(html.includes('name="robots" content="noindex,nofollow"'),route.path+': review-only indexing');
- assert(!/<(?:iframe|object|embed)\b/i.test(html),route.path+': no automatic embeds');
+ assert(!/<(?:object|embed)\b/i.test(html) && validYouTubeFrames(html),route.path+': only approved YouTube frames');
  const inert=html.replace(/<script type="application\/ld\+json">([^<]*)<\/script>/g,(_,json)=>{JSON.parse(json);return "";});
  assert(!/\son\w+\s*=|javascript:|<script(?![^>]*src=)/i.test(inert),route.path+': no inline executable content');
  const ids=[...html.matchAll(/\sid="([^"]+)"/g)].map(m=>m[1]);

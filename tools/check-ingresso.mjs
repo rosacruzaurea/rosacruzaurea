@@ -12,7 +12,13 @@ function walk(dir){for(const item of fs.readdirSync(dir,{withFileTypes:true})){
  const navs=[...html.matchAll(/<nav\b[^>]*>[\s\S]*?<\/nav>/g)].map(m=>m[0]).filter(n=>/aria-label="(?:Menu|Navegação principal)"/.test(n));
  assert(navs.length,name);
  for(const nav of navs){const links=[...nav.matchAll(/<a\b([^>]*)>Ingresso<\/a>/g)];assert.equal(links.length,1,name);assert(links[0][1].includes('href="'+data.signupUrl+'"'),name);}
+ for(const nav of navs){
+  const links=[...nav.matchAll(/<a\b([^>]*)>(?:Palestras ao vivo|PALESTRAS AO VIVO)<\/a>/g)];assert.equal(links.length,1,name+': live menu');
+  const href=/href="([^"]+)"/.exec(links[0][1])[1];const target=new URL(href,'https://rosacruzaurea.github.io/static-site/'+path.relative(path.join(root,'site'),name));
+  assert.equal(target.pathname,'/static-site/palestras-ao-vivo/',name+': live destination');
+ }
  assert(!html.includes('@signup'),name);assert(!html.includes('cta-redirect.rdstation.com'),name);
  checked++;
 }}
-walk(path.join(root,'site'));assert(checked>150);console.log('Ingresso: menus e destino oficial conferidos em '+checked+' páginas. Sem endpoint de coleta local.');
+assert(!fs.existsSync(path.join(root,'site/autoconhecimento-e-espiritualidade/index.html')),'retired intermediate page absent');
+walk(path.join(root,'site'));assert(checked>150);console.log('Ingresso e Palestras ao vivo: menus e destinos conferidos em '+checked+' páginas. Sem endpoint de coleta local.');

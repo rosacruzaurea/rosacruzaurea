@@ -6,15 +6,17 @@
 
 [PR #6](https://github.com/rosacruzaurea/static-site/pull/6) integrado em `04cb795c0bcfcd71bfa651c573dc7e5ed94d4f54`, com árvore idêntica ao candidato aprovado. Main e produção institucional não foram alteradas pelo piloto.
 
-## PR #8: piloto textual publicado para revisão
+## PR #8: biblioteca e reprodução incorporada em revisão
 
 [PR #8](https://github.com/rosacruzaurea/static-site/pull/8), branch `docs/biblioteca-integrada-plano-20261224`, permanece draft, sem merge autorizado. A autorização posterior ao plano v3 liberou a implementação de **uma palestra**, não o canal inteiro.
 
 [Escopo, procedência, privacidade, testes e pendências](BIBLIOTECA-PILOTO.md). A Biblioteca reúne 17 textos e duas gravações; a última, de 15/12/2026, tem página própria e 664 trechos desidentificados. Busca textual, filtros, transcrição HTML sem download e links temporais. Agenda: retorno em 02/02/2027, terças às 20h de Brasília.
 
-Pendente: reprodução incorporada, que requer cópia de mídia enviada ou biblioteca conectada autorizada devido à trilha musical; revisão editorial do Presidium; confirmação da grafia do palestrante principal. O vídeo atual abre no YouTube, não dentro do site. Nenhuma legenda original do YouTube foi alterada.
+Players incorporados implementados no candidato atual, com tempos da transcrição e links alternativos. Revisão editorial do Presidium, grafia do palestrante principal e metadados de publicação permanecem pendentes. Nenhuma legenda original do YouTube foi alterada. [Reprodução, menus e testes](VIDEOS-INCORPORADOS.md).
 
-## Publicação da prévia
+“Palestras ao vivo” foi corrigido nos menus desktop/celular. A página intermediária `/autoconhecimento-e-espiritualidade/` foi removida do gerador e do artefato; “Ingresso” mantém o destino externo oficial. Nenhuma outra rota foi removida.
+
+## Prévia anterior e atualização em andamento
 
 URL: https://rosacruzaurea.github.io/static-site/ . Origem preservada: `preview-pages:/`, sem domínio próprio. Aplicação `bfe7e8129bbb210e8744951e4cbfa91ca9e3bf0d`; artefato `639b63f62abac7da48f385672a0d77bd88e9d637`, com 312 arquivos públicos e `.nojekyll`. [Pages52034859710](https://github.com/rosacruzaurea/static-site/actions/runs/52034859710) concluído com sucesso. A revisão atual retira o rodapé institucional repetitivo da descrição da palestra e do índice, preservando a transcrição. O arquivo VTT antigo continua retornando HTTP404. Commits posteriores de documentação não alteram o artefato.
 
@@ -29,3 +31,7 @@ A validação ampla do piloto inicial e as verificações de VTT anteriores são
 ## Revisão de 27/12/2026: descrições sem rodapé repetitivo
 
 A descrição temática é preservada; o bloco final “Mais informações” com canais institucionais é removido da fonte pública, página e índice. Teste de regressão impede sua reintrodução em futuras importações. Transcrição, tags, datas, ausência de download e links gerais do site preservados. Publicação verificada no Pages52034859710: 14 grupos de testes de biblioteca, estrutura/menu em 183 páginas e 3 cenários Chrome locais + 3 públicos (celular/desktop com JavaScript e celular sem JavaScript). Três arquivos públicos idênticos ao candidato por HTTP/hash; VTT antigo HTTP404. Comparação de fonte, índice e HTML confirmou que somente a descrição mudou. [Preservação](previews/biblioteca-descricoes/preservation.json), [HTTP](previews/biblioteca-descricoes/http-public.json), [navegação pública](previews/biblioteca-descricoes/browser-public.json). Sem novas rotas ou alteração de destinos de navegação.
+
+## Candidato de 27/12: incorporação e menus
+
+182 páginas geradas. Cobertura de 282 IDs de vídeo, 32 players estáticos em 26 páginas e 279 links de seleção, incluindo 270 registros em 58 coleções de serviços. Fontes JSON preservadas. 14 jornadas de interface locais passaram; reprodução real limitada pelo desafio de login do YouTube em dois exemplos. Publicação em andamento; não confundir a prévia anterior acima com este candidato.

@@ -1,0 +1,41 @@
+{
+  "pages": 182,
+  "localReferences": 7093,
+  "articles": 17,
+  "locations": 24,
+  "failures": []
+}
+{ creditedArticles: 17, sections: 193 }
+{
+  pages: 182,
+  sitemap: 54,
+  distinctTitles: 177,
+  orphans: [],
+  release: false
+}
+PASS one enriched lecture, existing 17 texts and two recordings preserved
+PASS title case/accent normalization
+PASS spoken phrase and timestamps
+PASS body, not only excerpt
+PASS speaker search and filter
+PASS format/tag/review coverage
+PASS realization dates distinct from publication
+PASS sort/reset/empty/query limits
+PASS unsafe search is data, no regex execution
+PASS phrases across segment boundary (synthetic)
+PASS unreviewed text and unsafe source rejected
+PASS all artifacts originate from sanitized source
+PASS no transcript export or download control
+PASS remove only repeated institutional description footer
+14 library test groups passed
+{
+  "pagesWithVideos": 26,
+  "staticFrames": 32,
+  "selectableLinks": 279,
+  "distinctVideoIds": 282,
+  "serviceEntries": 270,
+  "collections": 58,
+  "sourceData": "unchanged",
+  "negativeCases": "passed"
+}
+Ingresso e Palestras ao vivo: menus e destinos conferidos em 182 páginas. Sem endpoint de coleta local.

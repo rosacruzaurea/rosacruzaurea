@@ -1,3 +1,4 @@
+import {validYouTubeFrames} from './youtube.mjs';
 // SEO and privacy invariants for preview and optional separate release output.
 import fs from 'node:fs';
 import {fileURLToPath} from 'node:url';
@@ -97,7 +98,9 @@ for(const {path,file} of routes){
  if(path!==canonical)legacy.set(path,heads);
  else sections.set(path,heads);
  if(path==='/sobre/'||path.startsWith('/conferencias/'))assert(heads.length>0,path);
- assert(!/(?:@@|@assets|secret[_-]token|api\.soundcloud|soundcloud\.com[^"]+\/s-|wp-admin|<iframe|\ssrc="(?:[a-z]+:|\/\/))/i.test(html),path);
+ assert(validYouTubeFrames(html),path+': approved frames only');
+ const withoutFrames=html.replace(/<iframe\b[^>]*>[\s\S]*?<\/iframe>/g,'');
+ assert(!/(?:@@|@assets|secret[_-]token|api\.soundcloud|soundcloud\.com[^"]+\/s-|wp-admin|\ssrc="(?:[a-z]+:|\/\/))/i.test(withoutFrames),path);
  for(const [,href] of html.matchAll(/<a [^>]*href="([^"]+)"/g)){
   if(!href.startsWith('#')&&!href.includes(':') && !href.startsWith('//')){
    const target=new URL(href,base+path);

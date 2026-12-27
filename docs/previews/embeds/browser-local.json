@@ -1,0 +1,71 @@
+[
+  {
+    "name": "transcript/search/seek/back",
+    "width": 390,
+    "segments": 664,
+    "mode": "interface with player fixture"
+  },
+  {
+    "name": "library selection/close",
+    "width": 390
+  },
+  {
+    "name": "services selection/switch/filter/reset",
+    "width": 390,
+    "records": 270
+  },
+  {
+    "name": "article start timestamp",
+    "width": 390,
+    "start": 107
+  },
+  {
+    "name": "home inline players",
+    "width": 390,
+    "players": 3
+  },
+  {
+    "name": "live menu destination",
+    "width": 390
+  },
+  {
+    "name": "transcript/search/seek/back",
+    "width": 1365,
+    "segments": 664,
+    "mode": "interface with player fixture"
+  },
+  {
+    "name": "library selection/close",
+    "width": 1365
+  },
+  {
+    "name": "services selection/switch/filter/reset",
+    "width": 1365,
+    "records": 270
+  },
+  {
+    "name": "article start timestamp",
+    "width": 1365,
+    "start": 107
+  },
+  {
+    "name": "home inline players",
+    "width": 1365,
+    "players": 3
+  },
+  {
+    "name": "live menu destination",
+    "width": 1365
+  },
+  {
+    "name": "no-JS pilot",
+    "width": 390,
+    "player": true,
+    "segments": 664
+  },
+  {
+    "name": "no-JS catalog fallback",
+    "width": 390,
+    "records": 270
+  }
+]
