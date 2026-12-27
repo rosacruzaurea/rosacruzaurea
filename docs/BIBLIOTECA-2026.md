@@ -46,7 +46,7 @@ Sitemap inclui as páginas. `site/llms.txt` oferece índice de navegação com e
 
 As62fontes faltantes foram obtidas no painel público moderno doYouTube em27/12/2026, sem credenciais, download de áudio/vídeo ou contorno de proteção. O endpoint antigo havia retornadoHTTP400; isso não significava ausência de legendas. Consulta sequencial e limitada, sem tentativas de contornar401/403/429.
 
-Leitura integral e revisão contextual de nomes/nicknames, referências pessoais nas respostas e dados sensíveis, conservando perguntas. Brutos e listas de identificadores fora doGit; comparações dehash/cobertura/identificadores e igualdade das projeções com fonte/índice/HTML. Os62novos textos entram já saneados. O piloto não foi reescrito.
+Leitura integral e revisão contextual de nomes/nicknames, referências pessoais nas respostas e dados sensíveis, conservando perguntas. Brutos e listas de identificadores fora doGit; comparações dehash/cobertura/identificadores e igualdade das projeções com fonte/índice/HTML. Os62novos textos entram já saneados. O piloto foi preservado, exceto pela posterior correção delimitada da grafia institucional, descrita em [TRANSCRICOES-NOME](TRANSCRICOES-NOME.md), sem alterar tempos ou demais conteúdos.
 
 Inícios fornecidos peloYouTube, precisão de um segundo; fins derivados do próximo início; último fim estimado até8s e limitado à duração. Não equivalem a uma exportaçãoSRToriginal nem a alinhamento conferido integralmente comáudio. Dois trechos no mesmo segundo recebem âncoras distintas sem alterar os tempos. Detalhes de revisão são exibidos por página.
 
@@ -55,3 +55,5 @@ Persistem possíveis erros da legenda automática. Confirmação editorial, graf
 ## Verificação
 
 Comandos atuais: `node tools/build.mjs`; `node tools/check.mjs`; `node tools/check-seo.mjs`; `node tools/check-ingresso.mjs`; `node tools/check-library.mjs`; `node tools/check-library-2026.mjs`; `node tools/check-youtube.mjs`. Navegação: `tools/browser-library-2026-check.mjs` (player de teste, não comprova reprodução externa), seguido de teste público após publicação da prévia. Não confundir validação estrutural, testes de interface e reprodução real no YouTube.
+
+Padronização nominal posterior: ver [grafia institucional e exceções](TRANSCRICOES-NOME.md). Conferir também `node tools/check-transcript-projections.mjs` depois de gerar o acervo.

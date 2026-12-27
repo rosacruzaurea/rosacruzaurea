@@ -2,6 +2,10 @@
 
 27/12/2026. Fonte pública `rosacruzaurea/rosacruzaurea`. PR #8 integrado; separação frontend/BFF em revisão no PR #9, sem merge dessa etapa.
 
+## Nome do app e grafia nas transcrições
+
+Nome de instalação unificado como Rosacruz Áurea em name/short_name do manifesto e metadados Apple/application-name, sem mudar identidade ou escopo. Revisão nominal das 63 transcrições: 268 ocorrências corrigidas em 55 vídeos; 272 segmentos afetados, com todos os tempos, demais campos e marcadores de privacidade preservados. Três frases ambíguas permanecem para cotejo de áudio, não substituídas por inferência. [Escopo e pendências](TRANSCRICOES-NOME.md). Esta etapa não é aprovação editorial integral nem teste de instalação física.
+
 ## Rodapé e ícone institucional
 
 Crédito de desenvolvimento removido; copyright institucional 2027 nos dois modelos de rodapé. Iniciativas mantém seis links da descrição oficial, com Contos do Roseiral e Solarium. Facebook, Instagram, Twitter/X e TikTok foram retirados apenas dessa lista, pois já estão nos ícones sociais, que permanecem inalterados. Licenças de terceiros e datas editoriais preservadas. Ícones PWA/favicon/Apple Touch/notificações usam derivados da logo já existente no site, sem mudar identidade/escopo da instalação. 46 testes da conta, tipos/build e auditoria de dependências sem avisos conhecidos; verificações do site/rodapés e PNGs registradas no PR. Rodapés de Lembretes e serviços conferidos visualmente em desktop e mobile emulado após a retirada das duplicações; instalação real do PWA ainda não testada. [Fontes e verificação](RODAPE-ICONE.md).
