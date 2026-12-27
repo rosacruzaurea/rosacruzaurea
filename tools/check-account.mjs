@@ -64,7 +64,7 @@ try {
  const page=await fetch(base+'/lembretes/');assert.equal(page.status,200);assert.match(page.headers.get('content-security-policy'),/script-src 'self' https:\/\/challenges.cloudflare.com/);assert.equal(page.headers.get('referrer-policy'),'no-referrer');
  const manifest=await fetch(base+'/lembretes/manifest.webmanifest');assert.equal(manifest.status,200);assert.match(manifest.headers.get('content-type'),/application\/manifest\+json/);const manifestData=await manifest.json();assert.equal(manifestData.scope,'./');assert.equal(manifestData.display,'standalone');for(const icon of manifestData.icons)assert.equal((await fetch(new URL(icon.src,base+'/lembretes/'))).status,200);
  const offline=await fetch(base+'/lembretes/offline.html');assert.equal(offline.status,200);assert.match(await offline.text(),/Você está sem conexão/);
- assert.equal((await fetch(base+'/lembretes/icon.svg')).status,200);
+ assert.equal((await fetch(base+'/lembretes/icons/rc-logo-192.png')).status,200);
  const missing=await fetch(base+'/api/config');assert.equal(missing.status,404);
  const agenda=await fetch(base+'/palestras-ao-vivo/');assert.equal(agenda.status,200);assert.ok(!(agenda.headers.get('content-security-policy')||'').includes('challenges.cloudflare.com'));assert.match(await agenda.text(),/href="\.\.\/lembretes\/"/);
  assert.equal((await fetch(base+'/lembretes/',{method:'POST',body:'synthetic-only'})).status,405);

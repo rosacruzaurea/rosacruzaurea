@@ -2,6 +2,10 @@
 
 27/12/2026. Fonte pública `rosacruzaurea/rosacruzaurea`. PR #8 integrado; separação frontend/BFF em revisão no PR #9, sem merge dessa etapa.
 
+## Rodapé e ícone institucional
+
+Crédito de desenvolvimento removido; copyright institucional 2027 nos dois modelos de rodapé. Iniciativas inclui os dez links da descrição oficial, com Contos do Roseiral e Solarium. Licenças de terceiros e datas editoriais preservadas. Ícones PWA/favicon/Apple Touch/notificações usam derivados da logo já existente no site, sem mudar identidade/escopo da instalação. 46 testes da conta, tipos/build e auditoria de dependências sem avisos conhecidos; verificações do site/rodapés e PNGs registradas no PR. Instalação real e nova revisão visual ainda não testadas por falta de navegador/dispositivo. [Fontes e verificação](RODAPE-ICONE.md).
+
 ## Biblioteca publicada
 
 63 publicações longas de 2026 com páginas próprias, players oficiais, descrições, temas em minúsculas e transcrições revisadas para privacidade. As 62 fontes novas foram lidas integralmente e saneadas antes do primeiro commit; piloto preservado. Identificadores de espectadores omitidos, perguntas mantidas. Revisão editorial pendente do Presidium; não houve cotejo integral com áudio.

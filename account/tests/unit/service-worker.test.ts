@@ -31,7 +31,7 @@ it('precaches only the public fallback and static public assets', async () => {
   let done: Promise<unknown> | undefined;
   listeners.get('install')!({ waitUntil: (promise: Promise<unknown>) => { done = promise; } });
   await done;
-  expect(addAll).toHaveBeenCalledWith(['/lembretes/offline.html', '/lembretes/offline.css', '/lembretes/icon.svg']);
+  expect(addAll).toHaveBeenCalledWith(['/lembretes/offline.html', '/lembretes/offline.css', '/lembretes/icons/rc-logo-192.png']);
 });
 it('shows only generic text even with hostile/private push content', async () => {
   const listeners = new Map<string, (event: unknown) => void>();
@@ -76,4 +76,11 @@ it('notification click carries only a validated opaque reminder ID, never an ext
   listeners.get('notificationclick')!({ notification: { close() {}, data: { eventId: id, url: 'https://evil.test' } }, waitUntil: (p: Promise<unknown>) => { done = p; } });
   await done;
   expect(openWindow).toHaveBeenCalledWith(`https://pwa.example.test/lembretes/?reminder=${id}`);
+});
+
+it('cleans only the previous public cache for this scope',async()=>{
+ const listeners=new Map<string,(event:unknown)=>void>(),remove=vi.fn().mockResolvedValue(true),claim=vi.fn();
+ runInNewContext(readFileSync('public/sw.js','utf8'),{URL,self:{registration:{scope:'https://pwa.example.test/lembretes/'},addEventListener:(name:string,fn:(event:unknown)=>void)=>listeners.set(name,fn),clients:{claim}},caches:{keys:async()=>['rosacruz-public-v2-/lembretes/','rosacruz-public-v2-/other/','rosacruz-public-v3-/lembretes/','unrelated'],delete:remove}});
+ let done:Promise<unknown>|undefined;listeners.get('activate')!({waitUntil:(p:Promise<unknown>)=>{done=p;}});await done;
+ expect(remove.mock.calls).toEqual([['rosacruz-public-v2-/lembretes/']]);expect(claim).toHaveBeenCalledTimes(1);
 });

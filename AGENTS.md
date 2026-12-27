@@ -16,3 +16,5 @@ Páginas institucionais em HTML/CSS/JS puros. A interface de conta em `account/`
 - Não adicionar workflow, fazer merge ou publicar sem autorização específica de André. Ler instruções e automações reais do repositório remoto antes de enviar.
 - Resultado de teste local não é homologação, deploy nem confirmação de funcionamento das integrações externas.
 - O gerador não apaga arquivos. Ao retirar rotas, revisar arquivos antigos e obter a autorização aplicável à remoção.
+
+- Rodapés e ícones: ler `docs/RODAPE-ICONE.md`; testar os dois modelos de footer e destinos dos aliases. Licenças de terceiros não acompanham o ano institucional. Ícones derivam da fonte oficial preservada; não redesenhar a marca.
