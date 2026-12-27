@@ -81,3 +81,5 @@ Não publicar o bloco final “Mais informações” com site, redes sociais e c
 Página e busca usam a descrição limpa. Não remover o conteúdo falado da transcrição nem links gerais do menu/rodapé do site. Não alterar YouTube, títulos, tags ou datas por esta regra.
 
 Verificação desta revisão: 14 grupos de testes da biblioteca, estrutura/menu em 183 páginas e 3 cenários Chrome locais (celular/desktop com JavaScript e celular sem JavaScript). Comparação antes/depois confirmou alteração apenas na descrição: os demais campos da fonte e do índice, os 664 trechos e o HTML fora da seção descritiva permaneceram iguais. [Evidência](previews/biblioteca-descricoes/preservation.json).
+
+Prévia desta revisão verificada: aplicação `bfe7e81`, artefato `639b63f`, [Pages52034859710](https://github.com/rosacruzaurea/static-site/actions/runs/52034859710). Os mesmos 3 cenários Chrome passaram na URL pública; HTML/índice/biblioteca conferidos por HTTP/hash e VTT antigo ainda HTTP404. O estado vigente está em [ESTADO-ATUAL](ESTADO-ATUAL.md).
