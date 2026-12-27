@@ -4,7 +4,7 @@
 
 ## Rodapé e ícone institucional
 
-Crédito de desenvolvimento removido; copyright institucional 2027 nos dois modelos de rodapé. Iniciativas mantém seis links da descrição oficial, com Contos do Roseiral e Solarium. Facebook, Instagram, Twitter/X e TikTok foram retirados apenas dessa lista, pois já estão nos ícones sociais, que permanecem inalterados. Licenças de terceiros e datas editoriais preservadas. Ícones PWA/favicon/Apple Touch/notificações usam derivados da logo já existente no site, sem mudar identidade/escopo da instalação. 46 testes da conta, tipos/build e auditoria de dependências sem avisos conhecidos; verificações do site/rodapés e PNGs registradas no PR. Instalação real e nova revisão visual ainda não testadas por falta de navegador/dispositivo. [Fontes e verificação](RODAPE-ICONE.md).
+Crédito de desenvolvimento removido; copyright institucional 2027 nos dois modelos de rodapé. Iniciativas mantém seis links da descrição oficial, com Contos do Roseiral e Solarium. Facebook, Instagram, Twitter/X e TikTok foram retirados apenas dessa lista, pois já estão nos ícones sociais, que permanecem inalterados. Licenças de terceiros e datas editoriais preservadas. Ícones PWA/favicon/Apple Touch/notificações usam derivados da logo já existente no site, sem mudar identidade/escopo da instalação. 46 testes da conta, tipos/build e auditoria de dependências sem avisos conhecidos; verificações do site/rodapés e PNGs registradas no PR. Rodapés de Lembretes e serviços conferidos visualmente em desktop e mobile emulado após a retirada das duplicações; instalação real do PWA ainda não testada. [Fontes e verificação](RODAPE-ICONE.md).
 
 ## Biblioteca publicada
 
