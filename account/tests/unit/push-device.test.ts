@@ -10,7 +10,7 @@ afterEach(() => {
 function setup(serverOk: boolean, browserOk: boolean) {
   vi.stubGlobal('isSecureContext', true); vi.stubGlobal('PushManager', function () {}); vi.stubGlobal('Notification', function () {});
   const unsubscribe = browserOk ? vi.fn().mockResolvedValue(true) : vi.fn().mockRejectedValue(new Error('browser offline'));
-  Object.defineProperty(navigator, 'serviceWorker', { configurable: true, value: { getRegistration: async () => ({ pushManager: { getSubscription: async () => ({ endpoint: 'https://fcm.googleapis.com/fcm/send/synthetic', unsubscribe }) } }) } });
+  Object.defineProperty(navigator, 'serviceWorker', { configurable: true, value: { getRegistration: async (url: string) => url.endsWith('/lembretes/') ? undefined : ({ scope: url, pushManager: { getSubscription: async () => ({ endpoint: 'https://fcm.googleapis.com/fcm/send/synthetic', unsubscribe }) } }) } });
   const fetch = serverOk ? vi.fn().mockResolvedValue(Response.json({success:true})) : vi.fn().mockRejectedValue(new Error('offline'));
   vi.stubGlobal('fetch', fetch);
   return { fetch, unsubscribe };
@@ -25,4 +25,27 @@ it('accepts server revocation when the browser unsubscribe fails', async () => {
 });
 it('reports failure when neither route can revoke instead of pretending to disable', async () => {
   setup(false, false); expect(await detachCurrentDevice()).toBe(false);
+});
+
+it('resolves project-root scope from the manifest and preserves legacy subscription lookup', async () => {
+  setup(true, true);
+  const {appRoot, currentSubscription} = await import('../../src/push-device');
+  const manifest = document.createElement('link'); manifest.rel = 'manifest';
+  manifest.href = 'https://example.test/staging/lembretes/manifest.webmanifest'; document.head.append(manifest);
+  const sub = { endpoint: 'https://push.test/synthetic' };
+  const lookup = vi.fn(async (url: string) => ({scope:url,pushManager:{getSubscription: async()=>url.endsWith('/lembretes/')?sub:null}}));
+  Object.defineProperty(navigator,'serviceWorker',{configurable:true,value:{getRegistration:lookup}});
+  try {
+    expect(appRoot().href).toBe('https://example.test/staging/');
+    expect(await currentSubscription()).toBe(sub);
+    expect(lookup.mock.calls.map(call=>call[0])).toEqual(['https://example.test/staging/','https://example.test/staging/lembretes/']);
+  } finally {manifest.remove();}
+});
+
+it('does not touch another application registration on the same origin', async () => {
+  setup(true,true);
+  const {currentSubscription} = await import('../../src/push-device');
+  const getSubscription=vi.fn();
+  Object.defineProperty(navigator,'serviceWorker',{configurable:true,value:{getRegistration:async()=>({scope:'https://other.test/',pushManager:{getSubscription}})}});
+  expect(await currentSubscription()).toBeNull();expect(getSubscription).not.toHaveBeenCalled();
 });

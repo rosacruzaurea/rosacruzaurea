@@ -16,7 +16,7 @@ A separação de repositórios não exige origens web distintas. O frontend usa 
 
 Autenticação reutiliza o fluxo anterior: confirmação de email, login por senha, cookiesHttpOnly/SameSite/Secure emHTTPS, Originexato, limites e validação de dados. A confirmação usa `/lembretes/?confirmar-email#token=...`, limpa o fragmento do histórico imediatamente e exige clique. Preferências e ativação por dispositivo permanecem desligadas por padrão. Conta não comprova filiação.
 
-Service worker restrito à área de Lembretes; somente fallback/ícones públicos em cache. API, navegações autenticadas e dados da conta nunca são persistidos no cache. Textos de notificações permanecem genéricos. Nenhuma cópia do calendário privado é incluída no bundle.
+Service worker ampliado para a raiz da aplicação; somente fallback/ícones públicos em cache. PWA abre Palestras ao vivo; identidade e compatibilidade anteriores preservadas, conforme [PWA](PWA.md). API, navegações autenticadas e dados da conta nunca são persistidos no cache. Textos de notificações permanecem genéricos. Nenhuma cópia do calendário privado é incluída no bundle.
 
 ## Desenvolvimento e build
 

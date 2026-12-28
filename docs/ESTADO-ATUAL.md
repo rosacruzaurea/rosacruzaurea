@@ -1,3 +1,13 @@
+# Incremento em revisão: PWA global e segurança
+
+[PWA](PWA.md) disponível em todas as páginas, com início em Palestras ao vivo; [segurança](SEGURANCA-FRONTEND.md), CSP compatível com Turnstile, fetch sem redirect e prazo limitado, cadastro novo com mínimo15. Sem merge, DNS ou API real.
+
+# PWA de todo o site: candidato de revisão
+
+Manifesto único com abertura em Palestras ao vivo, escopo da raiz da aplicação e worker público sem cache de API/HTML autenticado. Compatibilidade de inscrições anteriores preservada. [Contrato e testes](PWA.md). Alteração em revisão no PR #9/staging; sem merge, domínio, backend ou autenticação real liberados. Testes e resultado de publicação registrados no PR; instalação física ainda precisa de conferência.
+
+## Estado anterior preservado
+
 # Estado atual
 
 27/12/2026. Fonte pública `rosacruzaurea/rosacruzaurea`. PR #8 integrado; separação frontend/BFF em revisão no PR #9, sem merge dessa etapa.

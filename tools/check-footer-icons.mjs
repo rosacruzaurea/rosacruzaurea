@@ -18,7 +18,7 @@ function walk(dir){for(const e of fs.readdirSync(dir,{withFileTypes:true})){cons
  checked++;
 }}}
 walk(site);assert.ok(checked>=244);assert.deepEqual(noFooter.sort(),['lembretes/offline.html']);
-const app=path.join(root,'account/public');const manifest=JSON.parse(fs.readFileSync(path.join(app,'manifest.webmanifest'),'utf8'));assert.equal(manifest.name,'Rosacruz Áurea');assert.equal(manifest.short_name,'Rosacruz Áurea');assert.equal(manifest.id,'./');assert.equal(manifest.scope,'./');assert.equal(manifest.icons.length,2);
+const app=path.join(root,'account/public');const manifest=JSON.parse(fs.readFileSync(path.join(app,'manifest.webmanifest'),'utf8'));assert.equal(manifest.name,'Rosacruz Áurea');assert.equal(manifest.short_name,'Rosacruz Áurea');assert.equal(manifest.id,'./');assert.equal(manifest.scope,'../');assert.equal(manifest.icons.length,2);
 for(const icon of manifest.icons){const p=path.join(app,icon.src),meta=await sharp(p).metadata();assert.equal(meta.width+'x'+meta.height,icon.sizes);assert.equal(meta.format,'png');assert.equal(meta.width,meta.height);assert.ok(fs.readFileSync(p).equals(fs.readFileSync(path.join(site,'lembretes',icon.src))));}
 for(const location of [path.join(root,'account/index.html'),path.join(site,'lembretes/index.html')]){const html=fs.readFileSync(location,'utf8');for(const meta of ['application-name','apple-mobile-web-app-title'])assert.ok(html.includes('name="'+meta+'" content="Rosacruz Áurea"'),location+' '+meta);}
 const apple=await sharp(path.join(app,'icons/rc-logo-180.png')).metadata();assert.equal(apple.width,180);assert.equal(apple.height,180);

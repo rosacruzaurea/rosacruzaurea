@@ -5,7 +5,7 @@ export const credentials = z.object({
   password: z.string().min(12).max(128),
 }).strict();
 
-export const registration = credentials.extend({ name: z.string().trim().min(2).max(100) });
+export const registration = credentials.extend({ password: z.string().min(15).max(128), name: z.string().trim().min(2).max(100) });
 
 export const deleteAccount = z.object({ password: credentials.shape.password, confirm: z.literal(true) }).strict();
 

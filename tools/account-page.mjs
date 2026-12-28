@@ -17,6 +17,6 @@ export function writeAccount(root,output,meta,layout){
  if(!body||!layout)throw Error('Account requires the shared site layout');
  const view=layout(`<main id="main" class="site-main clr" tabindex="-1"><div class="container clr">${body}</div></main>`);
  html=html.replace(/<body>[\s\S]*?<\/body>/,`<body class="${view.body} rc-account-page">${view.markup}</body>`);
- html=html.replace('<script type="module"',`<link rel="stylesheet" href="../assets/${view.css}"><link rel="stylesheet" href="../assets/visual.css"><script src="../assets/app.js" defer></script><script type="module"`);
+ html=html.replace('<script type="module"',`<link rel="stylesheet" href="../assets/${view.css}"><link rel="stylesheet" href="../assets/visual.css"><script src="../assets/app.js" defer></script><script src="../assets/pwa.js" defer></script><script type="module"`);
  fs.writeFileSync(path.join(dest,'index.html'),html);
 }

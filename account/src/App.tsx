@@ -124,8 +124,8 @@ export function Account({availability='ready'}:{availability?:'ready'|'checking'
               <fieldset disabled={busy}>
                 {mode === 'register' && <label>Nome<input name="name" type="text" autoComplete={enabled?'name':'off'} minLength={2} maxLength={100} required /></label>}
                 <label>Email<input name="email" type="email" autoComplete={enabled?'email':'off'} placeholder={!enabled?'pessoa@example.test':undefined} maxLength={254} required /></label>
-                {mode !== 'resend' && <label>Senha<input name="password" type="password" autoComplete={!enabled?'off':mode === 'register' ? 'new-password' : 'current-password'} minLength={12} maxLength={128} aria-describedby={mode === 'register' ? 'password-hint' : undefined} required /></label>}
-                {mode === 'register' && <p className="hint" id="password-hint">Use de 12 a 128 caracteres. Uma frase longa ajuda.</p>}
+                {mode !== 'resend' && <label>Senha<input name="password" type="password" autoComplete={!enabled?'off':mode === 'register' ? 'new-password' : 'current-password'} minLength={mode === 'register' ? 15 : 12} maxLength={128} aria-describedby={mode === 'register' ? 'password-hint' : undefined} required /></label>}
+                {mode === 'register' && <p className="hint" id="password-hint">Use de 15 a 128 caracteres. Uma frase longa ajuda.</p>}
                 {error && <p className="error" role="alert">{error}</p>}
                 {enabled && mode !== 'login' && <Turnstile key={`${mode}-${challengeEpoch}`} action={mode === 'register' ? 'register' : 'resend'} onToken={setChallenge} />}
                 <button className="primary" type="submit" disabled={!enabled || (mode !== 'login' && !challenge)}>{busy ? 'Aguarde…' : mode === 'register' ? 'Criar conta' : mode === 'resend' ? 'Enviar confirmação' : 'Entrar'}</button>

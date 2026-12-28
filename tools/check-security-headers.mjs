@@ -1,0 +1,14 @@
+import fs from 'node:fs';import assert from 'node:assert/strict';import path from 'node:path';
+const root=path.resolve(import.meta.dirname,'..'),site=path.join(root,'site');
+const headers=fs.readFileSync(path.join(site,'_headers'),'utf8');
+assert.match(headers,/frame-ancestors 'none'/);
+const baseline=headers.split('\n').find(s=>s.includes('Content-Security-Policy:'));
+assert.doesNotMatch(baseline,/default-src|script-src|frame-src|connect-src/,'HTTP baseline must not contradict per-page CSP');
+const get=route=>fs.readFileSync(path.join(site,route,'index.html'),'utf8').match(/http-equiv="Content-Security-Policy" content="([^"]+)"/)[1];
+assert.match(get('lembretes'),/script-src 'self' https:\/\/challenges.cloudflare.com/);
+assert.match(get('lembretes'),/frame-src https:\/\/challenges.cloudflare.com/);
+assert.doesNotMatch(get('lembretes'),/youtube|unsafe-inline|unsafe-eval/);
+assert.doesNotMatch(get(''),/challenges.cloudflare.com|unsafe-inline|unsafe-eval/);
+assert.match(headers,/\/lembretes\/\*\n  Cache-Control: no-store/);
+assert.match(headers,/\/api\/\*\n  Cache-Control: no-store/);
+console.log('PASS CSP: compatible HTTP baseline + restrictive per-page meta; Turnstile only account; no-store account/API; frame-ancestors HTTP. Actual provider headers require staging homologation.');

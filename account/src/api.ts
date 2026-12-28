@@ -12,7 +12,8 @@ export async function api<T = { user?: PublicUser; success?: boolean }>(path: st
   try {
     response = await fetch(path, {
       method: body === undefined ? 'GET' : 'POST',
-      credentials: 'same-origin', cache: 'no-store', signal,
+      credentials: 'same-origin', cache: 'no-store', redirect: 'error',
+      signal: signal ? AbortSignal.any([signal, AbortSignal.timeout(15000)]) : AbortSignal.timeout(15000),
       ...(body === undefined ? {} : { headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) }),
     });
   } catch (error) {

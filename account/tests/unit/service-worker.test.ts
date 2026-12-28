@@ -7,7 +7,7 @@ it('never intercepts private API traffic, POST requests or cross-origin requests
   const listeners = new Map<string, (event: unknown) => void>();
   const fetch = vi.fn();
   runInNewContext(readFileSync('public/sw.js', 'utf8'), { URL,
-    self: { registration: {scope: 'https://pwa.example.test/lembretes/'}, location: { origin: 'https://pwa.example.test' }, addEventListener: (name: string, fn: (event: unknown) => void) => listeners.set(name, fn) },
+    self: { registration: {scope: 'https://pwa.example.test/lembretes/'}, location: new URL('https://pwa.example.test/lembretes/sw.js'), addEventListener: (name: string, fn: (event: unknown) => void) => listeners.set(name, fn) },
     fetch, caches: {},
   });
   for (const request of [
@@ -25,7 +25,7 @@ it('precaches only the public fallback and static public assets', async () => {
   const listeners = new Map<string, (event: unknown) => void>();
   const addAll = vi.fn().mockResolvedValue(undefined);
   runInNewContext(readFileSync('public/sw.js', 'utf8'), { URL,
-    self: { registration: {scope: 'https://pwa.example.test/lembretes/'}, addEventListener: (name: string, fn: (event: unknown) => void) => listeners.set(name, fn), skipWaiting: vi.fn() },
+    self: { location: new URL('https://pwa.example.test/lembretes/sw.js'), registration: {scope: 'https://pwa.example.test/lembretes/'}, addEventListener: (name: string, fn: (event: unknown) => void) => listeners.set(name, fn), skipWaiting: vi.fn() },
     caches: { open: vi.fn().mockResolvedValue({ addAll }) },
   });
   let done: Promise<unknown> | undefined;
@@ -36,7 +36,7 @@ it('precaches only the public fallback and static public assets', async () => {
 it('shows only generic text even with hostile/private push content', async () => {
   const listeners = new Map<string, (event: unknown) => void>();
   const showNotification = vi.fn().mockResolvedValue(undefined);
-  runInNewContext(readFileSync('public/sw.js', 'utf8'), { URL, self: { addEventListener: (name: string, fn: (event: unknown) => void) => listeners.set(name, fn), registration: { scope: 'https://pwa.example.test/lembretes/', showNotification } } });
+  runInNewContext(readFileSync('public/sw.js', 'utf8'), { URL, self: { location: new URL('https://pwa.example.test/lembretes/sw.js'), addEventListener: (name: string, fn: (event: unknown) => void) => listeners.set(name, fn), registration: { scope: 'https://pwa.example.test/lembretes/', showNotification } } });
   for (const data of [{ json: () => ({ title: 'Sensitive title', body: 'private@example.test', url: 'https://evil.test', eventId: 'not-valid' }) }, { json: () => { throw new Error('bad'); } }, undefined]) {
     let done: Promise<unknown> | undefined;
     listeners.get('push')!({ data, waitUntil: (p: Promise<unknown>) => { done = p; } });
@@ -54,7 +54,7 @@ it('notification click focuses a same-origin window, ignoring a supplied hostile
   const local = { url: 'https://pwa.example.test/account', navigate: vi.fn(), focus: vi.fn() };
   const foreign = { url: 'https://evil.test/', navigate: vi.fn(), focus: vi.fn() };
   const openWindow = vi.fn();
-  runInNewContext(readFileSync('public/sw.js', 'utf8'), { URL, self: { registration: {scope: 'https://pwa.example.test/lembretes/'}, location: { origin: 'https://pwa.example.test' }, addEventListener: (name: string, fn: (event: unknown) => void) => listeners.set(name, fn), clients: { matchAll: async () => [foreign, local], openWindow } } });
+  runInNewContext(readFileSync('public/sw.js', 'utf8'), { URL, self: { registration: {scope: 'https://pwa.example.test/lembretes/'}, location: new URL('https://pwa.example.test/lembretes/sw.js'), addEventListener: (name: string, fn: (event: unknown) => void) => listeners.set(name, fn), clients: { matchAll: async () => [foreign, local], openWindow } } });
   let done: Promise<unknown> | undefined;
   const close = vi.fn();
   listeners.get('notificationclick')!({ notification: { close, data: { url: 'https://evil.test' } }, waitUntil: (p: Promise<unknown>) => { done = p; } });
@@ -67,7 +67,7 @@ it('notification click carries only a validated opaque reminder ID, never an ext
   const listeners = new Map<string, (event: unknown) => void>();
   const openWindow = vi.fn();
   runInNewContext(readFileSync('public/sw.js', 'utf8'), { URL, self: { registration: {scope: 'https://pwa.example.test/lembretes/'},
-    location: { origin: 'https://pwa.example.test' },
+    location: new URL('https://pwa.example.test/lembretes/sw.js'),
     addEventListener: (name: string, fn: (event: unknown) => void) => listeners.set(name, fn),
     clients: { matchAll: async () => [], openWindow },
   } });
@@ -78,9 +78,9 @@ it('notification click carries only a validated opaque reminder ID, never an ext
   expect(openWindow).toHaveBeenCalledWith(`https://pwa.example.test/lembretes/?reminder=${id}`);
 });
 
-it('cleans only the previous public cache for this scope',async()=>{
+it('preserves existing caches during the scope migration',async()=>{
  const listeners=new Map<string,(event:unknown)=>void>(),remove=vi.fn().mockResolvedValue(true),claim=vi.fn();
- runInNewContext(readFileSync('public/sw.js','utf8'),{URL,self:{registration:{scope:'https://pwa.example.test/lembretes/'},addEventListener:(name:string,fn:(event:unknown)=>void)=>listeners.set(name,fn),clients:{claim}},caches:{keys:async()=>['rosacruz-public-v2-/lembretes/','rosacruz-public-v2-/other/','rosacruz-public-v3-/lembretes/','unrelated'],delete:remove}});
+ runInNewContext(readFileSync('public/sw.js','utf8'),{URL,self:{location:new URL('https://pwa.example.test/lembretes/sw.js'),registration:{scope:'https://pwa.example.test/lembretes/'},addEventListener:(name:string,fn:(event:unknown)=>void)=>listeners.set(name,fn),clients:{claim}},caches:{keys:async()=>['rosacruz-public-v2-/lembretes/','rosacruz-public-v2-/other/','rosacruz-public-v3-/lembretes/','unrelated'],delete:remove}});
  let done:Promise<unknown>|undefined;listeners.get('activate')!({waitUntil:(p:Promise<unknown>)=>{done=p;}});await done;
- expect(remove.mock.calls).toEqual([['rosacruz-public-v2-/lembretes/']]);expect(claim).toHaveBeenCalledTimes(1);
+ expect(remove).not.toHaveBeenCalled();expect(claim).toHaveBeenCalledTimes(1);
 });
