@@ -9,7 +9,7 @@ const header=read('header.html'), footer=read('footer.html');
 export const extraRoutes=routes;
 export const primary=path=>aliases[path]||path;
 export function discoverable(path){
- return path!=='/estados/parana/' && primary(path)===path && !/^\/(tag|author|servico-templario|biblioteca-de-servicos-e-conferencias|autoconhecimento-e-espiritualidade)\//.test(path)
+ return path!=='/estados/parana/' && primary(path)===path && !/^\/(tag|author|servico-templario|biblioteca-de-servicos-e-conferencias|lembretes|autoconhecimento-e-espiritualidade)\//.test(path)
 }
 const label=s=>s.replaceAll('-',' ').replace(/^./,c=>c.toUpperCase());
 const group=path=>path.split('/')[1];

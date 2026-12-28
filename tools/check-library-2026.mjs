@@ -1,3 +1,4 @@
+import {previewBase} from './publication.mjs';
 import fs from 'node:fs';import assert from 'node:assert/strict';import {performance} from 'node:perf_hooks';import {videos,recordsFor} from './library-page.mjs';import {prepare,search} from '../site/assets/library-search.mjs';
 const data=JSON.parse(fs.readFileSync('content/site.json')),index=JSON.parse(fs.readFileSync('site/assets/library-index.json'));
 const llms=fs.readFileSync('site/llms.txt','utf8'),sitemap=fs.readFileSync('site/sitemap.xml','utf8');
@@ -9,7 +10,7 @@ let reviewed=0,unknownDates=0;
 for(const v of videos){
  const html=fs.readFileSync('site'+v.path+'index.html','utf8'),json=JSON.parse(html.match(/<script type="application\/ld\+json">([^<]*)<\/script>/)[1]),obj=json['@graph'].find(x=>x['@type']==='VideoObject'),page=json['@graph'][0];
  assert(obj);assert.equal(obj.name,v.title);assert.equal(obj.uploadDate,v.publishedAt);assert.equal(obj.duration,'PT'+v.durationSeconds+'S');assert(obj.embedUrl.includes(v.id));assert(obj.thumbnailUrl[0].endsWith(v.thumbnail));assert.equal(page.mainEntity['@id'],obj['@id']);assert(obj.potentialAction.target.endsWith('?t={seek_to_second_number}'));assert.equal(obj.potentialAction['startOffset-input'],'required name=seek_to_second_number');assert(!('contentUrl' in obj));
- assert(llms.includes('https://rosacruzaurea.github.io/static-site'+v.path));assert(sitemap.includes('https://rosacruzaurea.org.br'+v.path));assert.equal(v.tags.join(', '),obj.keywords);assert(v.categories.length);
+ assert(llms.includes(previewBase+v.path));assert(sitemap.includes('https://rosacruzaurea.org.br'+v.path));assert.equal(v.tags.join(', '),obj.keywords);assert(v.categories.length);
  assert(html.includes('noindex,nofollow'));assert(!/\.srt|\.vtt|download=/i.test(html));assert(!v.description.includes('Mais informações:'));assert(!v.description.includes('https://www.youtube.com/redirect'));
  if(v.transcript.status==='reviewed')reviewed++;else{assert.equal(v.transcript.segments.length,0);assert(!obj.hasPart);assert(!html.includes('id="transcricao"'));}
  if(!v.lectureDate){unknownDates++;assert(html.includes('Data de realização não informada'));}
