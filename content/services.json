@@ -36,6 +36,18 @@
       ]
     },
     {
+      "id": "ciclo-2026-12",
+      "title": "Dezembro de 2026",
+      "year": "2026",
+      "entries": [
+        {
+          "title": "Serviço Templário Online para toda a Comunidade - 06/12/2026 - 10h00",
+          "url": "https://youtube.com/live/Bx8gx4ZihK0",
+          "duration": ""
+        }
+      ]
+    },
+    {
       "id": "ciclo-2026-11",
       "title": "Novembro de 2026",
       "year": "2026",
@@ -1761,10 +1773,11 @@
     }
   ],
   "editorialUpdate": {
-    "date": "2026-12-23",
+    "date": "2027-01-01",
     "source": "Links fornecidos pela equipe",
     "collectionIds": [
       "ciclo-2026-12-especial",
+      "ciclo-2026-12",
       "ciclo-2026-11",
       "ciclo-2026-10",
       "ciclo-2026-09",
