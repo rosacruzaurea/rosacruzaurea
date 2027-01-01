@@ -15,7 +15,7 @@ export function servicesPage(data) {
       }
       return `<li data-service-entry data-search="${escape(cycle.title+' '+entry.title)}"><a class="service-record" href="${escape(entry.url)}" target="_blank" rel="noopener noreferrer" aria-label="${escape(entry.title+'; assistir no YouTube em nova aba')}"><span class="service-number" aria-hidden="true">${String(i+1).padStart(2,'0')}</span><span class="service-title">${escape(entry.title)}</span><span class="service-meta">${entry.duration?`<span class="service-duration" aria-label="Duração ${escape(entry.duration)}">${escape(entry.duration)}</span>`:''}<span class="service-watch">Assistir aqui</span></span></a></li>`;
     }).join('');
-    return `<details class="service-cycle" data-services-cycle data-year="${escape(cycle.year)}" id="${escape(cycle.id)}"${index===0?' open':''}><summary><h2>${escape(cycle.title)}</h2><span class="service-cycle-count" data-cycle-count>${cycle.entries.length} registros</span></summary><ol class="service-records">${entries}</ol></details>`;
+    return `<details class="service-cycle" data-services-cycle data-year="${escape(cycle.year)}" id="${escape(cycle.id)}"${index===0?' open':''}><summary><h2>${escape(cycle.title)}</h2><span class="service-cycle-count" data-cycle-count>${cycle.entries.length} ${cycle.entries.length === 1 ? 'registro' : 'registros'}</span></summary><ol class="service-records">${entries}</ol></details>`;
   }).join('');
   return `<section class="section service-archive" data-service-library><div class="wrap">
     <div class="services-intro"><p>Escolha um ciclo para consultar suas gravações. Selecione uma gravação para assistir nesta página.</p><span class="services-label">Serviços e conferências</span></div>

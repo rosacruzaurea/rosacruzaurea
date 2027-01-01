@@ -1,5 +1,9 @@
 # Biblioteca de Serviços e Conferências
 
+## Atualização de 01/01/2027
+
+Serviço Templário Online de 06/12/2026, às 10h, em “Dezembro de 2026”, separado dos cinco registros da Conferência Especial. Título, canal e horário conferidos via YouTube oEmbed. Total: 271 registros em 59 coleções. Sem nova rota ou alteração do menu.
+
 ## Atualização de 27/12/2026: reprodução nesta página
 
 Os 270 registros em 58 coleções foram preservados. Com JavaScript, a seleção abre o player oficial do YouTube na própria página; apenas uma gravação é carregada por vez no player compartilhado. Sem JavaScript, os links externos permanecem utilizáveis. Acesso continua por URL direta, sem entrada no menu. As descrições históricas de abertura exclusivamente externa abaixo foram superadas apenas quanto à reprodução. [Detalhes e limites](VIDEOS-INCORPORADOS.md).
